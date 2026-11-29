@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261129-elnacional-sela-caf-conferencia-terremotos",
+      "fecha": "2026-11-29",
+      "titulo": "SELA y CAF convocan en Caracas una conferencia regional sobre terremotos y comunidades resilientes para febrero de 2027",
+      "resumen": "El Sistema Económico Latinoamericano y del Caribe (SELA) y CAF celebrarán el 2 y 3 de febrero de 2027, en la sede del SELA en Caracas, la I Conferencia Regional sobre Terremotos y Comunidades Resilientes, anunció su secretario permanente, Lesly David. La agenda incluye el análisis de la amenaza sísmica y la normativa de construcción a partir de los sismos de 2026 en Venezuela, Colombia y Panamá, además de estrategias de prevención, recuperación y reconstrucción, según El Nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/11/sela-y-caf-convocan-i-conferencia-regional-sobre-terremotos-y-comunidades-resilientes-en-caracas/"
+    },
+    {
+      "id": "ve-20261129-elnacional-miyamoto-90-estructuras-intervenidas",
+      "fecha": "2026-11-29",
+      "titulo": "Miyamoto International afirma que el 90 % de las estructuras reparables dañadas por los terremotos ya fueron intervenidas",
+      "resumen": "Kit Miyamoto, presidente de Miyamoto International, dijo a Fedecámaras Radio que de unas 3.000 estructuras afectadas por los sismos del 24 de junio consideradas reparables se ha avanzado sobre el 90 %, y faltan cerca de 300. Según el mismo balance, los contratistas locales retiran entre 10.000 y 12.000 toneladas de escombros al día, con la meta de tres millones de toneladas en 10 meses, y hay alrededor de mil edificios colapsados o en riesgo de colapso cuyos diagnósticos se compartirán con el Colegio de Ingenieros de Venezuela, recoge El Nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/11/el-90-de-las-estructuras-afectadas-por-los-sismos-fueron-intervenidas-segun-miyamoto/"
+    },
     {
       "id": "ve-20261128-lapatilla-oms-tedros-sistema-salud",
       "fecha": "2026-11-28",
