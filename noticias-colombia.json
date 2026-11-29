@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261128-eltiempo-minvivienda-convenio-1-8-billones",
+      "fecha": "2026-11-28",
+      "titulo": "Damnificados del terremoto podrán elegir vivienda nueva antes de fin de año con un convenio de $1,8 billones entre Minvivienda y el Fondo Milagro",
+      "resumen": "El Ministerio de Vivienda y el Fondo Milagro firmaron un convenio de $1,8 billones (800.000 millones del Gobierno nacional y 1 billón del Fondo) para comprar oferta inmobiliaria disponible y acelerar soluciones habitacionales definitivas en Chocó, Caldas, Quindío, Risaralda y Valle del Cauca. El plan contempla 4.700 casas nuevas, 1.050 viviendas rurales y 20.000 mejoramientos, y los hogares podrán escoger vivienda antes de terminar el año, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/damnificados-del-terremoto-del-10-de-agosto-podran-elegir-vivienda-nueva-antes-de-terminar-el-ano-asi-funcionara-el-proceso-3605179"
+    },
+    {
+      "id": "co-20261128-eltiempo-invico-cierres-viales",
+      "fecha": "2026-11-28",
+      "titulo": "Pereira activa cierres viales y un perímetro de seguridad de 1,5 km para la implosión del edificio Invico",
+      "resumen": "Al menos 600 personas participan en el operativo para derribar el domingo 29 de noviembre, hacia las 11:00, el edificio Invico de 15 pisos, dañado por el terremoto del 10 de agosto; el dispositivo de seguridad empieza 14 horas antes. El área de intervención es de 4,4 hectáreas, con un perímetro de seguridad superior a 1,5 kilómetros, según el Fondo Milagro, entidad a cargo de la operación, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/terremoto-estos-son-los-cierres-viales-en-pereira-por-la-inminente-implosion-del-edificio-invico-3605169"
+    },
     {
       "id": "co-20261128-eltiempo-implosion-invico-pereira",
       "fecha": "2026-11-28",
@@ -12,6 +34,17 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/pereira-despedira-a-su-emblematico-edificio-invico-tras-quedar-afectado-por-el-terremoto-la-implosion-de-esta-estructura-es-inedita-en-colombia-3605093"
+    },
+    {
+      "id": "co-20261128-elpais-cali-tercer-pago-ayudas",
+      "fecha": "2026-11-28",
+      "titulo": "Cali iniciará el tercer pago de ayudas económicas a damnificados del terremoto entre el 30 de noviembre y el 1 de diciembre",
+      "resumen": "La Alcaldía de Cali comenzará entre el lunes 30 de noviembre y el martes 1 de diciembre la dispersión del tercer corte de apoyos económicos para las familias afectadas por el sismo del 10 de agosto, con pagos a través de SuperGIROS y Movii. Además habilitará un cuarto corte para quienes aún no han podido reclamar el subsidio o deben actualizar sus datos bancarios, según confirmó el secretario de Gestión del Riesgo, Ricardo Peñuela, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/alcaldia-de-cali-iniciara-el-tercer-pago-de-ayudas-economicas-a-damnificados-por-el-terremoto-conozca-los-detalles-2849.html"
     },
     {
       "id": "co-20261127-eltiempo-costo-reconstruccion-58-billones",
