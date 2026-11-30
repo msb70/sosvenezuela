@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261130-eltiempo-subasta-escenarios-deportivos-quibdo",
+      "fecha": "2026-11-30",
+      "titulo": "Subasta solidaria de más de 100 piezas de automovilismo y joyería para reconstruir escenarios deportivos de Quibdó afectados por el terremoto",
+      "resumen": "Pony Malta (Bavaria) abrió una subasta en línea, del 26 de noviembre al 13 de diciembre, con más de 100 artículos, entre ellos overoles y equipos firmados por los pilotos de la familia Montoya. El 100 % de lo recaudado se destinará a reconstruir espacios deportivos de Quibdó dañados por el sismo del 10 de agosto, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/subastaran-mas-de-100-piezas-de-automovilismo-y-joyeria-para-reconstruir-escenarios-deportivos-en-quibdo-afectados-por-el-terremoto-3605242"
+    },
+    {
+      "id": "co-20261130-eltiempo-minvivienda-convocatoria-oferentes",
+      "fecha": "2026-11-30",
+      "titulo": "Minvivienda abre convocatoria para que constructoras y particulares postulen viviendas nuevas destinadas a damnificados del terremoto",
+      "resumen": "El Ministerio de Vivienda abrió una convocatoria dirigida a empresas, entidades públicas y personas naturales, nacionales o extranjeras, para postular inmuebles nuevos y terminados que serán adquiridos por familias damnificadas por el sismo de magnitud 7,4 del 10 de agosto. Los proyectos deben estar ubicados en Chocó, Caldas, Quindío, Risaralda o Valle del Cauca, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/minvivienda-abre-convocatoria-para-postular-viviendas-nuevas-en-cinco-departamentos-y-avanzar-en-la-reconstruccion-tras-el-terremoto-en-colombia-3605557"
+    },
+    {
+      "id": "co-20261130-eltiempo-contraloria-informe-recursos-terremoto",
+      "fecha": "2026-11-30",
+      "titulo": "La Contraloría revisará los recursos asignados al terremoto y presentará un informe al país el 30 de diciembre",
+      "resumen": "El contralor general, Jorge Eliécer Laverde, anunció que el organismo revisará cómo se asignaron y ejecutaron los recursos para atender el terremoto, con énfasis en vivienda, saneamiento básico e inversión social. Ya solicitó la información al Gobierno nacional y designó a las delegadas de Vivienda e Infraestructura para elaborar un informe que se presentará el 30 de diciembre, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/justicia/investigacion/contraloria-pide-cuentas-al-gobierno-por-los-recursos-del-terremoto-y-promete-informe-al-pais-el-30-de-diciembre-3605573"
+    },
+    {
+      "id": "co-20261130-elpais-presupuesto-cali-2027-emergencia",
+      "fecha": "2026-11-30",
+      "titulo": "El presupuesto de Cali para 2027 reorienta $35.852 millones para atender la emergencia por el terremoto",
+      "resumen": "El Concejo de Cali vota este 30 de noviembre, último día legal, el presupuesto de 2027, aforado en $8,4 billones. El proyecto incluye un artículo que permite reorientar hasta el 31 de diciembre de 2027 $35.852 millones en saldos sin comprometer y rendimientos financieros para atender la emergencia del 10 de agosto, y fija condiciones para incorporar recursos de indemnizaciones de seguros, según El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/dia-clave-para-aprobacion-del-presupuesto-de-cali-del-2027-se-reorientan-partidas-para-atender-a-damnificados-3055.html"
+    },
+    {
+      "id": "co-20261129-eltiempo-invico-implosionado",
+      "fecha": "2026-11-29",
+      "titulo": "Pereira implosiona el edificio Invico, la primera gran estructura demolida tras el terremoto",
+      "resumen": "El domingo 29 de noviembre a las 11:00 se realizó la implosión controlada del edificio Invico, torre de 15 pisos y más de medio siglo de historia, gravemente averiada por el sismo de magnitud 7,4 del 10 de agosto. La firma Demoliciones Atila instaló 180 kg de explosivos en los primeros ocho pisos y más de 10.000 toneladas de material cayeron en tres segundos; es la primera implosión tras el terremoto, según El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/pereira-despidio-a-su-emblematico-edificio-invico-tras-el-terremoto-cronica-de-una-implosion-controlada-3605382"
+    },
     {
       "id": "co-20261128-eltiempo-minvivienda-convenio-1-8-billones",
       "fecha": "2026-11-28",
