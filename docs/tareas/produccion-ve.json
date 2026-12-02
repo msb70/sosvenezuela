@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-02",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261201-lapatilla-residencias-caribe-madre-hijo",
+      "fecha": "2026-12-01",
+      "titulo": "Tras 160 días de búsqueda, recuperan los cuerpos de una madre y su hijo de 8 años en Residencias Caribe, en Caraballeda",
+      "resumen": "Los voluntarios de Máquina de Hierro recuperaron el 1 de diciembre los cuerpos de Kinger Zuleyka Correa, de 45 años, y de su hijo Isaac Sebastián, de 8, entre los escombros de Residencias Caribe, en Caraballeda (La Guaira). Estaban en el túnel donde la semana anterior murió el voluntario Luis Enrique Colina, cuyas labores se habían suspendido tras su fallecimiento, recoge La Patilla.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Balance y cifras",
+      "url": "https://lapatilla.com/2026/12/01/tras-160-dias-de-busqueda-recuperaron-los-cuerpos-de-una-madre-y-su-hijo-entre-los-escombros-de-residencias-caribe/"
+    },
+    {
+      "id": "ve-20261201-lapatilla-funvisis-sismo-3-2-la-guaira",
+      "fecha": "2026-12-01",
+      "titulo": "Funvisis reporta un sismo sentido de magnitud 3,2 al oeste de La Guaira",
+      "resumen": "Funvisis registró un sismo de magnitud 3,2 a 16 kilómetros al oeste de La Guaira a la 1:01 del 1 de diciembre, con 6,8 kilómetros de profundidad, sin reportes de daños. El epicentro se ubica en el mismo sector del litoral donde se originó el sismo de magnitud 7,5 del 24 de junio, recoge La Patilla.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://lapatilla.com/2026/12/01/funvisis-sismo-magnitud-3-2-oeste-la-guaira-1dic/"
+    },
+    {
+      "id": "ve-20261201-elnacional-recuperan-madre-tres-hijas-la-guaira",
+      "fecha": "2026-12-01",
+      "titulo": "Rescatistas voluntarios recuperan los cuerpos de una madre y sus tres hijas entre los escombros en La Guaira",
+      "resumen": "Rescatistas voluntarios recuperaron en la madrugada del 1 de diciembre, a 160 días de los terremotos, los cuerpos de una madre, sus tres hijas y su perro entre los escombros en La Guaira, según un video del voluntario conocido como el Topo de San Mateo. En el operativo participaron agrupaciones como Topos Aztecas y Cascos Rojos, informa El Nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Balance y cifras",
+      "url": "https://www.elnacional.com/2026/12/recuperan-los-cuerpos-de-una-familia-y-su-perro-entre-los-escombros-en-la-guaira/"
+    },
+    {
+      "id": "ve-20261201-elnacional-inversion-reconstruccion-940-millones",
+      "fecha": "2026-12-01",
+      "titulo": "El Ejecutivo informa de 940 millones de dólares invertidos en la recuperación posterremotos, menos del 10 % de lo previsto",
+      "resumen": "En la presentación de su programa económico ante la Asamblea Nacional, el Ejecutivo informó el 1 de diciembre de una inversión de 940 millones de dólares desde julio, el 9,4 % de los más de 10.000 millones previstos para la recuperación tras los terremotos del 24 de junio, destinada sobre todo a viviendas. Según el mismo balance, se han recuperado 9.000 viviendas, se mantiene el compromiso de entregar 4.000 casas nuevas antes de fin de año y se ha retirado cerca del 80 % de los escombros en La Guaira; el daño económico se estima en unos 20.000 millones de dólares, recoge El Nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/venezuela-ha-invertido-menos-del-10-del-monto-estimado-para-la-recuperacion-posterremotos/"
+    },
+    {
+      "id": "ve-20261130-elnacional-oim-pope-retornos-la-guaira",
+      "fecha": "2026-11-30",
+      "titulo": "La directora de la OIM afirma que en 2026 los retornos de venezolanos superan a las salidas y advierte de la presión sobre la respuesta a los terremotos",
+      "resumen": "Amy Pope, directora general de la OIM, declaró a Reuters durante su visita a La Guaira que este año más venezolanos han regresado al país de los que se han marchado, por primera vez en una década. Advirtió que esos retornos aumentan la demanda sobre servicios públicos y redes de asistencia ya tensionadas por la respuesta a los sismos del 24 de junio, y que el organismo ha recaudado menos del 10 % de los fondos que solicitó, recoge El Nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/11/los-retornos-de-venezolanos-superan-por-primera-vez-en-una-decada-a-las-salidas-del-pais-afirma-la-directora-general-de-la-oim/"
+    },
     {
       "id": "ve-20261129-elnacional-sela-caf-conferencia-terremotos",
       "fecha": "2026-11-29",
