@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-02",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261201-eltiempo-subsidio-90-smmlv-viviendas-terminadas",
+      "fecha": "2026-12-01",
+      "titulo": "Damnificados del terremoto podrán comprar viviendas ya terminadas con un subsidio de 90 salarios mínimos; las constructoras tienen hasta el 10 de diciembre para inscribirlas",
+      "resumen": "El Ministerio de Vivienda abrió una convocatoria para que las constructoras con viviendas terminadas en las zonas afectadas las ofrezcan a las familias que perdieron su casa en el terremoto, que podrán adquirirlas con un subsidio de 90 salarios mínimos. Según el ministerio, hay más de 4.699 viviendas ya construidas disponibles; las empresas tienen plazo hasta el 10 de diciembre para inscribir sus proyectos y las ferias de vivienda arrancan en diciembre, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/economia/casas-terminadas-para-damnificados-y-obras-por-impuestos-para-empresas-las-cartas-del-gobierno-para-la-reconstruccion-tras-el-terremoto-3605959"
+    },
+    {
+      "id": "co-20261201-eltiempo-sismo-4-4-san-jose-del-palmar",
+      "fecha": "2026-12-01",
+      "titulo": "Sismo de magnitud 4,4 en San José del Palmar (Chocó), zona del epicentro del terremoto del 10 de agosto",
+      "resumen": "El Servicio Geológico Colombiano reportó un sismo de magnitud 4,4 a las 10:27 a. m. del 1 de diciembre con epicentro en San José del Palmar (Chocó), que se sintió en varias ciudades. No se informaron daños, según El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Réplicas y sismología",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896"
+    },
+    {
+      "id": "co-20261201-eltiempo-implosiones-cali",
+      "fecha": "2026-12-01",
+      "titulo": "Cali derribará con detonación controlada dos edificios dañados por el terremoto antes de las fiestas de diciembre",
+      "resumen": "La Administración Distrital de Cali avanza en el plan de derribo de las edificaciones con daños estructurales severos tras el terremoto del 10 de agosto: dos edificios serán implosionados antes de las festividades de diciembre. La ciudad ya ha intervenido otros puntos, entre ellos un reconocido colegio, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/sabe-donde-estan-los-edificios-que-seran-implosionados-en-cali-y-los-puntos-ya-intervenidos-incluido-un-reconocido-colegio-tras-el-terremoto-3606075"
+    },
+    {
+      "id": "co-20261201-eltiempo-corficolombiana-perspectivas-2027",
+      "fecha": "2026-12-01",
+      "titulo": "Corficolombiana sitúa la reconstrucción tras el terremoto como el primero de los cuatro retos de la economía colombiana en 2027",
+      "resumen": "En su informe «Perspectivas Económicas 2027: Reconstruyendo Colombia», Corficolombiana señala la reconstrucción de las regiones afectadas por el terremoto del 10 de agosto, la estabilización de precios, los motores de crecimiento y el ajuste fiscal como los grandes retos de 2027. La firma proyecta un crecimiento del PIB del 1,7 %, frente al 1,9 % estimado para 2026, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/economia/sectores/reconstruccion-inflacion-inversion-y-deficit-fiscal-marcan-las-perspectivas-economicas-de-corficolombiana-para-el-3606053"
+    },
+    {
+      "id": "co-20261201-elpais-seguros-2-billones-valle",
+      "fecha": "2026-12-01",
+      "titulo": "Las aseguradoras duplican en un mes sus pagos por el terremoto, hasta $2,02 billones; Cali tendrá jornada presencial de reclamaciones el 4 y 5 de diciembre",
+      "resumen": "Con corte al 25 de noviembre, las aseguradoras han pagado $2,02 billones en indemnizaciones y anticipos por el terremoto del 10 de agosto, frente a $1,07 billones el 23 de octubre, según el reporte de Fasecolda. Risaralda encabeza los desembolsos con $872.400 millones y el Valle del Cauca suma $633.000 millones; Cali tendrá una jornada presencial de atención el 4 y 5 de diciembre, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/economia/valle-del-cauca-suma-633-mil-millones-en-pagos-de-seguros-por-terremoto-cali-tendra-jornada-presencial-el-4-y-5-de-diciembre-0148.html"
+    },
     {
       "id": "co-20261130-eltiempo-subasta-escenarios-deportivos-quibdo",
       "fecha": "2026-11-30",
@@ -36,6 +91,17 @@
       "url": "https://www.eltiempo.com/justicia/investigacion/contraloria-pide-cuentas-al-gobierno-por-los-recursos-del-terremoto-y-promete-informe-al-pais-el-30-de-diciembre-3605573"
     },
     {
+      "id": "co-20261130-elpais-tiendas-ara-3000-familias",
+      "fecha": "2026-11-30",
+      "titulo": "Una alianza entre la Alcaldía de Cali y Tiendas Ara entregará apoyos para alimentos a 3.000 familias afectadas por el terremoto",
+      "resumen": "Tiendas Ara y la Fundación Jerónimo Martins firmaron con la Alcaldía de Cali el convenio Esperanza, con una inversión de $2.160 millones, para beneficiar a 3.000 hogares afectados por el terremoto del 10 de agosto. Cada familia seleccionada recibirá seis apoyos mensuales de $120.000 canjeables en Tiendas Ara por alimentos y productos de aseo, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/alcaldia-de-cali-y-tiendas-ara-entregaran-ayudas-a-3000-familias-afectadas-por-el-terremoto-3023.html"
+    },
+    {
       "id": "co-20261130-elpais-presupuesto-cali-2027-emergencia",
       "fecha": "2026-11-30",
       "titulo": "El presupuesto de Cali para 2027 reorienta $35.852 millones para atender la emergencia por el terremoto",
@@ -45,6 +111,17 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.elpais.com.co/cali/dia-clave-para-aprobacion-del-presupuesto-de-cali-del-2027-se-reorientan-partidas-para-atender-a-damnificados-3055.html"
+    },
+    {
+      "id": "co-20261130-elpais-gobierno-abierto-reconstruccion",
+      "fecha": "2026-11-30",
+      "titulo": "Cali lanza un Plan de Gobierno Abierto para que la ciudadanía vigile el avance de la reconstrucción tras el terremoto",
+      "resumen": "La Oficina de Transparencia de la Alcaldía de Cali, junto a las secretarías de Deporte, Infraestructura, Educación y Salud Pública, presentó su primer Plan de Gobierno Abierto para que los ciudadanos sigan cómo se invierten los recursos y avanzan las obras de reconstrucción tras el terremoto. Su implementación comenzará en enero de 2027 con el acompañamiento de la Mesa de Gobierno Abierto, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/alcaldia-de-cali-lanza-plan-de-gobierno-abierto-para-que-ciudadania-conozca-avance-de-reconstruccion-tras-terremoto-3004.html"
     },
     {
       "id": "co-20261129-eltiempo-invico-implosionado",
