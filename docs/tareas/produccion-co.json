@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261202-eltiempo-univalle-34-estudiantes-vivienda",
+      "fecha": "2026-12-02",
+      "titulo": "La Gobernación del Valle dará apoyo habitacional a 34 estudiantes de la Universidad del Valle que perdieron su vivienda en el terremoto",
+      "resumen": "La Gobernación del Valle del Cauca anunció un plan de respaldo habitacional para 34 estudiantes de la Universidad del Valle afectados por el terremoto del 10 de agosto en Cali, que combina soluciones de vivienda nueva y mejoramientos de las casas dañadas. Casi cuatro meses después del sismo, la medida busca que los universitarios recuperen un techo y puedan retomar sus estudios, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/de-los-escombros-a-un-nuevo-hogar-34-estudiantes-de-la-universidad-del-valle-afectados-por-el-terremoto-en-cali-recibiran-apoyo-habitacional-3606444"
+    },
+    {
+      "id": "co-20261202-eltiempo-choco-inversion-internacional",
+      "fecha": "2026-12-02",
+      "titulo": "Chocó busca inversión internacional para su reconstrucción tras el terremoto, con el acompañamiento de Naciones Unidas y CAF",
+      "resumen": "Más de 40 representantes de la cooperación internacional, la banca de desarrollo y el sector privado se reunieron en Quibdó, convocados por la Gobernación del Chocó, la Alcaldía de Quibdó, el Sistema de Naciones Unidas y CAF, para buscar financiación para la reconstrucción del departamento tras el terremoto de agosto. La Gobernación presentó la iniciativa de planificación 'Visión Chocó 2050', y la ONU y CAF acompañarán la estructuración de proyectos y el fortalecimiento institucional, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/choco-busca-atraer-inversion-internacional-para-transformar-su-economia-tras-el-terremoto-3606352"
+    },
     {
       "id": "co-20261201-eltiempo-subsidio-90-smmlv-viviendas-terminadas",
       "fecha": "2026-12-01",
