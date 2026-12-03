@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261202-lapatilla-playas-la-guaira-diciembre-catuvargas",
+      "fecha": "2026-12-02",
+      "titulo": "Catuvargas cifra en unas 60 las playas de La Guaira en condiciones de recibir bañistas a cinco meses de los terremotos",
+      "resumen": "Unas 60 playas del estado La Guaira están en condiciones óptimas para recibir bañistas, según Rogelio Díaz, presidente de la Cámara de Turismo de La Guaira (Catuvargas), en declaraciones a Unión Radio recogidas por La Patilla. Díaz señaló como operativos los balnearios de Naiguatá, Los Caracas, Puerto Maya, Puerto Cruz y Chichiriviche, entre otros, y atribuyó su accesibilidad a los trabajos de rehabilitación vial; reconoció que las playas de la zona cero de Caraballeda sufrieron daños considerables por los sismos.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://lapatilla.com/2026/12/02/vas-a-la-guaira-en-diciembre-estas-son-las-playas-que-puedes-visitar-tras-los-terremotos/"
+    },
+    {
+      "id": "ve-20261202-elnacional-chacao-suspende-navidad-victimas",
+      "fecha": "2026-12-02",
+      "titulo": "La Alcaldía de Chacao suspende las celebraciones navideñas en solidaridad con las víctimas de los terremotos",
+      "resumen": "El alcalde de Chacao, Gustavo Duque, anunció la suspensión de las celebraciones navideñas del municipio, que serán sustituidas por misas, rosarios y encuentros en memoria de las víctimas del doble sismo del 24 de junio, informa El Nacional. Duque señaló que en el municipio todavía se reparan apartamentos y edificios dañados por los terremotos, y expresó su solidaridad con La Guaira.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/alcaldia-de-chacao-suspende-celebraciones-de-navidad-en-solidaridad-con-las-victimas-del-doble-sismico/"
+    },
     {
       "id": "ve-20261201-lapatilla-residencias-caribe-madre-hijo",
       "fecha": "2026-12-01",
