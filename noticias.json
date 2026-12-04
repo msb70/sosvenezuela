@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261203-elnacional-pdna-21945-millones-reconstruccion",
+      "fecha": "2026-12-03",
+      "titulo": "La evaluación post-desastre cifra en 21.945 millones de dólares las necesidades de recuperación tras los terremotos",
+      "resumen": "La Evaluación de Necesidades de Recuperación Post-Desastre (PDNA), liderada por el gobierno venezolano con la ONU, la Unión Europea, el Banco Mundial, el BID y CAF, estima en 21.945 millones de dólares lo necesario para la recuperación y reconstrucción tras el doble terremoto del 24 de junio, por encima de los «hasta 21.000 millones» del cálculo preliminar de septiembre, según El Nacional. La vivienda concentra 17.000 millones (77 %); le siguen transporte (1.268 millones), salud (936 millones), turismo (808 millones) y educación y deportes (592 millones), y el informe calcula 182,4 millones para atender el impacto humano directo.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/venezuela-requiere-21-945-millones-de-dolares-para-la-reconstruccion-tras-el-doble-terremoto-vivienda-concentra-77/"
+    },
     {
       "id": "ve-20261202-lapatilla-playas-la-guaira-diciembre-catuvargas",
       "fecha": "2026-12-02",
