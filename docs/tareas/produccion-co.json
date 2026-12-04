@@ -1,7 +1,95 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261204-infobae-manizales-demoliciones-catedral",
+      "fecha": "2026-12-04",
+      "titulo": "El Fondo Milagro destina $18.000 millones a las demoliciones en Manizales tras el terremoto, $1.000 millones de ellos para la Catedral",
+      "resumen": "El Gobierno nacional ejecutará $18.000 millones del Fondo Milagro mediante un convenio con la Alcaldía de Manizales para las demoliciones que requiere la reconstrucción, con una partida de $1.000 millones para la Catedral Basílica, dañada por el sismo del 10 de agosto. Además financiará hasta $25 millones adicionales para mejorar viviendas y comercios afectados, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/04/manizales-recibira-18000-millones-para-demoliciones-tras-el-terremoto-1000-millones-seran-para-la-catedral/"
+    },
+    {
+      "id": "co-20261204-elpais-escombrera-calle-5-cierre",
+      "fecha": "2026-12-04",
+      "titulo": "Cali cierra la escombrera temporal de la Calle 5 con Carrera 50, que recibió más de 400.000 toneladas de residuos del terremoto",
+      "resumen": "El predio que la SAE cedió provisionalmente tras el terremoto del 10 de agosto dejó de recibir residuos de construcción y demolición; terminará de transformar 15.000 toneladas y será devuelto el 15 de diciembre. Los escombros de las próximas demoliciones de la Alcaldía y el Fondo Milagro tendrán otro destino, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/esto-es-lo-que-hara-la-alcaldia-de-cali-con-los-escombros-de-los-edificios-destruidos-y-demolidos-a-causa-del-terremoto-0308.html"
+    },
+    {
+      "id": "co-20261203-eltiempo-seguros-bolivar-reclamaciones",
+      "fecha": "2026-12-03",
+      "titulo": "Seguros Bolívar recibió 9.500 reclamaciones por el terremoto: «concentró en mes y medio la demanda de dos años y medio»",
+      "resumen": "El presidente de Seguros Bolívar, Álvaro Carrillo, explica que la concentración de daños en el Valle del Cauca y el Eje Cafetero, las restricciones de acceso a los edificios y los estudios de habitabilidad marcaron el ritmo de atención, y que la aseguradora ha usado inteligencia artificial para agilizar pagos y reparaciones, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/economia/sector-financiero/el-terremoto-concentro-en-mes-y-medio-la-demanda-de-dos-anos-y-medio-de-seguros-seguros-bolivar-3606346"
+    },
+    {
+      "id": "co-20261203-eltiempo-fulbright-icetex-especialistas",
+      "fecha": "2026-12-03",
+      "titulo": "Fulbright Colombia e Icetex abren convocatoria para llevar hasta cinco especialistas de Estados Unidos a la reconstrucción tras el terremoto",
+      "resumen": "La convocatoria Fulbright U.S. Specialist – Recuperación Territorial y Reactivación Económica 2027-2028 está dirigida a consorcios interinstitucionales con proyectos en Chocó, Caldas, Risaralda, Quindío y Valle del Cauca. Los expertos trabajarán con instituciones nacionales y territoriales en soluciones para las zonas afectadas por el sismo del 10 de agosto, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/vida/medio-ambiente/fulbright-colombia-e-icetex-buscan-seleccionar-hasta-cinco-especialistas-de-estados-unidos-para-asesorar-proyectos-de-reconstruccion-tras-terremoto-3606772"
+    },
+    {
+      "id": "co-20261203-eltiempo-davivienda-fnc-viviendas-cafeteras",
+      "fecha": "2026-12-03",
+      "titulo": "Davivienda y la Federación de Cafeteros reconstruirán más de 120 viviendas rurales afectadas por el terremoto con $25.000 millones",
+      "resumen": "Davivienda aportará $25.000 millones mediante Obras por Impuestos para reconstruir, en una primera fase, más de 120 viviendas de familias cafeteras damnificadas por el sismo del 10 de agosto; la Federación Nacional de Cafeteros ejecutará el proyecto. Está dirigido a hogares de los grupos A, B y C del Sisbén en 155 municipios cafeteros de siete departamentos, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/economia/sectores/mas-de-120-viviendas-cafeteras-afectadas-por-el-terremoto-seran-reconstruidas-por-davivienda-y-la-federacion-de-cafeteros-3606703"
+    },
+    {
+      "id": "co-20261203-elpais-fundacion-bolivar-davivienda-1000-millones",
+      "fecha": "2026-12-03",
+      "titulo": "La Fundación Bolívar Davivienda invertirá más de $1.000 millones en las zonas afectadas por el terremoto a través de bancos de alimentos",
+      "resumen": "La inversión se hará efectiva en los primeros meses de 2027: $300 millones irán, vía ABACO y el Banco de Alimentos de Buenaventura, a infraestructura en el Valle del Cauca; $400 millones a una bodega del Banco de Alimentos de Manizales en el Eje Cafetero, y otra partida a la Corporación Minuto de Dios, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/economia/fundacion-bolivar-davivienda-invertira-1000-millones-en-zonas-afectadas-por-el-terremoto-0340.html"
+    },
+    {
+      "id": "co-20261203-elpais-foro-cali-renace-empresas",
+      "fecha": "2026-12-03",
+      "titulo": "El foro Cali Renace buscará herramientas financieras para reactivar las empresas afectadas por el terremoto",
+      "resumen": "El Cali, Valle del Cauca Fintech Forum se celebrará el 10 de diciembre en la Universidad Icesi y reunirá a sector financiero, autoridades y empresarios para ofrecer alternativas de liquidez y financiación a los negocios dañados. Según el censo empresarial, 8.778 compañías reportaron daños o afectaciones tras el sismo, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/cali-renace-foro-buscara-impulsar-la-recuperacion-de-empresas-afectadas-por-el-terremoto-0338.html"
+    },
+    {
+      "id": "co-20261203-elpais-colegios-cali-198320-millones",
+      "fecha": "2026-12-03",
+      "titulo": "Reparar los colegios de Cali dañados por el terremoto costaría $198.320 millones; ocho sedes siguen sin clases presenciales",
+      "resumen": "La secretaria de Educación de Cali, Sara Rodas, presentó ante el Concejo el balance de daños: de las 338 sedes educativas oficiales del Distrito, 181 tienen afectaciones menores y ocho daños graves. Esas ocho sedes permanecen sin presencialidad y su recuperación podría tardar entre 12 y 18 meses, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Educación",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/reparar-los-colegios-afectados-por-el-terremoto-en-cali-costaria-198320-millones-ocho-sedes-tienen-danos-graves-y-181-menores-0324.html"
+    },
     {
       "id": "co-20261202-eltiempo-univalle-34-estudiantes-vivienda",
       "fecha": "2026-12-02",
