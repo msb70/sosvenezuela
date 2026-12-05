@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261205-elnacional-rfef-unicef-ninos-damnificados",
+      "fecha": "2026-12-05",
+      "titulo": "La Federación Española de Fútbol dona la taquilla del amistoso femenino España-Venezuela a un proyecto de Unicef para niños damnificados",
+      "resumen": "La Real Federación Española de Fútbol donará la recaudación íntegra del amistoso entre las selecciones femeninas de España y Venezuela, disputado el 4 de diciembre en A Coruña, al proyecto «Jugando para recuperarnos» de Unicef, según EFE recogida por El Nacional. Los fondos financiarán espacios deportivos seguros en Venezuela para la protección y el bienestar psicosocial de los niños afectados por los terremotos de junio.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/futbol-femenino-unira-a-espana-y-venezuela-en-una-jornada-solidaria-a-favor-de-ninos-damnificados-por-los-terremotos/"
+    },
+    {
+      "id": "ve-20261205-elnacional-residencias-caribe-marcos-pinango",
+      "fecha": "2026-12-05",
+      "titulo": "Brigadistas voluntarios recuperan el cuerpo de un hombre en Residencias Caribe, en Caraballeda, a casi seis meses de los terremotos",
+      "resumen": "Rescatistas voluntarios de los Cascos Rojos extrajeron el viernes 4 de diciembre el cuerpo de Marcos Piñango de los escombros de Residencias Caribe, en Caraballeda (La Guaira), tras varias horas de maniobras con maquinaria pesada, según la periodista Maryorin Méndez citada por El Nacional. Piñango era esposo de Enma Milagros de Piñango, cuyo cuerpo fue hallado el 10 de noviembre en la misma urbanización; en las labores colaboran también UB26, Topos Aztecas y Team Adrenalina.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Balance y cifras",
+      "url": "https://www.elnacional.com/2026/12/hallaron-cuerpo-de-un-hombre-entre-los-escombros-de-residencias-caribe-a-casi-seis-meses-desde-los-terremotos/"
+    },
+    {
+      "id": "ve-20261204-oim-sitrep-33",
+      "fecha": "2026-12-04",
+      "titulo": "La OIM publica su Reporte de Situación N.° 33 sobre la respuesta a los terremotos (1 al 30 de noviembre)",
+      "resumen": "La OIM informa de la transición desde la gestión de campamentos planificados hacia un enfoque territorial en las comunidades: en José María Vargas se firmaron 22 actas de salida voluntaria y el campamento Campo de Golf cerró noviembre con 292 personas (110 familias) tras nuevas adjudicaciones de vivienda y subsidios; en César Nieves avanzó el desmontaje. La asistencia acumulada de alojamiento y artículos no alimentarios llegó a 2.390 familias en 10 comunidades de La Guaira, con 3.976 lonas y 2.380 kits de herramientas distribuidos, entre otros insumos, según el reporte publicado en ReliefWeb.",
+      "fuente": "OIM · ReliefWeb",
+      "tipoFuente": "oficial",
+      "tipo": "oficial",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-republica-bolivariana-de-respuesta-terremotos-reporte-de-situacion-33-01-al-30-de-noviembre-de-2026"
+    },
+    {
+      "id": "ve-20261204-elnacional-world-central-kitchen-la-guaira",
+      "fecha": "2026-12-04",
+      "titulo": "World Central Kitchen reactiva durante diciembre la ayuda alimentaria a los damnificados del último refugio activo de La Guaira",
+      "resumen": "World Central Kitchen anunció el 3 de diciembre que, junto a la ONG Remar, proveerá durante todo diciembre proteínas, frutas, agua y apoyo logístico para servir dos comidas diarias a las cerca de 350 personas que, según la organización, siguen en el refugio del antiguo campo de golf de La Guaira, recoge El Nacional. WCK afirma haber distribuido más de 1,7 millones de comidas en Venezuela desde el inicio de la emergencia.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/world-central-kitchen-reactiva-distribucion-de-comidas-para-damnificados-en-la-guaira/"
+    },
     {
       "id": "ve-20261203-elnacional-pdna-21945-millones-reconstruccion",
       "fecha": "2026-12-03",
