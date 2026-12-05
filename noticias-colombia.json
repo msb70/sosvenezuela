@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261205-eltiempo-matecana-reconstruccion-20000-millones",
+      "fecha": "2026-12-05",
+      "titulo": "La reconstrucción del aeropuerto Matecaña de Pereira tras el terremoto supera los $20.000 millones",
+      "resumen": "OPAM, concesionario del Aeropuerto Internacional Matecaña, ha invertido unos 20.000 millones de pesos en reparar la terminal, que sufrió afectaciones en elementos no estructurales del edificio de pasajeros por el sismo del 10 de agosto. Según el aeropuerto, el contrato de concesión, vigente hasta 2037, obliga al operador a asumir el coste de las reparaciones, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/la-reconstruccion-del-aeropuerto-internacional-matecana-ya-supera-los-20-mil-millones-de-pesos-3607256"
+    },
+    {
+      "id": "co-20261205-elpais-cali-tercer-pago-presencial-9-diciembre",
+      "fecha": "2026-12-05",
+      "titulo": "Los damnificados del terremoto en Cali podrán cobrar en persona el tercer pago de $1.050.000 desde el 9 de diciembre",
+      "resumen": "Los hogares afectados por el sismo del 10 de agosto que reciben el apoyo de $1.050.000 a través de Gane-SuperGIROS podrán reclamar el tercer pago de forma presencial a partir del miércoles 9 de diciembre. La Alcaldía de Cali habilitará más de 80 puntos de pago y un punto de atención masiva en el centro comercial Cosmocentro; los beneficiarios deben cumplir los requisitos de la UNGRD, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/familias-afectadas-por-el-sismo-en-cali-recibiran-nuevo-desembolso-asi-podran-reclamar-el-tercer-pago-0544.html"
+    },
     {
       "id": "co-20261204-infobae-manizales-demoliciones-catedral",
       "fecha": "2026-12-04",
@@ -12,6 +34,50 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.infobae.com/colombia/2026/12/04/manizales-recibira-18000-millones-para-demoliciones-tras-el-terremoto-1000-millones-seran-para-la-catedral/"
+    },
+    {
+      "id": "co-20261204-infobae-bomberos-bogota-100-rescatistas",
+      "fecha": "2026-12-04",
+      "titulo": "Los Bomberos de Bogotá hacen balance del despliegue de 100 rescatistas a Cali y Pereira tras el terremoto",
+      "resumen": "El Cuerpo Oficial de Bomberos de Bogotá movilizó a 100 integrantes hacia Cali y Pereira para atender la emergencia del terremoto de magnitud 7,4 del 10 de agosto, con epicentro en San José del Palmar (Chocó), sin interrumpir la atención en la capital. El sargento Óscar Aragón explicó que el operativo dejó lecciones sobre cómo trasladar equipos especializados y mantener a la vez la respuesta local, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Rescates y búsqueda",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/04/ese-dia-estaremos-preparados-la-leccion-que-dejo-el-terremoto-del-10-de-agosto-al-cuerpo-de-bomberos-de-bogota-que-movilizo-a-100-de-sus-integrantes/"
+    },
+    {
+      "id": "co-20261204-eltiempo-eden-juguetes-ninos-damnificados",
+      "fecha": "2026-12-04",
+      "titulo": "Donan $52 millones y más de 300 juguetes para espacios de juego de niños damnificados en Quibdó y el Valle del Cauca",
+      "resumen": "El centro comercial El Edén y Edentainment se aliaron con la Corporación Juego y Niñez para entregar 52 millones de pesos y más de 300 juguetes destinados a niños damnificados. Los recursos financiarán espacios lúdicos y actividades de acompañamiento para menores en Quibdó y municipios del Valle del Cauca, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/cultura/gente/el-eden-y-edentainment-entregaran-52-millones-y-mas-de-300-juguetes-para-ayudar-a-ninos-damnificados-3607134"
+    },
+    {
+      "id": "co-20261204-elpais-suma-tu-gota-agua-potable",
+      "fecha": "2026-12-04",
+      "titulo": "La campaña ‘Suma tu Gota’ busca reunir cinco millones de litros de agua potable para damnificados del terremoto",
+      "resumen": "Tras entregar 4,5 millones de litros de agua potable y más de un millón de productos de higiene después del sismo del 10 de agosto, Procter & Gamble lanzó una segunda fase de la campaña ‘Suma tu Gota’. La iniciativa, abierta a ciudadanos, comercios y organizaciones humanitarias entre el 21 de noviembre de 2026 y el 31 de enero de 2027, pretende reunir cinco millones de litros, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/colombia/suma-tu-gota-asi-pueden-los-colombianos-contribuir-a-la-donacion-de-cinco-millones-de-litros-de-agua-potable-para-damnificados-0453.html"
+    },
+    {
+      "id": "co-20261204-elpais-mio-cable-reductor-90",
+      "fecha": "2026-12-04",
+      "titulo": "La revisión del reductor del MÍO Cable avanza al 90 %, pero aún no hay fecha para reanudar el servicio tras el terremoto",
+      "resumen": "El MÍO Cable de Cali sigue fuera de servicio desde el 10 de agosto, cuando el desplome de la cubierta de la estación motriz por el terremoto sobrecargó sus componentes. La revisión del reductor, la pieza que transmite el movimiento al cable de las cabinas, avanza en un 90 %, aunque no hay fecha para reabrir el sistema, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/avanza-la-reparacion-del-mio-cable-la-revision-de-un-componente-fundamental-avanza-en-un-90-tras-el-terremoto-0410.html"
     },
     {
       "id": "co-20261204-elpais-escombrera-calle-5-cierre",
