@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261206-elpais-cali-rehimac-demoliciones",
+      "fecha": "2026-12-06",
+      "titulo": "Rehimac, la empresa familiar caleña que pasó de vender repuestos a demoler los edificios dañados por el terremoto",
+      "resumen": "Rehimac, una empresa familiar que nació hace tres décadas en un pequeño local de repuestos, puso su maquinaria y sus trabajadores al servicio de Cali tras el sismo del 10 de agosto, primero en rescates y ayuda humanitaria. Hoy es una de las compañías contratadas por el Fondo Milagro y la Alcaldía para demoler edificios y casas en riesgo de colapso, como el edificio Cali Express de la Calle Novena, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/de-vender-repuestos-a-demoler-los-edificios-que-dejo-el-terremoto-0617.html"
+    },
     {
       "id": "co-20261205-eltiempo-matecana-reconstruccion-20000-millones",
       "fecha": "2026-12-05",
@@ -12,6 +23,17 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/la-reconstruccion-del-aeropuerto-internacional-matecana-ya-supera-los-20-mil-millones-de-pesos-3607256"
+    },
+    {
+      "id": "co-20261205-eltiempo-denuncias-subsidios-no-damnificados",
+      "fecha": "2026-12-05",
+      "titulo": "Denuncian que personas no damnificadas por el terremoto están cobrando los subsidios del Gobierno",
+      "resumen": "A punto de cumplirse cuatro meses del sismo y tras unas dos entregas de los apoyos económicos del Gobierno nacional, surgen quejas por demoras, familias excluidas del censo y denuncias de beneficiarios con varias propiedades. El alcalde de Filandia (Quindío), Duberney Pareja, reclamó a la UNGRD no haber cruzado los listados con el Sisbén, y alcaldes y familias piden reabrir los registros de damnificados, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/personas-no-damnificadas-por-el-terremoto-estan-recibiendo-subsidios-las-denuncias-en-algunas-regiones-afectadas-3607290"
     },
     {
       "id": "co-20261205-elpais-cali-tercer-pago-presencial-9-diciembre",
