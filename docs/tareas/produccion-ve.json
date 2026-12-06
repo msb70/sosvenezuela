@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261206-elnacional-venexos-cena-rescatistas-caraballeda",
+      "fecha": "2026-12-06",
+      "titulo": "La Fundación Venexos reúne a más de 160 rescatistas en Caraballeda en reconocimiento a las labores de búsqueda tras los terremotos",
+      "resumen": "La Fundación Venexos ofreció el 5 de diciembre una cena a más de 160 rescatistas en la parroquia Caraballeda, estado La Guaira, entre ellos integrantes de los equipos Adrenalina y Máquina de Hierro, que continúan la búsqueda y recuperación de víctimas del doble sismo, según El Nacional. La organización informó que la actividad inicia un cronograma de atención que se replicará en otras localidades de La Guaira donde siguen activas las labores de recuperación de cuerpos.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/fundacion-venexos-reunio-a-mas-de-160-rescatistas-y-ofrecio-cena-navidena-en-caraballeda/"
+    },
     {
       "id": "ve-20261205-elnacional-rfef-unicef-ninos-damnificados",
       "fecha": "2026-12-05",
@@ -23,6 +34,17 @@
       "tipo": "noticia",
       "categoria": "Balance y cifras",
       "url": "https://www.elnacional.com/2026/12/hallaron-cuerpo-de-un-hombre-entre-los-escombros-de-residencias-caribe-a-casi-seis-meses-desde-los-terremotos/"
+    },
+    {
+      "id": "ve-20261205-elnacional-funvisis-68-sismos",
+      "fecha": "2026-12-05",
+      "titulo": "Funvisis contabiliza 68 sismos entre el 27 de noviembre y el 3 de diciembre",
+      "resumen": "Funvisis registró 68 movimientos telúricos en Venezuela entre el 27 de noviembre y el 3 de diciembre: 30 de magnitud entre 3,0 y 3,9, 37 por debajo de 3,0 y uno entre 4,0 y 4,9, según su balance periódico recogido por El Nacional. El organismo reportó además un sismo de magnitud 3,5 el sábado 5 de diciembre, sin heridos ni daños informados.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2026/12/sismo-de-magnitud-3-5-se-registro-en-venezuela-este-sabado-segun-funvisis/"
     },
     {
       "id": "ve-20261204-oim-sitrep-33",
