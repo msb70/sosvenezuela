@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261207-elnacional-protesis-ortoprotecnica-amputados",
+      "fecha": "2026-12-07",
+      "titulo": "Fundaciones de Venezuela y Colombia impulsan un fondo de dos millones de dólares para entregar prótesis a amputados por los terremotos",
+      "resumen": "La Fundación Juan Pablo Dos Santos (Venezuela) y CIREC (Colombia) promueven un fondo de dos millones de dólares para dotar sin costo de prótesis a quienes perdieron extremidades en los terremotos del 24 de junio; el taller caraqueño Ortoprotécnica, que fabrica las piezas y atiende la rehabilitación, registra cientos de solicitudes, según un reportaje de El País recogido por El Nacional. Cada equipo cuesta entre 3.500 y 25.000 dólares según la complejidad clínica, y el taller suma padrinos para costearlos.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Salud",
+      "url": "https://www.elnacional.com/2026/12/pacientes-que-perdieron-extremidades-en-el-doble-terremoto-de-la-guaira-vuelven-a-caminar/"
+    },
     {
       "id": "ve-20261206-elnacional-venexos-cena-rescatistas-caraballeda",
       "fecha": "2026-12-06",
