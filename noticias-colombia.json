@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261207-eltiempo-quimbaya-velitas-reconstruccion",
+      "fecha": "2026-12-07",
+      "titulo": "Quimbaya mantiene su Festival de Velas y Faroles como homenaje a la recuperación tras el terremoto",
+      "resumen": "Pese a los daños en infraestructura que dejó el sismo del 10 de agosto en el Eje Cafetero, Quimbaya (Quindío) celebra su Festival de Velas y Faroles, que este año, bajo el lema «Festival de todos, un homenaje a Quimbaya», está dedicado a la resiliencia, la solidaridad y la reconstrucción. El alcalde Juan Manuel Rodríguez Brito informó de 150 cuadras iluminadas; Armenia y Salamina (Caldas) también mantienen sus alumbrados, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-eje-cafetero-tendra-su-tradicional-alumbrado-del-7-y-8-de-diciembre-quimbaya-se-ilumina-en-el-dia-de-velitas-y-se-recupera-del-terremoto-3607709"
+    },
+    {
+      "id": "co-20261207-elpais-cali-fiscalia-indagacion-donaciones-activa",
+      "fecha": "2026-12-07",
+      "titulo": "La Fiscalía aclara que sigue activa la indagación por el manejo de las donaciones del terremoto",
+      "resumen": "La Fiscalía General de la Nación precisó que continúa abierta la investigación por presuntas irregularidades en la administración de los recursos destinados a los damnificados del sismo del 10 de agosto, vinculada a la fundación de la primera dama. El expediente archivado en Barranquilla corresponde a otro caso, relativo al uso comercial de la denominación de primera dama en la publicidad de una firma de abogados, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/judicial/fiscalia-aclara-que-sigue-activa-indagacion-por-recursos-del-terremoto-pese-a-archivo-de-otro-caso-contra-ana-lucia-pineda-0747.html"
+    },
     {
       "id": "co-20261206-elpais-cali-rehimac-demoliciones",
       "fecha": "2026-12-06",
@@ -12,6 +34,17 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.elpais.com.co/cali/de-vender-repuestos-a-demoler-los-edificios-que-dejo-el-terremoto-0617.html"
+    },
+    {
+      "id": "co-20261206-elpais-cali-113-edificaciones-riesgo-colapso",
+      "fecha": "2026-12-06",
+      "titulo": "Cali tiene 113 edificaciones en riesgo de colapso por el terremoto y la cifra podría llegar a 150",
+      "resumen": "El secretario de Gestión del Riesgo de Cali, Ricardo Peñuela, informó que 113 edificaciones están en riesgo de colapso tras el sismo del 10 de agosto, que podrían ser hasta 150, y que por ahora se han demolido 25. La Alcaldía ha invertido 10.000 millones de pesos y el resto de las demoliciones se espera financiar con el Fondo Milagro, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/cali-113-edificaciones-en-riesgo-de-colapso-tras-el-terremoto-la-cifra-podria-llegar-a-150-0620.html"
     },
     {
       "id": "co-20261205-eltiempo-matecana-reconstruccion-20000-millones",
