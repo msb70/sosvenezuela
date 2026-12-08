@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261208-infobae-oro-banco-inglaterra-reconstruccion",
+      "fecha": "2026-12-08",
+      "titulo": "Las delegaciones de la mesa de diálogo acuerdan que el Banco Central disponga del oro retenido en Londres para la reconstrucción tras los terremotos",
+      "resumen": "Las delegaciones del Gobierno y de la oposición que participan en la mesa de diálogo nacional reconocieron al Banco Central de Venezuela como la única autoridad para disponer del oro retenido en el Banco de Inglaterra, unas 31 toneladas, y notificaron la decisión ante el tribunal competente en Reino Unido, según un comunicado conjunto recogido por Infobae. Las partes expresaron su voluntad de destinar esos activos a la reconstrucción y a la atención de las víctimas del doble terremoto del 24 de junio; el acuerdo se anunció tras una reunión en Caracas con el subsecretario británico para las Américas, Chris Elmore.",
+      "fuente": "Infobae",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/venezuela/2026/12/08/el-gobierno-y-la-oposicion-venezolana-aprobaron-que-el-banco-central-disponga-del-oro-retenido-en-inglaterra/"
+    },
+    {
+      "id": "ve-20261208-elnacional-520-viviendas-damnificados",
+      "fecha": "2026-12-08",
+      "titulo": "El Ministerio de Hábitat y Vivienda adjudica 520 viviendas a familias damnificadas por los terremotos en cuatro entidades",
+      "resumen": "El Ejecutivo entregó el lunes 7 de diciembre 520 viviendas a familias damnificadas por los terremotos del 24 de junio, de forma simultánea en el Distrito Capital, Miranda, Barinas y Zulia, según el balance del Ministerio de Hábitat y Vivienda recogido por El Nacional; entre ellas, 45 apartamentos en Barinas, 40 en Zulia y 40 en el municipio Cristóbal Rojas (Miranda). El Gobierno informó el 1 de diciembre de la recuperación de 9.000 viviendas y proyecta entregar otras 4.000 antes de fin de año, con el objetivo de que las familias que siguen en campamentos se muden antes de esa fecha.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/delcy-rodriguez-entrego-520-viviendas-a-familias-damnificadas-por-terremotos/"
+    },
+    {
+      "id": "ve-20261207-elnacional-terminal-terrestre-la-guaira",
+      "fecha": "2026-12-07",
+      "titulo": "Reabre el Terminal Terrestre de La Guaira tras 163 días cerrado por los daños de los terremotos",
+      "resumen": "El Terminal Terrestre de La Guaira reanudó sus operaciones tras 163 días cerrado por los daños estructurales del doble terremoto del 24 de junio, con 22 rutas nacionales y las líneas urbanas hacia Caraballeda, Naiguatá y Caruao, según el balance oficial recogido por El Nacional. La reapertura recupera más de 400 empleos directos; el gobernador José Alejandro Terán anunció el próximo inicio de la reconstrucción del Terminal Terrestre de Catia La Mar, con un plazo estimado de seis meses.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elnacional.com/2026/12/reabren-el-terminal-terrestre-de-la-guaira-tras-permanecer-163-dias-cerrado-por-los-danos-del-doble-terremoto-de-junio/"
+    },
     {
       "id": "ve-20261207-elnacional-protesis-ortoprotecnica-amputados",
       "fecha": "2026-12-07",
