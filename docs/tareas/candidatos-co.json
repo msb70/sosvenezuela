@@ -1,10 +1,19 @@
 {
-  "generado": "2026-12-08T19:25:10+00:00",
+  "generado": "2026-12-09T01:48:40+00:00",
   "pais": "co",
   "dias": 2,
   "fuentes_leidas": 9,
   "fuentes_totales": 9,
   "candidatos": [
+    {
+      "fuente": "Infobae",
+      "titulo": "OpenAI pone como ejemplo a Colombia y el buen uso de la IA tras el terremoto de 7.4",
+      "url": "https://www.infobae.com/tecno/2026/12/08/openai-pone-como-ejemplo-a-colombia-y-el-buen-uso-de-la-ia-tras-el-terremoto-de-74/",
+      "fecha": "2026-12-08",
+      "resumen_feed": "Angélica Viña-Albarracín creó ColombiaAyuda con ChatGPT y Codex en 48 horas para centralizar información sobre necesidades, organizaciones y formas de colaborar tras el sismo",
+      "cuerpo": "Escuchar Puntos clave Resumen OpenAI descató el uso de la IA para desarrollar aplicaciones de ayuda durante desastres naturales. REUTERS/Dado Ruvic/Illustration/File Photo 08 Dic, 2026 04:46 p. m. EST Guardar OpenAI presentó el caso de ColombiaAyuda como un ejemplo de cómo la inteligencia artificial puede servir para organizar información y apoyar la respuesta comunitaria tras una emergencia. La plataforma nació después del terremoto de magnitud 7,4 que sacudió el occidente de Colombia el 10 de agosto de 2026: en solo dos días , la neurocientífica y gerente de productos de IA Angélica Viña-Albarracín usó ChatGPT y Codex para crear un sitio que reuniera actualizaciones y formas de colaborar. Viña-Albarracín vive en Nueva York, pero el sismo la preocupó por sus vínculos familiares con Quimbaya, en el departamento del Quindío, donde creció su abuela . Durante los días posteriores al terremoto, encontraba información en redes sociales, aunque le resultaba difícil distinguir qué datos eran confiables y cómo ayudar desde lejos. PUBLICIDAD El terremoto tuvo su epicentro cerca de San José del Palmar, en Chocó, y se sintió en distintas zonas del país. El Servicio Geológico Colombiano informó que alcanzó una magnitud de 7,4 y una profundidad de 103 kilómetros. La páginas web ColombiaAyuda se desarrolló en solo 48 horas gracias a Codex y ChatGPT tras el terromoto que sacudió dicho país. Cómo ChatGPT y Codex ayudaron a crear ColombiaAyuda La experiencia de Viña-Albarracín con herramientas de IA para investigar y analizar datos le dio una idea: construir un punto de consulta que ayudara a las personas a entender qué ocurría y cómo contribuir a los esfuerzos de ayuda . Con ChatGPT y Codex, una herramienta de OpenAI para trabajar con código, desarrolló ColombiaAyuda en 48 horas. El si",
+      "http_ok": true
+    },
     {
       "fuente": "El Tiempo",
       "titulo": "Fundación Bolívar Davivienda destina más de $1.000 millones a obras en Chocó, Valle y el Eje Cafetero para reconstrucción del terremoto",
@@ -33,39 +42,12 @@
       "http_ok": true
     },
     {
-      "fuente": "El País (Cali)",
-      "titulo": "Fiscalía aclara que sigue activa indagación por recursos del terremoto pese a archivo de otro caso contra Ana Lucía Pineda",
-      "url": "https://www.elpais.com.co/judicial/fiscalia-aclara-que-sigue-activa-indagacion-por-recursos-del-terremoto-pese-a-archivo-de-otro-caso-contra-ana-lucia-pineda-0747.html",
-      "fecha": "2026-12-07",
-      "resumen_feed": "",
-      "cuerpo": "Judicial Fiscalía aclara que sigue activa indagación por recursos del terremoto pese a archivo de otro caso contra Ana Lucía Pineda El ente investigador precisó que el archivo ordenado en Barranquilla corresponde a otro expediente, relacionado con el presunto uso comercial de la denominación de primera dama en publicidad de una firma de abogados. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias La Fiscalía archivó una investigación contra la primera dama Ana Lucía Pineda, pero confirmó que continúa la indagación por presuntas irregularidades en el manejo de los recursos destinados a los damnificados del terremoto. | Foto: Montaje El Páis Esther Andrea Moreno Mosquera 7 de dic de 2026, 02:15 p. m. Actualizado el 7 de dic de 2026, 02:15 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Identifican a las tres víctimas de la masacre en Rozo, Palmira: esta es la principal hipótesis del ataque 2 . Doble homicidio en Yumbo: identifican a las víctimas de la balacera en una gallera 3 . Abatieron a alias ‘Chejo’ en Anorí, Antioquia: era hombre de confianza de ‘Calarcá’ 4 . 14 señalados integrantes del grupo delincuencial organizado Los 10BIS fueron capturados 5 . Capturado alias Comando 90 en un operativo adelantado en el municipio de Albania, La Guajira La Fiscalía General de la Nación aclaró que continúa activa la investigación por presuntas irregularidades en el manejo de los recursos destinados a atender a las personas afectadas por el terremoto que impactó a varios municipios del suroccidente del país. El pronunciamiento se produjo luego de que se conociera el archivo de una indagación contra Ana Lucía Pineda, primera dama de la República, lo que generó confusión sobre el alcance de las decisiones judiciales. A ",
-      "http_ok": true
-    },
-    {
       "fuente": "El Colombiano",
       "titulo": "Abatieron en Antioquia a alias Chejo, responsable del asesinato de 13 policías en ataque a helicóptero",
       "url": "https://www.elcolombiano.com/antioquia/alias-chejo-abatido-cabecilla-frente-36-disidencias-farc-anori-campamento-ND44560782",
       "fecha": "2026-12-07",
       "resumen_feed": "",
       "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Reportan temblor en Guatemala de magnitud 5,0 este domingo 6 de diciembre: conozca el epicentro y los detalles del sismo",
-      "url": "https://www.eltiempo.com/mundo/latinoamerica/reportan-temblor-en-guatemala-de-magnitud-5-0-este-domingo-6-de-diciembre-conozca-el-epicentro-y-los-detalles-del-sismo-3607504",
-      "fecha": "2026-12-06",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Reportan temblor en Guatemala de magnitud 5,0 este domingo 6 de diciembre: conozca el epicentro y los detalles del sismo El movimiento telúrico se registró a las 20:08 (hora local) y tuvo una profundidad de 223 kilómetros. SGC entregó detalles del movimiento telúrico en Guatemala. Foto: Servicio Geológico Colombiano/ Istock. Link Nathalia Andrea Díaz Guzmán 06.12.2026 22:11 Actualizado: 06.12.2026 22:11 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información El Servicio Geológico Colombiano reportó un sismo internacional en la noche de este domingo 6 de diciembre. De acuerdo con el boletín emitido por la entidad en su cuenta oficial de X, el movimiento telúrico registró una magnitud de 5,0. El epicentro del movimiento se localizó en Santa Ana Huista, Guatemala, en la frontera con México y ocurrió sobre las 8:08 p.m. (hora local) LEA TAMBIÉN Fuerte temblor en Panamá hoy, 3 de diciembre: SGC reportó sismo de magnitud mayor a 5,0; conozca la profundidad y los detalles Geraldine Bajonero Vásquez",
-      "http_ok": true
-    },
-    {
-      "fuente": "El País (Cali)",
-      "titulo": "Cali: 113 edificaciones en riesgo de colapso tras el terremoto, la cifra podría llegar a 150",
-      "url": "https://www.elpais.com.co/cali/cali-113-edificaciones-en-riesgo-de-colapso-tras-el-terremoto-la-cifra-podria-llegar-a-150-0620.html",
-      "fecha": "2026-12-06",
-      "resumen_feed": "",
-      "cuerpo": "Cali Cali: 113 edificaciones en riesgo de colapso tras el terremoto, la cifra podría llegar a 150 Ricardo Peñuela, secretario de Gestión del Riesgo, aseguró que de momento van 25 edificios demolidos. La Alcaldía invirtió $10 mil millones. El resto, se espera que se ejecute con recursos del Fondo Milagro Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias Demuelen parcialmente el histórico Colegio San Luis Gonzaga en el oeste de Cali tras daños por terremoto El Colegio San Luis Gonzaga, ubicado en el oeste de Cali, está siendo sometido a una demolición parcial debido a las graves afectaciones estructurales que sufrió a causa del reciente terremoto. La emblemática institución educativa, que cuenta con aproximadamente 129 años de fundación, requirió esta intervención de urgencia para mitigar riesgos y garantizar la seguridad de los habitantes y transeúntes del sector. Para ejecutar estas labores técnicas, la empresa REHIMAC asumió la responsabilidad de los trabajos de demolición. El equipo de especialistas avanza en el desmonte controlado de las áreas comprometidas de la tradicional edificación, la cual ha formado a múltiples generaciones de caleños durante más de un siglo. Las autoridades locales y la comunidad educativa siguen atentas el desarrollo de las obras, a la espera de concluir la etapa de mitigación para evaluar las condiciones finales del plantel y definir los pasos a seguir en su recuperación. | Foto: Jorge Orozco / El País Redacción El País 6 de dic de 2026, 04:17 p. m. Actualizado el 6 de dic de 2026, 10:11 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Así se iluminará Cali esta Navidad: estos son los sitios donde podrá disfrutar del alumbrado 2026 2 . Ataque contra agentes de tránsito en Cali:",
       "http_ok": true
     }
   ]
