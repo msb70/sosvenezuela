@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261209-semana-aseguradoras-2-5-billones",
+      "fecha": "2026-12-09",
+      "titulo": "Las aseguradoras elevan a $2,5 billones los pagos por daños del terremoto del 10 de agosto",
+      "resumen": "Los pagos de las aseguradoras por los daños del terremoto del 10 de agosto alcanzan ya los $2,5 billones, frente a los $2,02 billones reportados a comienzos de diciembre, informa Semana, que repasa cómo avanzan las indemnizaciones a los afectados.",
+      "fuente": "Semana",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/aseguradoras-han-pagado-25-billones-por-danos-del-terremoto-de-agosto-como-avanzan-las-indemnizaciones/202637/"
+    },
+    {
+      "id": "co-20261209-eltiempo-gardeazabal-biblioteca-terremoto",
+      "fecha": "2026-12-09",
+      "titulo": "Gustavo Álvarez Gardeazábal regala su biblioteca de 72 años, rescatada de los escombros del terremoto",
+      "resumen": "El escritor y exgobernador del Valle Gustavo Álvarez Gardeazábal ha dejado a disposición del público, sin costo ni trámites, los libros recuperados de los escombros de su vivienda tras el sismo del 10 de agosto, a la entrada de su finca El Porce, en la vía Riofrío-Roldanillo. Según explicó en una columna, los daños, la falta de una institución que recibiera la colección y de recursos para reconstruir el espacio motivaron la decisión, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/gustavo-alvarez-gardeazabal-escritor-regala-su-biblioteca-de-72-anos-tras-el-terremoto-de-agosto-y-deja-los-libros-en-carretera-del-valle-del-cauca-3608022"
+    },
     {
       "id": "co-20261207-eltiempo-quimbaya-velitas-reconstruccion",
       "fecha": "2026-12-07",
