@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261209-elnacional-redvital-odontologia-la-guaira",
+      "fecha": "2026-12-09",
+      "titulo": "Una jornada odontológica de Fundación Redvital y la ONG puertorriqueña Dentistas al Rescate atiende a más de 450 pacientes en La Guaira",
+      "resumen": "La Fundación Redvital, con el Colegio de Odontólogos de Venezuela, el IVSS y la organización puertorriqueña Dentistas al Rescate, atendió a más de 450 niños y adultos en el sector Aeropuerto de La Guaira, con exodoncias y cirugías como extracción de cordales, según El Nacional. La jornada forma parte del plan de apoyo que la fundación mantiene en el estado desde los terremotos del 24 de junio, que incluye entrega de insumos médicos, medicamentos y alimentos.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Salud",
+      "url": "https://www.elnacional.com/2026/12/fundacion-redvital-y-misioneros-puertorriquenos-brindan-atencion-odontologica-a-450-pacientes-en-la-guaira/"
+    },
+    {
+      "id": "ve-20261209-elnacional-1793-viviendas-entregadas",
+      "fecha": "2026-12-09",
+      "titulo": "El Ministerio de Hábitat y Vivienda reporta 1.793 de las 4.000 viviendas prometidas para 2026 entregadas a damnificados por los terremotos",
+      "resumen": "La ministra de Hábitat y Vivienda, Paola Posani, informó en VTV que hasta el lunes 7 de diciembre se habían entregado 1.793 de las 4.000 viviendas comprometidas para este año a familias damnificadas por el doble terremoto del 24 de junio, sin precisar cuántas son nuevas y cuántas corresponden a arrendamiento o reubicación temporal, según El Nacional. Posani ratificó la meta de completar las 4.000 antes de fin de diciembre y anunció que ya están iniciadas obras de 6.000 viviendas para 2027.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/gobierno-venezolano-ha-entregado-1-793-de-las-4-000-viviendas-prometidas-a-damnificados-por-los-terremotos/"
+    },
+    {
+      "id": "ve-20261208-lapatilla-duelos-navidad-damnificados",
+      "fecha": "2026-12-08",
+      "titulo": "Una tanatóloga advierte de la acumulación de duelos que enfrentan en Navidad las familias afectadas por los terremotos",
+      "resumen": "La terapeuta sistémica y tanatóloga Mónica Rada explicó en Radio Fe y Alegría Noticias que las familias afectadas por el doble terremoto del 24 de junio enfrentan, además de la muerte de familiares, la pérdida de sus viviendas y recuerdos, lo que complica el proceso emocional, según La Patilla. Rada señaló que las fiestas de Navidad y Fin de Año pueden intensificar el dolor por las expectativas sociales sobre cómo comportarse en estas fechas.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Salud",
+      "url": "https://lapatilla.com/2026/12/08/familias-afectadas-por-los-sismos-en-venezuela-enfrentan-multiples-duelos-en-las-fiestas-navidenas/"
+    },
+    {
+      "id": "ve-20261208-lapatilla-cascos-rojos-residencias-caribe",
+      "fecha": "2026-12-08",
+      "titulo": "Los voluntarios de Cascos Rojos piden equipos para seguir recuperando cuerpos en Residencias Caribe, en La Guaira",
+      "resumen": "El grupo de voluntarios Cascos Rojos, que trabaja en Residencias Caribe (La Guaira) desde el 24 de junio, informó que en la última semana se extrajeron casi diez cuerpos entre su equipo y el grupo Máquina de Hierro, y que el 7 de diciembre inició la búsqueda del cuerpo de una niña en el piso 4 de un edificio, según La Patilla. Su integrante Erickson Ramírez pidió plantas eléctricas, mangueras y otros insumos para sostener la labor.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Balance y cifras",
+      "url": "https://lapatilla.com/2026/12/08/voluntarios-cascos-rojos-siguen-extrayendo-cuerpos-la-guaira-terremotos/"
+    },
     {
       "id": "ve-20261208-infobae-oro-banco-inglaterra-reconstruccion",
       "fecha": "2026-12-08",
@@ -12,6 +56,17 @@
       "tipo": "noticia",
       "categoria": "Reconstrucción",
       "url": "https://www.infobae.com/venezuela/2026/12/08/el-gobierno-y-la-oposicion-venezolana-aprobaron-que-el-banco-central-disponga-del-oro-retenido-en-inglaterra/"
+    },
+    {
+      "id": "ve-20261208-elnacional-vandalizan-donaciones-ucv",
+      "fecha": "2026-12-08",
+      "titulo": "Vandalizan en la UCV las donaciones que estudiantes reunieron para niños afectados por los terremotos en La Guaira",
+      "resumen": "Las cajas con ropa, juguetes y artículos navideños que la Federación de Centros Universitarios de la UCV había reunido para familias de La Guaira aparecieron abiertas y esparcidas en la madrugada del 8 de diciembre, según el reporte de Seguridad de la universidad recogido por El Nacional. La entrega estaba prevista para el 20 y 21 de diciembre; no se ha informado de la cantidad de productos afectados ni de si hubo denuncia ante las autoridades.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/vandalizan-donaciones-de-estudiantes-de-la-ucv-destinadas-a-ninos-afectados-por-los-terremotos-en-la-guaira/"
     },
     {
       "id": "ve-20261208-elnacional-520-viviendas-damnificados",
