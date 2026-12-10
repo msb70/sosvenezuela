@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261210-lapatilla-sismo-43-naiguata",
+      "fecha": "2026-12-10",
+      "titulo": "Funvisis reporta un sismo sentido de magnitud 4,3 a 6 kilómetros al norte de Naiguatá",
+      "resumen": "La Fundación Venezolana de Investigaciones Sismológicas (Funvisis) registró a las 5:21 pm del 10 de diciembre un sismo de magnitud 4,3 con epicentro a 6 kilómetros al norte de Naiguatá, en La Guaira, y una profundidad de 1,6 kilómetros, según La Patilla. El movimiento se sintió en sectores de Caracas como El Paraíso, La Castellana, Chacao y Las Mercedes, y en Los Teques; algunos vecinos reportaron dos sacudidas, aunque Funvisis solo registró un evento.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://lapatilla.com/2026/12/10/fuerte-temblor-de-magnitud-43-sacudio-a-varias-zonas-de-caracas-la-tarde-de-este-jueves-10dic/"
+    },
+    {
+      "id": "ve-20261210-elnacional-reino-unido-250000-libras",
+      "fecha": "2026-12-10",
+      "titulo": "Reino Unido anuncia más de 250.000 libras en ayuda para comunidades afectadas por los terremotos",
+      "resumen": "El subsecretario británico para las Américas, Chris Elmore, anunció durante una visita a La Guaira una nueva partida de más de 250.000 libras esterlinas para la recuperación de las comunidades afectadas por los terremotos del 24 de junio, según El Nacional. Los fondos se destinarán a programas de atención sanitaria y apoyo psicológico para adultos mayores afectados por el sismo y sus cuidadores.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/reino-unido-anuncia-mas-de-250-000-libras-en-ayuda-para-comunidades-afectadas-por-los-terremotos-en-venezuela/"
+    },
     {
       "id": "ve-20261209-elnacional-redvital-odontologia-la-guaira",
       "fecha": "2026-12-09",
@@ -12,6 +34,17 @@
       "tipo": "noticia",
       "categoria": "Salud",
       "url": "https://www.elnacional.com/2026/12/fundacion-redvital-y-misioneros-puertorriquenos-brindan-atencion-odontologica-a-450-pacientes-en-la-guaira/"
+    },
+    {
+      "id": "ve-20261209-elnacional-laderas-norma-sismorresistente",
+      "fecha": "2026-12-09",
+      "titulo": "El Ministerio de Hábitat y Vivienda construye viviendas en zonas de montaña de La Guaira y prepara la actualización de la norma sismorresistente",
+      "resumen": "La ministra de Hábitat y Vivienda, Paola Posani, informó en VTV que los nuevos desarrollos habitacionales para damnificados en La Guaira se levantan en zonas de montaña tras estudios geológicos y de mecánica de suelos, descartando las áreas bajas consideradas vulnerables, según El Nacional. Posani añadió que el ministerio se asesora con ingenieros estructurales para evaluar las edificaciones afectadas por los terremotos del 24 de junio y actualizar la norma sismorresistente nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/gobierno-venezolano-construye-viviendas-en-laderas-de-la-guaira-y-anuncia-actualizacion-de-la-norma-sismorresistente/"
     },
     {
       "id": "ve-20261209-elnacional-1793-viviendas-entregadas",
