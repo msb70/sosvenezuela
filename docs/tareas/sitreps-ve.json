@@ -1,6 +1,24 @@
 {
-  "generado": "2026-12-04T13:59:39+00:00",
+  "generado": "2026-12-11T21:51:32+00:00",
   "reportes": [
+    {
+      "titulo": "Reporte de Situación Venezuela, Septiembre - Octubre, 2026",
+      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/reporte-de-situacion-venezuela-septiembre-octubre-2026",
+      "fecha": "2026-12-07",
+      "texto": "sitreps/reporte-de-situaci-n-venezuela-septiembre-octubre-2026.txt"
+    },
+    {
+      "titulo": "Venezuela (Bolivarian Republic of): Earthquake Response – Situation Report #33 (1–30 November 2026)",
+      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-bolivarian-republic-earthquake-response-situation-report-33-1-30-november-2026",
+      "fecha": "2026-12-04",
+      "texto": "sitreps/venezuela-bolivarian-republic-of-earthquake-response-situati.txt"
+    },
+    {
+      "titulo": "Venezuela (República Bolivariana de): Respuesta a Terremotos – Reporte de Situación #33 (01 al 30 de noviembre de 2026)",
+      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-republica-bolivariana-de-respuesta-terremotos-reporte-de-situacion-33-01-al-30-de-noviembre-de-2026",
+      "fecha": "2026-12-04",
+      "texto": "sitreps/venezuela-rep-blica-bolivariana-de-respuesta-a-terremotos-re.txt"
+    },
     {
       "titulo": "Clúster de Protección Venezuela: Reporte mensual (Septiembre 2026)",
       "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/cluster-de-proteccion-venezuela-reporte-mensual-septiembre-2026",
@@ -30,24 +48,6 @@
       "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-republica-bolivariana-de-respuesta-terremotos-reporte-de-situacion-32-01-al-31-de-octubre-2026",
       "fecha": "2026-11-03",
       "texto": "sitreps/venezuela-rep-blica-bolivariana-de-respuesta-a-terremotos-re.txt"
-    },
-    {
-      "titulo": "Venezuela: América Latina y el Caribe — Tendencias Regionales de Movilidad (enero – junio 2026)",
-      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/america-latina-y-el-caribe-tendencias-regionales-de-movilidad-enero-junio-2026",
-      "fecha": "2026-10-21",
-      "texto": "sitreps/venezuela-am-rica-latina-y-el-caribe-tendencias-regionales-d.txt"
-    },
-    {
-      "titulo": "Venezuela: Respuesta al Terremoto en Colombia Reporte de Situación#13 | 10 de octubre de 2026",
-      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/respuesta-al-terremoto-en-colombia-reporte-de-situacion13-10-de-octubre-de-2026",
-      "fecha": "2026-10-19",
-      "texto": "sitreps/venezuela-respuesta-al-terremoto-en-colombia-reporte-de-situ.txt"
-    },
-    {
-      "titulo": "Venezuela Earthquakes Situation Report #11 (October 15, 2026)",
-      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-earthquakes-situation-report-11-october-15-2026",
-      "fecha": "2026-10-15",
-      "texto": "sitreps/venezuela-earthquakes-situation-report-11-october-15-2026.txt"
     }
   ]
 }
