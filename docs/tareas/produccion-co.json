@@ -1,7 +1,117 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261210-infobae-transparencia-1871-contratos",
+      "fecha": "2026-12-10",
+      "titulo": "Transparencia por Colombia alerta sobre 1.871 contratos de la reconstrucción por $401.207 millones",
+      "resumen": "A cuatro meses del terremoto, el cuarto informe de Transparencia Reconstruye identificó 1.871 contratos ligados a la emergencia y la reconstrucción, por $401.207 millones, en 130 municipios de 13 departamentos (corte al 7 de diciembre). Los municipios concentran 1.502 procesos por $302.020 millones, y el informe señala vacíos en la publicación de la información y en la vigilancia de los recursos del Fondo Milagro, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/10/reconstruccion-tras-el-terremoto-mas-de-1800-contratos-por-mas-de-401000-millones-presentan-alertas-por-falta-de-control-y-transparencia/"
+    },
+    {
+      "id": "co-20261210-eltiempo-rama-judicial-9000-millones-choco",
+      "fecha": "2026-12-10",
+      "titulo": "Rama Judicial, entidades públicas y fundaciones donan $9.000 millones para reconstruir viviendas en Chocó",
+      "resumen": "El presidente de la Corte Suprema, Iván Mauricio Lenis, informó que la Rama Judicial, otras entidades del Estado y las fundaciones Santo Domingo y Grupo Argos aportarán $9.000 millones para reconstruir viviendas de familias afectadas por el terremoto en Chocó; $3.000 millones salen de aportes de funcionarios de las altas cortes, la Fiscalía, la Defensoría y la Procuraduría, entre otros. Entre diciembre y enero se definirá cuántas viviendas se construirán y en qué zonas, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/justicia/rama-judicial-gobierno-y-fundaciones-entregaran-9-000-millones-para-reconstruir-viviendas-del-terremoto-en-choco-3608429"
+    },
+    {
+      "id": "co-20261210-eltiempo-fcf-3571-millones-cali",
+      "fecha": "2026-12-10",
+      "titulo": "Cali recibe $3.571 millones de la taquilla del Colombia-Chile para las víctimas del terremoto",
+      "resumen": "La Federación Colombiana de Fútbol entregó a la Alcaldía de Cali $3.571.528.392, el recaudo total de la boletería del amistoso Colombia-Chile jugado el 13 de noviembre en el estadio Pascual Guerrero, para apoyar la recuperación de las familias afectadas por el sismo del 10 de agosto, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/el-futbol-tambien-tiene-el-poder-de-transformar-vidas-cali-recibe-3-571-millones-del-duelo-colombia-chile-para-las-victimas-del-terremoto-3608300"
+    },
+    {
+      "id": "co-20261210-eltiempo-cali-cuatro-meses-rud",
+      "fecha": "2026-12-10",
+      "titulo": "Cali, a cuatro meses del terremoto: 45.138 hogares damnificados y quejas de familias que no figuran en el RUD",
+      "resumen": "La Alcaldía de Cali presentó el balance de la emergencia a cuatro meses del sismo: 45.138 hogares damnificados y 12.898 edificaciones evaluadas (11.995 urbanas y 877 rurales). Algunos damnificados denuncian que, pese a haber sido censados, no aparecen en el Registro Único de Damnificados (RUD), informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Balance y cifras",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/cuatro-meses-del-terremoto-en-cali-entregan-ayudas-pero-hay-damnificados-que-dicen-no-estar-en-el-rud-aun-vivo-con-las-grietas-y-riesgos-3608426"
+    },
+    {
+      "id": "co-20261210-elpais-cali-valle-juntos-tiendas-ara",
+      "fecha": "2026-12-10",
+      "titulo": "Gobernación del Valle y Tiendas Ara darán bonos alimentarios a 2.000 familias damnificadas",
+      "resumen": "El programa «Valle Juntos», de la Gobernación del Valle, Tiendas Ara y la Fundación Jerónimo Martins, entregará bonos alimentarios durante seis meses a 2.000 hogares damnificados por el terremoto en 15 municipios del departamento, con una inversión de $1.440 millones, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/valle/gobernacion-del-valle-y-tiendas-ara-beneficiaran-a-2000-familias-afectadas-por-el-terremoto-1049.html"
+    },
+    {
+      "id": "co-20261210-elpais-cali-propacifico-220000-millones",
+      "fecha": "2026-12-10",
+      "titulo": "ProPacífico detalla la inversión de $220.000 millones del sector privado en la reconstrucción del Valle",
+      "resumen": "ProPacífico canaliza $220.000 millones aportados por más de 43 empresas regionales y más de 1.000 personas para la emergencia y la reconstrucción en el Valle del Cauca, que se ejecutarán en cuatro años. En una primera fase se intervendrán 45 sedes educativas, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/propacifico-revela-en-que-se-ha-invertido-el-dinero-aportado-por-las-empresas-para-la-reconstruccion-1053.html"
+    },
+    {
+      "id": "co-20261210-elpais-cali-minvivienda-30000-mejoramientos",
+      "fecha": "2026-12-10",
+      "titulo": "El Gobierno anuncia 30.000 mejoramientos de vivienda y 4.000 casas nuevas para damnificados del sismo",
+      "resumen": "El Ministerio de Vivienda anunció 30.000 mejoramientos de vivienda urbanos y rurales, con recursos por $700.000 millones, y un convenio para construir 4.000 casas en sitio propio en el Valle, además de tres convocatorias para hogares damnificados. La agenda incluye Jamundí, Cali, Manizales y Santuario (Risaralda), con inversiones en agua potable, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/colombia/gobierno-anuncia-30000-mejoramientos-de-vivienda-y-4000-casas-nuevas-para-damnificados-del-sismo-1017.html"
+    },
+    {
+      "id": "co-20261210-elpais-cali-fundacion-plan-ninos",
+      "fecha": "2026-12-10",
+      "titulo": "Fundación PLAN apoya a niños y familias afectadas por el terremoto en Cali y Jamundí",
+      "resumen": "La Fundación PLAN ha desplegado en Cali y Jamundí espacios seguros para la infancia, acompañamiento psicosocial, aulas temporales, kits escolares y ayudas con alimentos, elementos de higiene y agua segura para las familias afectadas por el sismo del 10 de agosto. Según la organización, 338 niñas, niños y adolescentes han participado en sus espacios protectores, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/terremoto-en-el-valle-asi-ha-apoyado-fundacion-plan-a-ninos-y-familias-afectadas-1039.html"
+    },
+    {
+      "id": "co-20261210-elpais-cali-alcaldia-cubrira-faltantes-vivienda",
+      "fecha": "2026-12-10",
+      "titulo": "Cali cubrirá los recursos faltantes para la vivienda de los damnificados del terremoto",
+      "resumen": "Durante la entrega de 13 apartamentos en el conjunto Grosello, con el Ministerio de Vivienda y el Fondo Milagro, la Alcaldía de Cali anunció que asumirá los recursos necesarios para completar la financiación de las viviendas de las familias beneficiarias de los subsidios del Gobierno y del Fondo Milagro. Cerca de 680 familias siguen esperando una solución habitacional, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/eder-anuncio-que-cali-cubrira-los-recursos-faltantes-para-vivienda-de-damnificados-del-terremoto-1045.html"
+    },
+    {
+      "id": "co-20261210-elpais-cali-adopcion-animales-sismo",
+      "fecha": "2026-12-10",
+      "titulo": "Cali organiza una jornada de adopción de perros y gatos rescatados tras el terremoto",
+      "resumen": "Cerca de 50 perros y gatos rescatados durante la emergencia del 10 de agosto buscarán hogar en una jornada de adopción organizada por la Unidad de Protección Animal (UAEPA) de la Alcaldía de Cali los días 11, 12 y 13 de diciembre, de 9:00 a. m. a 4:00 p. m., en el Centro de Bienestar Animal, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/perros-y-gatos-sobrevivientes-del-sismo-buscan-una-segunda-oportunidad-en-cali-asi-sera-la-jornada-de-adopcion-1033.html"
+    },
     {
       "id": "co-20261209-semana-aseguradoras-2-5-billones",
       "fecha": "2026-12-09",
