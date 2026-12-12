@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261211-elnacional-servicios-normalidad-sismo",
+      "fecha": "2026-12-11",
+      "titulo": "Los servicios públicos de Caracas y La Guaira operan sin afectaciones tras el sismo de magnitud 4,3",
+      "resumen": "El vicepresidente sectorial de Obras Públicas y Servicios, Juan José Ramírez, informó que electricidad, gas, telecomunicaciones, el Metro de Caracas, el Metro de Los Teques y el sistema ferroviario funcionan con normalidad tras el sismo del 10 de diciembre, según El Nacional. En La Guaira, las estructuras dañadas por los terremotos de junio que están en proceso de demolición no presentaron novedades y continúa la remoción de escombros.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elnacional.com/2026/12/servicios-publicos-de-caracas-y-la-guaira-operan-con-normalidad-luego-del-sismo/"
+    },
+    {
+      "id": "ve-20261211-elnacional-maiquetia-2027",
+      "fecha": "2026-12-11",
+      "titulo": "El ministro de Transporte estima que la reapertura parcial de la terminal de Maiquetía llegará después del segundo semestre de 2027",
+      "resumen": "El ministro de Transporte, Francisco Garcés, declaró a Venevisión que los sistemas del Aeropuerto Internacional Simón Bolívar resultaron dañados por los terremotos y que su extensión exigirá meses de reparación, por lo que una parte de la terminal podría volver a operar después del segundo semestre de 2027, según El Nacional. Garcés descartó colapsos generalizados por el sismo de magnitud 4,3 del 10 de diciembre, pidió reportar daños adicionales a la Comisión Presidencial y adelantó que una nueva norma de construcción sismorresistente se publicará en Gaceta Oficial.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elnacional.com/2026/12/reapertura-parcial-del-aeropuerto-de-maiquetia-podria-concretarse-despues-del-segundo-semestre-de-2027/"
+    },
+    {
+      "id": "ve-20261211-elnacional-geologo-sismo-superficial",
+      "fecha": "2026-12-11",
+      "titulo": "Un geólogo atribuye a su poca profundidad la fuerza con que se sintió en Caracas el sismo de magnitud 4,3",
+      "resumen": "Feliciano De Santis, presidente de la Sociedad Venezolana de Geólogos, explicó que el sismo del 10 de diciembre se percibió con fuerza porque fue muy superficial (1,6 kilómetros de profundidad según Funvisis) y se ubicó prácticamente bajo el meridiano de Caracas, según El Nacional. El USGS calculó magnitud 4,6 y 10 kilómetros de profundidad. De Santis recordó que un sismo de esa magnitud no debería causar daños estructurales salvo en construcciones muy vulnerables y pidió revisar el estado de los edificios.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2026/12/geologo-atribuye-la-fuerza-del-sismo-del-jueves-en-caracas-a-su-poca-profundidad/"
+    },
+    {
+      "id": "ve-20261211-elnacional-coche-casas-colapso",
+      "fecha": "2026-12-11",
+      "titulo": "Colapsan dos viviendas en la parroquia Coche de Caracas tras el sismo del 10 de diciembre, sin heridos",
+      "resumen": "Dos casas del sector Laguna, en la parroquia Coche, se desplomaron la noche del 10 de diciembre tras el sismo de magnitud 4,3, sin dejar heridos, según El Nacional. Los vecinos atribuyeron el colapso a que el terreno estaba socavado por la reparación de una tubería; las autoridades acudieron al lugar pero no habían informado sobre las causas ni la atención a las familias afectadas.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elnacional.com/2026/12/dos-casas-colapsaron-en-la-parroquia-coche-de-caracas-tras-el-sismo-de-este-jueves/"
+    },
     {
       "id": "ve-20261210-lapatilla-sismo-43-naiguata",
       "fecha": "2026-12-10",
@@ -23,6 +67,28 @@
       "tipo": "noticia",
       "categoria": "Ayuda humanitaria",
       "url": "https://www.elnacional.com/2026/12/reino-unido-anuncia-mas-de-250-000-libras-en-ayuda-para-comunidades-afectadas-por-los-terremotos-en-venezuela/"
+    },
+    {
+      "id": "ve-20261210-cronicauno-temblor-evacuaciones-caracas",
+      "fecha": "2026-12-10",
+      "titulo": "El sismo de magnitud 4,3 provoca evacuaciones preventivas en Caracas sin daños reportados",
+      "resumen": "El temblor de magnitud 4,3 registrado a las 5:21 pm del 10 de diciembre con epicentro en Naiguatá llevó a ciudadanos a desalojar edificios, locales y centros comerciales en zonas de Caracas como la avenida Baralt, según Crónica.Uno. El Ejecutivo informó que no se registraron daños y la Alcaldía de Chacao reportó solo evacuaciones preventivas en sectores como El Bucaral, la avenida Francisco de Miranda y la plaza Brión.",
+      "fuente": "Crónica.Uno",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://cronica.uno/temblor-de-magnitud-4-3-causa-nerviosismo-en-caracas/"
+    },
+    {
+      "id": "ve-20261209-lapatilla-almeida-residencias-caribe",
+      "fecha": "2026-12-09",
+      "titulo": "Rescatistas voluntarios recuperan el cuerpo de Alejandro Almeida en Residencias Caribe tras 167 días bajo los escombros",
+      "resumen": "Voluntarios de Topos de Venezuela «Máquina de Hierro» terminaron la noche del 8 de diciembre la extracción del cuerpo de Alejandro José Almeida Marcano, de 30 años, que permanecía entre los escombros de Residencias Caribe, en Caraballeda, desde los terremotos del 24 de junio, según La Patilla. Los rescatistas se guiaron por marcaciones hechas con drones e inteligencia artificial, y las autoridades trasladaron el cuerpo fuera de la zona del derrumbe.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Balance y cifras",
+      "url": "https://lapatilla.com/2026/12/09/tras-167-dias-bajo-los-escombros-asi-fue-extraido-alejandro-almeida-de-residencias-caribe-en-la-guaira-video/"
     },
     {
       "id": "ve-20261209-elnacional-redvital-odontologia-la-guaira",
