@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-12",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261211-eltiempo-techo-seguro-maestros-obra",
+      "fecha": "2026-12-11",
+      "titulo": "‘Techo Seguro’ formará a maestros de obra y líderes comunitarios para reconstruir viviendas sismorresistentes",
+      "resumen": "APC Colombia y Swisscontact pusieron en marcha ‘Techo Seguro’, que formará a 40 instructores y capacitará y certificará a 100 maestros de obra y líderes comunitarios en técnicas de vivienda segura, con cinco Escuelas Territoriales en Antioquia, Risaralda y Buenaventura. Según los organizadores, el sismo dejó más de 50.000 viviendas destruidas y más de 200.000 averiadas, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/asi-capacitaran-a-maestros-de-obra-y-comunidades-para-reconstruir-viviendas-tras-el-terremoto-en-colombia-3608815",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261211-eltiempo-plazo-postulacion-vivienda-nueva",
+      "fecha": "2026-12-11",
+      "titulo": "El Ministerio de Vivienda amplía hasta el 12 de diciembre el plazo para que los damnificados se postulen a vivienda nueva",
+      "resumen": "Las familias que perdieron su casa en el terremoto del 10 de agosto tienen hasta las 11:59 de la noche del sábado 12 de diciembre para postularse a una vivienda nueva de interés social (VIS) o prioritario (VIP). También se abrió una convocatoria para que los constructores postulen sus proyectos, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/economia/sectores/amplian-hasta-este-sabado-12-de-diciembre-el-plazo-para-que-damnificados-por-el-terremoto-se-postulen-a-vivienda-nueva-3608731",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261211-eltiempo-matecana-55-avance",
+      "fecha": "2026-12-11",
+      "titulo": "La rehabilitación del aeropuerto Matecaña de Pereira alcanza el 55 % y terminará en febrero de 2027",
+      "resumen": "A casi cuatro meses del terremoto, las obras de rehabilitación del Aeropuerto Internacional Matecaña de Pereira registran un avance físico del 55 % y la recuperación total de sus espacios operativos y comerciales está prevista para febrero de 2027. Las intervenciones superan ya los $13.000 millones, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.eltiempo.com/economia/sectores/reconstruccion-del-aeropuerto-matecana-de-pereira-alcanza-55-de-avance-y-culminara-en-febrero-de-3608725",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261211-eltiempo-corte-inversiones-interjurisdiccionales",
+      "fecha": "2026-12-11",
+      "titulo": "La Corte Constitucional permite que municipios y departamentos financien la reconstrucción de otros territorios",
+      "resumen": "La Sala Plena de la Corte Constitucional avaló por unanimidad las «inversiones interjurisdiccionales sin beneficio propio», que permiten a municipios y departamentos destinar recursos a la recuperación de territorios afectados por el terremoto, con condiciones: solo podrán recibirlas los municipios identificados por la UNGRD. La Corte aprobó además otros cuatro decretos de la emergencia, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/justicia/municipios-podran-financiar-la-reconstruccion-de-otros-territorios-tras-el-terremoto-estas-son-las-condiciones-de-la-corte-3608625",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261211-elpais-cali-ungrd-343515-millones-apoyo",
+      "fecha": "2026-12-11",
+      "titulo": "La UNGRD completa el giro de $343.515 millones para los tres meses de apoyo económico a damnificados",
+      "resumen": "La UNGRD terminó de transferir $343.515 millones a los Fondos de Inversión Colectiva de seis departamentos y de Cali para pagar los tres meses de apoyo económico a las familias damnificadas por el sismo del 10 de agosto; la tercera y última fase sumó $219.389 millones. Del total, $86.484 millones corresponden al Valle del Cauca y $65.302 millones a Cali, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Balance y cifras",
+      "url": "https://www.elpais.com.co/colombia/ungrd-completa-transferencia-de-343515-millones-para-damnificados-por-el-sismo-del-10-de-agosto-recursos-llegaron-a-cali-1109.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261210-infobae-transparencia-1871-contratos",
       "fecha": "2026-12-10",
@@ -89,6 +144,17 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.elpais.com.co/cali/terremoto-en-el-valle-asi-ha-apoyado-fundacion-plan-a-ninos-y-familias-afectadas-1039.html"
+    },
+    {
+      "id": "co-20261210-elpais-cali-balance-demoliciones",
+      "fecha": "2026-12-10",
+      "titulo": "Cali, a cuatro meses del sismo: 31 edificaciones demolidas y 30 más por intervenir",
+      "resumen": "En su balance de la recuperación a cuatro meses del terremoto, la Alcaldía de Cali informó que 31 edificaciones ya fueron demolidas, otras 4 están en proceso y se alista la intervención de 30 estructuras más. También detalló los recursos para bonos alimentarios y la recuperación de colegios, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/cali/reconstruccion-de-cali-tras-el-terremoto-alcaldia-reporta-avances-en-demoliciones-colegios-y-ayudas-economicas-1012.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
     },
     {
       "id": "co-20261210-elpais-cali-alcaldia-cubrira-faltantes-vivienda",
