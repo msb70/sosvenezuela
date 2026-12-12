@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261212-lapatilla-panes-jamon-la-guaira",
+      "fecha": "2026-12-12",
+      "titulo": "El gremio panadero reparte 1.500 panes de jamón entre familias afectadas por los terremotos en La Guaira",
+      "resumen": "Panaderos de La Guaira distribuyeron 1.500 panes de jamón entre familias afectadas por los terremotos del 24 de junio, en una jornada de solidaridad navideña, informó el medio regional La Verdad de Vargas, citado por La Patilla.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/12/solidaridad-en-navidad-regalaron-panes-de-jamon-a-damnificados-por-terremotos-en-la-guaira-video/"
+    },
+    {
+      "id": "ve-20261212-lapatilla-carrera-protesis-zulia",
+      "fecha": "2026-12-12",
+      "titulo": "Diez atletas corren 330 kilómetros entre Maracaibo y Adícora para recaudar fondos de prótesis para amputados por los terremotos",
+      "resumen": "Un grupo de 10 atletas corrió sin pausas los 330 kilómetros entre Maracaibo y Adícora para recaudar donaciones destinadas a la Fundación Juan Pablo Dos Santos, que entrega prótesis, dispositivos de movilidad y rehabilitación a personas amputadas tras los terremotos del 24 de junio, según La Patilla con información de EFE. Las donaciones se recibieron mediante un código QR difundido en la transmisión en vivo del recorrido y serán administradas directamente por la fundación.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Salud",
+      "url": "https://lapatilla.com/2026/12/12/carrera-en-zulia-se-convirtio-en-campana-para-donar-protesis-a-quienes-perdieron-extremidades-por-terremotos/"
+    },
+    {
+      "id": "ve-20261212-elnacional-funvisis-84-sismos",
+      "fecha": "2026-12-12",
+      "titulo": "Funvisis contabiliza 84 sismos entre el 4 y el 10 de diciembre; el mayor, de magnitud 4,3, cerca de Naiguatá",
+      "resumen": "La Fundación Venezolana de Investigaciones Sismológicas (Funvisis) registró 84 sismos en el país entre el 4 y el 10 de diciembre, con magnitudes de entre 1,5 y 4,3, según su balance semanal recogido por El Nacional. El de mayor magnitud fue el del 10 de diciembre a las 5:21 p. m., con epicentro a seis kilómetros al norte de Naiguatá (La Guaira) y 1,6 kilómetros de profundidad, que se sintió con fuerza en Caracas.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2026/12/funvisis-detecto-84-sismos-la-ultima-semana/"
+    },
+    {
+      "id": "ve-20261212-elnacional-bid-2870-millones",
+      "fecha": "2026-12-12",
+      "titulo": "El BID aprueba un préstamo de 2.870 millones de dólares a Venezuela que incluye atender los daños de los terremotos",
+      "resumen": "El Banco Interamericano de Desarrollo aprobó el 4 de diciembre una operación de 2.870 millones de dólares para Venezuela, registrada como Programa de Estabilización Macroeconómica para el Crecimiento Económico (VE-L1064), según El Nacional. El comunicado del Ejecutivo indica que los recursos priorizarán la recuperación del sistema eléctrico y del agua potable, y contemplan atender los daños causados por los terremotos del 24 de junio.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/gobierno-confirma-prestamo-de-2-870-millones-del-bid-para-impulsar-la-recuperacion-economica-de-venezuela/"
+    },
     {
       "id": "ve-20261211-elnacional-servicios-normalidad-sismo",
       "fecha": "2026-12-11",
