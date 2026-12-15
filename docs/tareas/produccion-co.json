@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-15",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261214-eltiempo-envios-ilusion-navidad",
+      "fecha": "2026-12-14",
+      "titulo": "Campaña «Envíos de ilusión» llevará juguetes de Navidad a niños de zonas afectadas por el terremoto",
+      "resumen": "El Ministerio de Comercio, Industria y Turismo, Mercado Libre y la Fundación Solidaridad por Colombia lanzaron la campaña «Envíos de ilusión», que recibió aportes de 20.000, 50.000 pesos o el monto elegido hasta el 14 de diciembre. Con lo recaudado se compran juguetes a jugueterías de los territorios afectados, para apoyar también a los microempresarios locales, y se distribuyen en municipios de Chocó y Valle del Cauca, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/envios-de-ilusion-llevara-regalos-de-navidad-a-ninos-afectados-por-el-terremoto-en-colombia-3609224",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261214-elpais-cali-valle-propiedad-horizontal-tarifa",
+      "fecha": "2026-12-14",
+      "titulo": "El Valle reduce el costo de actualizar reglamentos de propiedad horizontal tras el terremoto",
+      "resumen": "La Asamblea Departamental del Valle del Cauca aprobó modificar tres artículos del Estatuto Tributario para que las copropiedades paguen una tarifa única de cuatro salarios mínimos en el Impuesto de Registro al modificar sus reglamentos, cuando no se alteren los coeficientes. La medida busca facilitar los ajustes que muchas requieren después del sismo y podría beneficiar a más de 3.000 copropiedades, según El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/valle/valle-del-cauca-reduce-costos-para-propiedades-horizontales-tras-el-terremoto-mas-de-3000-copropiedades-se-beneficiarian-1445.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261214-elpais-cali-sevilla-vivienda-cafeteros",
+      "fecha": "2026-12-14",
+      "titulo": "La Federación de Cafeteros entrega una vivienda nueva a una familia caficultora de Sevilla que perdió su casa en el sismo",
+      "resumen": "La Federación Nacional de Cafeteros entregó una casa a la familia de Simón López Ortega, productor de café de Sevilla (Valle del Cauca) cuya vivienda quedó reducida a escombros por el terremoto del 10 de agosto. La entrega forma parte de un programa con el que la Federación espera completar 12 viviendas para familias damnificadas durante 2026, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/valle/don-simon-vuelve-a-empezar-entregan-vivienda-a-familia-afectada-por-el-terremoto-en-sevilla-valle-1444.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261214-elpais-cali-pereira-colapso-parqueadero",
+      "fecha": "2026-12-14",
+      "titulo": "Colapsa en el centro de Pereira otra edificación evacuada por daños del terremoto del 10 de agosto",
+      "resumen": "Un inmueble de la carrera Octava con calle 16, cerca del sector del Divino Niño en el centro de Pereira, se desplomó por completo; había sido evacuado e intervenido por la Dirección de Gestión del Riesgo (DIGER) por los daños estructurales que le causó el terremoto y se usaba como parqueadero. Las autoridades ya lo tenían identificado como estructura con riesgo de colapso, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elpais.com.co/colombia/colapso-otra-edificacion-en-el-centro-de-pereira-que-estaba-en-riesgo-tras-el-terremoto-era-utilizada-como-parqueadero-1423.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261213-eltiempo-eje-cafetero-cobros-indebidos-rud",
+      "fecha": "2026-12-13",
+      "titulo": "Denuncias de cobros indebidos y giros sin reclamar en las ayudas a damnificados del Eje Cafetero; piden reabrir el RUD",
+      "resumen": "En el Eje Cafetero hay quejas por familias excluidas del Registro Único de Damnificados (RUD) y denuncias de personas solventes que figuran como beneficiarias, mientras los departamentos piden reabrir el registro. En Quindío se priorizaron 8.451 familias con 3.151.000 pesos (tres meses de arriendo), entre ellas 4.139 en Armenia, 1.652 en Quimbaya, 1.087 en Montenegro y 432 en Circasia, según El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/cobros-indebidos-y-giros-sin-reclamar-encienden-las-alarmas-en-el-eje-cafetero-como-se-estan-entregando-las-ayudas-a-los-damnificados-del-terremoto-3609083",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261212-elpais-cali-valle-caf-150-millones",
       "fecha": "2026-12-12",
