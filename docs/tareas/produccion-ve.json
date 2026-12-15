@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-15",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261214-elnacional-japon-pma-damnificados",
+      "fecha": "2026-12-14",
+      "titulo": "Japón aporta 3,3 millones de dólares al PMA para asistir a damnificados de los terremotos y reforzar comidas escolares",
+      "resumen": "El gobierno de Japón confirmó una contribución de unos 3,3 millones de dólares al Programa Mundial de Alimentos (PMA) para asistir durante 12 meses a más de 32.000 personas afectadas por los terremotos de junio en Venezuela. Según el organismo, durante tres meses se distribuirán canastas alimentarias a más de 18.000 damnificados, se sostendrán las comidas escolares de más de 14.000 alumnos y personal educativo y se adecuarán las cocinas de 120 escuelas, informó El Nacional.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/japon-aporta-usd-33-millones-al-programa-mundial-de-alimentos-para-asistencia-alimentaria-en-venezuela/"
+    },
     {
       "id": "ve-20261212-lapatilla-panes-jamon-la-guaira",
       "fecha": "2026-12-12",
