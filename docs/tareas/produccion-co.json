@@ -3,6 +3,17 @@
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
     {
+      "id": "co-20261216-eltiempo-aseguradoras-copropiedades-eje-cafetero",
+      "fecha": "2026-12-16",
+      "titulo": "Copropiedades del Eje Cafetero denuncian demoras y trabas de las aseguradoras cuatro meses después del terremoto",
+      "resumen": "Administradores y propietarios de condominios en Armenia, Pereira y Manizales denuncian demoras, tropiezos y hasta multas de las aseguradoras en el pago de las pólizas de áreas comunes por los daños del sismo del 10 de agosto. En Armenia hay edificios gravemente afectados apuntalados con guadua que no han podido iniciar reparaciones, y varios condominios han tenido que usar recursos propios para arrancar las obras, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/denuncian-trabas-y-demoras-en-pagos-de-las-aseguradoras-a-copropiedades-en-el-eje-cafetero-tras-cuatro-meses-del-terremoto-en-colombia-3609805",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
       "id": "co-20261215-eltiempo-eje-cafetero-turismo-navidad",
       "fecha": "2026-12-15",
       "titulo": "El Eje Cafetero busca recuperar el turismo en Navidad tras los daños del terremoto",
