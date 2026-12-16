@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261215-elnacional-concierto-madrid-reconstruccion",
+      "fecha": "2026-12-15",
+      "titulo": "Un concierto solidario en Madrid recaudará fondos para la reconstrucción tras los terremotos en Venezuela y Colombia",
+      "resumen": "La Casa de América de Madrid acoge el miércoles 16 de diciembre el concierto «Latido por la Reconstrucción de Colombia y Venezuela», con el Grupo Vocal Aria y el compositor Juan Antonio Simarro, impulsado por Bonsái Consultores. Lo recaudado será gestionado por Save the Children, con presencia en ambos países. El Nacional recuerda que los terremotos del 24 de junio dejaron más de 23.000 familias sin hogar en Venezuela y daños y pérdidas estimados en 14.831 millones de dólares.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/madrid-acoge-un-concierto-solidario-para-apoyar-la-reconstruccion-de-colombia-y-venezuela/"
+    },
     {
       "id": "ve-20261214-elnacional-japon-pma-damnificados",
       "fecha": "2026-12-14",
