@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261215-eltiempo-eje-cafetero-turismo-navidad",
+      "fecha": "2026-12-15",
+      "titulo": "El Eje Cafetero busca recuperar el turismo en Navidad tras los daños del terremoto",
+      "resumen": "Pese a las afectaciones del sismo del 10 de agosto, Caldas, Quindío y Risaralda esperan que la ocupación turística repunte en la temporada navideña, tras meses de caída de visitantes. En Quimbaya, donde una familia adornó con luces hasta las guaduas que apuntalan su casa averiada, el Festival de Velas y Faroles se celebró el 7 y 8 de diciembre para homenajear la resiliencia local y reactivar la economía, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-reto-del-eje-cafetero-para-atraer-turistas-en-esta-temporada-de-navidad-tras-el-terremoto-de-7-3609518",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261215-eltiempo-colpsic-duelo-navidad",
+      "fecha": "2026-12-15",
+      "titulo": "Psicólogos piden no exigir a los damnificados del terremoto que celebren la Navidad",
+      "resumen": "El Colegio Colombiano de Psicólogos (Colpsic) llamó a acompañar a las familias afectadas por el sismo del 10 de agosto, que dejó más de 776.000 damnificados, sin imponerles la obligación de celebrar, recuperar sus tradiciones o mostrarse alegres. La entidad recuerda que el duelo —por familiares, mascotas o lugares emblemáticos perdidos— es un proceso individual que no desaparece con el paso del tiempo, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Salud",
+      "url": "https://www.eltiempo.com/salud/navidad-despues-del-terremoto-cinco-recomendaciones-de-psicologos-para-acompanar-a-quienes-enfrentan-el-duelo-3609512",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261215-elpais-cali-roldanillo-mano-de-obra-viviendas",
+      "fecha": "2026-12-15",
+      "titulo": "La Gobernación del Valle envía ingenieros y obreros a reparar viviendas dañadas por el terremoto en Roldanillo",
+      "resumen": "En una nueva fase de atención en Roldanillo, ingenieros y personal de construcción de la Gobernación del Valle reparan directamente las casas averiadas por el sismo, de modo que las familias reciben tanto los materiales como la mano de obra. La medida se dirige a damnificados sin recursos para contratar trabajadores, como un vecino que había recibido tejas y perfilería pero no podía pagar su instalación, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/valle/con-ingenieros-y-trabajadores-avanzan-reparaciones-de-casas-en-roldanillo-tras-el-terremoto-1556.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261214-eltiempo-envios-ilusion-navidad",
       "fecha": "2026-12-14",
