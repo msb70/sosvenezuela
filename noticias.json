@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261216-elnacional-shigeru-ban-viviendas-carton",
+      "fecha": "2026-12-16",
+      "titulo": "El arquitecto Shigeru Ban propone viviendas de tubos de papel reciclado para los damnificados de los terremotos en La Guaira",
+      "resumen": "El arquitecto japonés Shigeru Ban, Premio Pritzker 2014, presentó en La Guaira dos soluciones con tubos de papel reciclado —la vivienda de emergencia «Paper Log House» y el sistema de divisiones para refugios «Paper Partition System»— para mejorar las condiciones de los damnificados del 24 de junio. Visitó el campamento transitorio de Mare Abajo, en Maiquetía, invitado por la UCAB y acompañado por la Red de Arquitectos Voluntarios y la OIM, que gestiona el albergue, según El Nacional con información de El Ucabista.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/arquitecto-japones-plantea-construir-viviendas-de-carton-reciclado-para-damnificados-por-los-terremotos-en-venezuela/"
+    },
     {
       "id": "ve-20261215-elnacional-concierto-madrid-reconstruccion",
       "fecha": "2026-12-15",
