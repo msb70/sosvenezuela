@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261216-eltiempo-suecia-pnud-recuperacion-economica",
+      "fecha": "2026-12-16",
+      "titulo": "Suecia destina cerca de un millón de dólares, a través del PNUD, a la recuperación económica de las zonas afectadas por el terremoto",
+      "resumen": "El Gobierno de Suecia aportará cerca de un millón de dólares para la recuperación económica de las comunidades afectadas por el sismo del 10 de agosto, mediante la ampliación de su alianza con el PNUD: durante 18 meses se financiarán programas de generación de ingresos, formación laboral y fortalecimiento empresarial, con foco en Chocó y Valle del Cauca. Según una evaluación del PNUD y la UNGRD, las pérdidas económicas directas del sismo ascienden a 42,1 billones de pesos, el 2,3 % del PIB, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/justicia/investigacion/suecia-y-el-pnud-unen-esfuerzos-para-recuperar-la-economia-tras-el-terremoto-3609846",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261216-eltiempo-aseguradoras-copropiedades-eje-cafetero",
       "fecha": "2026-12-16",
@@ -10,6 +21,17 @@
       "fuente": "El Tiempo",
       "categoria": "Reconstrucción",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/denuncian-trabas-y-demoras-en-pagos-de-las-aseguradoras-a-copropiedades-en-el-eje-cafetero-tras-cuatro-meses-del-terremoto-en-colombia-3609805",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261216-elpais-prodesa-entrega-vivienda-damnificada",
+      "fecha": "2026-12-16",
+      "titulo": "Una familia que perdió su casa en el terremoto recibe un apartamento terminado donado por una constructora en Cali",
+      "resumen": "Luz Diana Porras, que perdió su hogar en el sismo del 10 de agosto, recibió un apartamento con acabados en el proyecto Céntrico, donado por la constructora Prodesa con el apoyo de varias empresas. La entrega materializa el acto simbólico de septiembre en el que se le dieron las llaves, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/cali/en-imagenes-asi-fue-la-entrega-de-vivienda-a-una-de-las-familias-afectadas-por-el-terremoto-en-cali-1631.html",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
