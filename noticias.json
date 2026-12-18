@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261218-infobae-reuters-busqueda-torre-27a",
+      "fecha": "2026-12-18",
+      "titulo": "Un reportaje de Reuters reconstruye la búsqueda de víctimas que sobrevivientes y voluntarios hicieron durante meses en la Torre 27-A de La Guaira",
+      "resumen": "Sobrevivientes de los terremotos del 24 de junio, como José Luis Pacheco, de 26 años, que buscaba a sus padres y a un hermano, removieron durante meses los escombros de la Torre 27-A, en el estado La Guaira, con picos, palas, motosierras y sus propias manos, según un reportaje de Reuters publicado por Infobae. Los buscadores relatan que no contaron con equipos oficiales de rescate ni de demolición y que muchos enfermaron por el polvo, con tos persistente y hemorragias nasales.",
+      "fuente": "Infobae",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.infobae.com/venezuela/2026/12/18/entre-el-polvo-y-el-silencio-la-angustiosa-busqueda-de-sobrevivientes-tras-los-sismos-en-venezuela/"
+    },
     {
       "id": "ve-20261216-elnacional-shigeru-ban-viviendas-carton",
       "fecha": "2026-12-16",
