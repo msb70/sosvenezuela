@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261217-eltiempo-impuesto-carbono-ladrillo-reconstruccion",
+      "fecha": "2026-12-17",
+      "titulo": "Los fabricantes de ladrillo advierten que el alza del impuesto al carbono encarecería la reconstrucción tras el sismo",
+      "resumen": "La Asociación Nacional de Industriales del Ladrillo y la Arcilla (Anilad), que agrupa a productores de Cundinamarca, Antioquia, Valle y Meta, advierte que el aumento del impuesto nacional al carbono incluido en la Ley de Rescate Económico, en discusión en el Congreso, subiría el costo de la vivienda justo cuando hay que reconstruir las zonas afectadas por el terremoto del 10 de agosto. El gremio explica que el carbón es el principal combustible de sus hornos y que el gravamen daría ventaja a los hornos informales, que consumen más, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/economia/impuesto-al-carbono-en-la-ley-de-rescate-economico-como-el-alza-llega-al-precio-del-ladrillo-y-afecta-a-la-reconstruccion-tras-el-sismo-3610212",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261217-eltiempo-aseguradoras-287-billones",
+      "fecha": "2026-12-17",
+      "titulo": "Las aseguradoras elevan a $2,87 billones los pagos por el terremoto; Risaralda y Valle del Cauca concentran la mayor parte",
+      "resumen": "Las compañías de seguros han desembolsado 2,87 billones de pesos en indemnizaciones y anticipos a los afectados por el terremoto del 10 de agosto, según el balance de Fasecolda solicitado por la Superintendencia Financiera; entre el 2 y el 10 de diciembre los pagos crecieron en 367.300 millones (14,7 %). Risaralda encabeza con 1,21 billones (42,2 % del total), seguida de Valle del Cauca con 982.500 millones, y junto a Quindío y Caldas suman el 94,8 % de los desembolsos, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/aseguradoras-han-pagado-2-87-billones-por-el-terremoto-del-10-de-agosto-asi-avanzan-las-indemnizaciones-en-los-departamentos-mas-afectados-3610167",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261216-eltiempo-suecia-pnud-recuperacion-economica",
       "fecha": "2026-12-16",
