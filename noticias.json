@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261218-lapatilla-cuerpo-belo-horizonte-177-dias",
+      "fecha": "2026-12-18",
+      "titulo": "Recuperan el cuerpo de una mujer entre los escombros de Residencias Belo Horizonte, en La Guaira, a 177 días de los terremotos",
+      "resumen": "Un equipo de búsqueda del Ministerio de Obras Públicas recuperó el viernes 18 de diciembre el cuerpo de una mujer, aún sin identificar, entre los escombros de la Torre B de Residencias Belo Horizonte, en Playa Grande, y el Senamecf se encargó de su traslado, según La Patilla con base en un reporte del medio regional La Verdad de Vargas. El 18 de noviembre cuadrillas del mismo ministerio ya habían recuperado tres cuerpos y 27 restos óseos en ese conjunto residencial.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/18/la-tragedia-no-termina-en-la-guaira-recuperaron-otro-cuerpo-a-177-dias-de-los-terremotos/"
+    },
     {
       "id": "ve-20261218-infobae-reuters-busqueda-torre-27a",
       "fecha": "2026-12-18",
@@ -12,6 +23,28 @@
       "tipo": "noticia",
       "categoria": "Ayuda humanitaria",
       "url": "https://www.infobae.com/venezuela/2026/12/18/entre-el-polvo-y-el-silencio-la-angustiosa-busqueda-de-sobrevivientes-tras-los-sismos-en-venezuela/"
+    },
+    {
+      "id": "ve-20261218-elnacional-funvisis-sismos-11-17-dic",
+      "fecha": "2026-12-18",
+      "titulo": "Funvisis contabiliza entre 68 y 79 sismos entre el 11 y el 17 de diciembre, con magnitudes de hasta 3,9",
+      "resumen": "El informe semanal de Funvisis del 11 al 17 de diciembre reporta 68 sismos en el texto de su publicación, mientras que la infografía adjunta suma 79 registros: 11 de magnitud entre 1 y 2, 46 entre 2 y 3 y 22 entre 3 y 4, según El Nacional. Las magnitudes oscilaron entre 1,6 y 3,9 y la mayor densidad de epicentros se concentró en la franja noroccidental y centro-norte del país.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2026/12/funvisis-reporta-79-movimientos-sismicos-entre-el-11-y-el-17-de-diciembre/"
+    },
+    {
+      "id": "ve-20261218-cronicauno-79-ninos-desaparecidos-forenses",
+      "fecha": "2026-12-18",
+      "titulo": "Una investigación de La Vida de Nos y Agencia PANA documenta 79 niñas y niños aún buscados seis meses después de los terremotos en La Guaira",
+      "resumen": "Los medios La Vida de Nos y Agencia PANA (impulsada por Cecodap) presentaron el 18 de diciembre el especial «Un paréntesis que no cierra», que registra 938 menores de edad fallecidos, 79 niñas y niños cuya búsqueda continúa y 34 familias a la espera de resultados de ADN, según Crónica.Uno. Las familias relatan fallas en la identificación forense y señalan que aún no se ha publicado una cifra oficial de personas desaparecidas.",
+      "fuente": "Crónica.Uno",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://cronica.uno/fallas-forenses-79-ninos-desaparecidos-la-guaira/"
     },
     {
       "id": "ve-20261216-elnacional-shigeru-ban-viviendas-carton",
