@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261218-eltiempo-shakira-33-escuelas-choco",
+      "fecha": "2026-12-18",
+      "titulo": "Shakira, Howard G. Buffett y CAF se comprometen a construir 33 escuelas en el Chocó tras el terremoto",
+      "resumen": "La cantante Shakira anunció en el America Business Forum un compromiso conjunto para levantar 33 escuelas en el Chocó y recuperar el sistema educativo del departamento tras el sismo: el filántropo Howard G. Buffett financiará 20 (antes 10), el banco de desarrollo CAF cuatro (antes dos), la Fundación Pies Descalzos cuatro y otras cinco se harán con el gobierno local. Dos de los centros ya están en construcción, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "url": "https://www.eltiempo.com/cultura/musica-y-libros/shakira-anuncia-la-construccion-de-33-escuelas-para-recuperar-la-educacion-en-el-choco-tras-el-terremoto-3610472",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261218-eltiempo-barrio-milagro-de-dios-union-panamericana",
+      "fecha": "2026-12-18",
+      "titulo": "Avanza en Unión Panamericana (Chocó) la construcción de Milagro de Dios, un barrio de 92 viviendas para familias damnificadas",
+      "resumen": "En el corregimiento El Dos de Unión Panamericana, el municipio chocoano más afectado por el sismo del 10 de agosto —con 500 casas dañadas y 120 destruidas—, se levantan 92 viviendas de 56 metros cuadrados con comercio y urbanismo en un barrio cuyo nombre eligió la propia comunidad. Mientras, el Ministerio de Vivienda y la academia debaten el POT de Quibdó, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/milagro-de-dios-asi-nace-el-nuevo-barrio-de-choco-que-levanta-a-las-familias-tras-el-terremoto-del-10-de-agosto-3610438",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261218-elpais-demolicion-edificio-laverdy",
+      "fecha": "2026-12-18",
+      "titulo": "Comienza en Cali la demolición del edificio Laverdy, dañado por el terremoto, el primero de 12 inmuebles adjudicados",
+      "resumen": "La empresa REIMAG-SA inició con maquinaria especializada el derribo del edificio Laverdy, sobre la carrera 56 de Cali, que sufrió graves daños estructurales en el sismo del 10 de agosto y albergaba varios locales comerciales. Según la compañía, es la primera de 12 edificaciones afectadas adjudicadas para su demolición, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/cali/inicio-la-demolicion-del-edificio-la-verde-afectado-por-un-sismo-estos-son-los-detalles-de-la-intervencion-1820.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261218-elpais-buenaventura-17-colegios",
+      "fecha": "2026-12-18",
+      "titulo": "Buenaventura inicia la recuperación de 17 colegios dañados por el terremoto, que beneficiará a más de 13.600 estudiantes",
+      "resumen": "Con la colocación de la primera piedra en la Institución Educativa Antonio Nariño arrancó en Buenaventura la rehabilitación de 17 sedes educativas afectadas por el sismo del 10 de agosto, con una inversión estimada de 7.056 millones de pesos. La obra es fruto de una alianza entre la Gobernación del Valle, el Gobierno nacional a través del Fondo Milagro, el Distrito y el sector privado (Propacífico), y permitirá a más de 13.600 alumnos volver a las aulas, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Educación",
+      "url": "https://www.elpais.com.co/valle/buenaventura-comenzo-con-la-recuperacion-de-17-colegios-afectados-por-el-terremoto-mas-de-13600-estudiantes-se-beneficiaran-1848.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261217-eltiempo-impuesto-carbono-ladrillo-reconstruccion",
       "fecha": "2026-12-17",
