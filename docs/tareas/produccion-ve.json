@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261220-elnacional-juguetes-ninos-la-guaira",
+      "fecha": "2026-12-20",
+      "titulo": "Voluntarios de la iniciativa «Una buena noticia» entregan unos 650 juguetes a niños afectados por los terremotos en La Guaira",
+      "resumen": "Unos 45 voluntarios de la iniciativa «Una buena noticia», creada por periodistas hace nueve años, recorrieron el sábado 19 de diciembre cinco puntos de La Guaira, entre ellos escuelas comunitarias de reforzamiento pedagógico y carpas donde aún viven afectados por los sismos del 24 de junio, para entregar alrededor de 650 juguetes, según El Nacional con información de EFE. La coordinadora, Wanda López, indicó que la iniciativa prevé extender las entregas al estado Miranda.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/un-grupo-de-voluntarios-regala-650-juguetes-a-afectados-del-doble-terremoto-en-venezuela/"
+    },
     {
       "id": "ve-20261218-lapatilla-cuerpo-belo-horizonte-177-dias",
       "fecha": "2026-12-18",
