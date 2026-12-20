@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261219-eltiempo-miocable-reabre",
+      "fecha": "2026-12-19",
+      "titulo": "El MIOCable de Cali vuelve a operar tras más de cuatro meses suspendido por los daños del terremoto",
+      "resumen": "El sistema aerosuspendido de la comuna 20 reanudó su servicio el sábado 19 de diciembre, después de permanecer cerrado más de cuatro meses por los daños del sismo del 10 de agosto. Según Metrocali y el operador Sky Cable, vuelve a conectar la Terminal Cañaveralejo del MIO con Tierra Blanca, Lleras Camargo y Brisas de Mayo, en la ladera de Siloé, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.eltiempo.com/colombia/cali/vuelve-el-miocable-a-volar-sobre-la-ladera-de-cali-asi-fueron-los-arreglos-tras-cuatro-meses-de-suspension-por-el-terremoto-y-asi-retomo-su-operacion-3610662",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261219-eltiempo-incs-navidad-sede-prestada",
+      "fecha": "2026-12-19",
+      "titulo": "Los 130 alumnos del Instituto para Niños Ciegos y Sordos del Valle cierran el año en la sede prestada que los acoge tras el sismo",
+      "resumen": "Los 130 estudiantes del Centro de Rehabilitación y Educación del Instituto para Niños Ciegos y Sordos del Valle del Cauca celebraron la Navidad y el cierre de año en el Club de Leones Cali-San Fernando, el espacio que los acoge temporalmente porque su planta física sufrió daños en el terremoto del 10 de agosto, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "url": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261219-eltiempo-decreto-1947-damnificados",
+      "fecha": "2026-12-19",
+      "titulo": "El Ministerio de Vivienda reglamenta con el Decreto 1947 medidas del decreto legislativo del terremoto para los damnificados",
+      "resumen": "Mediante el Decreto 1947 del 14 de noviembre de 2026, el Ministerio de Vivienda, Ciudad y Territorio añadió un capítulo al Decreto Único Reglamentario del sector (1077 de 2015) para reglamentar los artículos 10 y 20 del Decreto Legislativo 1422 de 2026, expedido con ocasión del terremoto del 10 de agosto. Lo explica la abogada Nora Pabón Gómez en El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/economia/finanzas-personales/gobierno-nacional-dicta-nuevo-decreto-para-beneficiar-a-damnificados-por-el-terremoto-del-10-de-agosto-de-3610555",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261219-eltiempo-cuatro-meses-358-fallecidos",
+      "fecha": "2026-12-19",
+      "titulo": "Cuatro meses después, el terremoto del 10 de agosto suma 358 fallecidos y más de 778.000 damnificados en 16 departamentos",
+      "resumen": "El sismo de magnitud 7,4, con epicentro a 12 km de San José del Palmar (Chocó) y 103 km de profundidad, es el más fuerte en Colombia en 47 años y dejó 358 fallecidos y más de 778.000 damnificados en 16 departamentos. Durante más de 288 horas, 1.849 socorristas nacionales y delegaciones de ocho países rescataron con vida a 364 personas, recuperaron 259 cuerpos y salvaron más de 3.000 animales, recoge un recuento de El Tiempo a cuatro meses de la tragedia.",
+      "fuente": "El Tiempo",
+      "categoria": "Balance y cifras",
+      "url": "https://www.eltiempo.com/colombia/cali/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261218-eltiempo-shakira-33-escuelas-choco",
       "fecha": "2026-12-18",
@@ -10,6 +54,17 @@
       "fuente": "El Tiempo",
       "categoria": "Educación",
       "url": "https://www.eltiempo.com/cultura/musica-y-libros/shakira-anuncia-la-construccion-de-33-escuelas-para-recuperar-la-educacion-en-el-choco-tras-el-terremoto-3610472",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261218-eltiempo-cali-rendicion-cuentas-2026",
+      "fecha": "2026-12-18",
+      "titulo": "La Alcaldía de Cali rinde cuentas de 2026, el año del terremoto: vías recuperadas, salud y atención a damnificados",
+      "resumen": "En la audiencia de rendición de cuentas, la Administración de Cali presentó su balance de 2026, con más de 436 kilómetros de vías recuperadas, inversiones en salud y la atención a los damnificados del sismo del 10 de agosto, y reconoció que siguen pendientes retos para la recuperación de la ciudad, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/cali/el-alcalde-de-cali-presento-su-balance-de-gestion-en-2026-mas-de-436-kilometros-de-vias-recuperadas-inversion-en-salud-y-atencion-a-damnificados-3610544",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
