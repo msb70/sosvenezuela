@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261221-elnacional-funvisis-microzonificacion",
+      "fecha": "2026-12-21",
+      "titulo": "Funvisis anuncia estudios de microzonificación sísmica en campo tras los terremotos del 24 de junio",
+      "resumen": "La Fundación Venezolana de Investigaciones Sismológicas (Funvisis) realizará estudios de microzonificación sísmica para determinar cómo influyen las características del terreno en los efectos de un sismo en distintas localidades, informó su presidente, Luis Jiménez Villarruel, en entrevista con Últimas Noticias recogida por El Nacional. Las evaluaciones combinan geología, geofísica, geotecnia y sismología, y buscan aportar criterios técnicos para decisiones sobre construcción y ocupación de espacios urbanos tras los daños y alteraciones del terreno reportados.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2026/12/funvisis-anuncio-estudios-de-microzonificacion-sismica-tras-los-terremotos-de-junio/"
+    },
+    {
+      "id": "ve-20261221-elnacional-certificado-habitabilidad-qr",
+      "fecha": "2026-12-21",
+      "titulo": "La Gran Misión Venezuela Renace presenta un certificado de habitabilidad con código QR para edificios rehabilitados tras los terremotos",
+      "resumen": "Jacqueline Faría, presidenta de la Gran Misión Venezuela Renace, presentó en Instagram una etiqueta blanca de «Certificado de Habitabilidad» que se coloca en los edificios rehabilitados y sustituye la clasificación anterior por colores verde, amarillo y rojo, según El Nacional. Su código QR da acceso al estado inicial del inmueble, las intervenciones, los refuerzos estructurales y las reparaciones realizadas, con memoria fotográfica de los trabajos.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/presentan-nuevo-certificado-de-habitabilidad-a-casi-seis-meses-de-los-terremotos/"
+    },
+    {
+      "id": "ve-20261221-elnacional-47-familias-ninos-desaparecidos",
+      "fecha": "2026-12-21",
+      "titulo": "Un estudio de La Vida de Nos con Cecodap indica que al menos 47 familias siguen buscando a niños desaparecidos tras los terremotos",
+      "resumen": "El especial periodístico «No dejaremos de buscarlos», publicado el 24 de octubre por el medio La Vida de Nos con participación de la ONG Cecodap, analizó 164 testimonios de familiares de niños, niñas y adolescentes recogidos entre el 3 de agosto y el 18 de octubre, según El Nacional. En 102 de esos registros (62,2 %) se reportó el fallecimiento del menor y al menos 47 familias continúan la búsqueda; el informe advierte que las cifras son mínimos construidos a partir de los relatos y no estimaciones.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/47-familias-buscan-a-ninos-desaparecidos-tras-el-doble-terremoto/"
+    },
+    {
+      "id": "ve-20261220-elnacional-miyamoto-millon-toneladas-escombros",
+      "fecha": "2026-12-20",
+      "titulo": "Miyamoto International prevé retirar un millón de toneladas de escombros en La Guaira durante la temporada navideña",
+      "resumen": "Kit Miyamoto, presidente de Miyamoto International, dijo a TV Venezuela que se prevé remover un millón de toneladas de escombros en La Guaira durante la temporada navideña, a un ritmo de 20.000 toneladas diarias, recoge El Nacional. Señaló que unas 150 edificaciones con daños severos deben demolerse y otras 150 pueden repararse, trabajos que empezarán en 2027 en el lado este del estado; las labores en el lado oeste comenzarán cuando se aprueben los permisos.",
+      "fuente": "El Nacional",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/miyamoto-senalo-que-se-espera-retirar-un-millon-de-toneladas-de-escombros-de-la-guaira-antes-de-navidad/"
+    },
     {
       "id": "ve-20261220-elnacional-juguetes-ninos-la-guaira",
       "fecha": "2026-12-20",
