@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261221-infobae-implosion-laureles-danos-redes",
+      "fecha": "2026-12-21",
+      "titulo": "La implosión del edificio Los Laureles en Cali dañó una tubería matriz de acueducto y redes eléctricas del sector",
+      "resumen": "La demolición controlada del Multifamiliar Los Laureles, dañado por el terremoto del 10 de agosto, dejó postes caídos, cables de alta tensión afectados y una fuga en una red matriz de acueducto de 12 pulgadas que inundó parte de la carrera 44 con calle 9, en el sur de Cali, según videos difundidos en redes sociales. Cuadrillas trabajaron en la zona para atender los daños, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.infobae.com/colombia/2026/12/21/demolicion-de-edificios-por-el-terremoto-dejo-sin-agua-ni-luz-a-sector-exclusivo-de-cali-que-paso/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261220-infobae-cali-sin-morgue",
+      "fecha": "2026-12-20",
+      "titulo": "Cali cumple cuatro meses sin morgue por los daños del terremoto y las familias esperan hasta una semana para recibir los cuerpos",
+      "resumen": "La sede de Medicina Legal de Cali sigue fuera de servicio por los daños del sismo del 10 de agosto, por lo que los casos forenses se trasladan a la sede de Palmira. Según Diego Achinte, de Asonal Judicial, la sobrecarga del personal de Palmira hace que la entrega de un cadáver tarde entre seis y siete días, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.infobae.com/colombia/2026/12/20/cali-sigue-sin-morgue-tras-el-terremoto-familias-deben-esperar-hasta-una-semana-para-recibir-cuerpos-de-sus-seres-queridos/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261220-eltiempo-implosion-laureles-ana-pilar",
+      "fecha": "2026-12-20",
+      "titulo": "Cali derriba por implosión simultánea los edificios Laureles y Ana Pilar: ya son 33 las estructuras demolidas tras el terremoto",
+      "resumen": "En la mañana del domingo 20 de diciembre se implosionaron de forma controlada el Multifamiliar Laureles (calle 9 con carrera 44, barrio Los Cámbulos) y el edificio Ana Pilar, ambos en el sur de Cali y dañados por el sismo del 10 de agosto. Con estos dos derribos la ciudad suma 33 edificaciones demolidas de 125 inmuebles con autorización, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/cali/derriban-mediante-implosion-simultanea-los-edificios-los-laureles-y-ana-pilar-en-el-sur-de-cali-ya-son-33-estructuras-demolidas-tras-el-terremoto-3610750",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261220-eltiempo-ant-choco-800-familias",
+      "fecha": "2026-12-20",
+      "titulo": "La Agencia Nacional de Tierras destina $6.514 millones a recuperar viviendas y economías de 800 familias del Chocó tras el terremoto",
+      "resumen": "La ANT anunció una inversión de 6.514 millones de pesos para cofinanciar ocho iniciativas comunitarias de recuperación de viviendas y fortalecimiento productivo de 800 familias afrocolombianas e indígenas del Chocó afectadas por el sismo del 10 de agosto. Con los 800 millones en especie que aportan las propias comunidades, la operación suma 7.314 millones, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/la-ant-destina-mas-de-6-500-millones-para-recuperar-viviendas-y-economias-de-800-familias-tras-el-terremoto-en-choco-3610740",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261220-elpais-delegacion-ue-cali",
+      "fecha": "2026-12-20",
+      "titulo": "Una delegación de eurodiputados recorre las zonas de Cali afectadas por el terremoto; la Cruz Roja pide reforzar la ayuda internacional",
+      "resumen": "Nueve diputados de la Unión Europea llegados de Bruselas recorrieron sectores de Cali dañados por el sismo del 10 de agosto para conocer de primera mano las afectaciones y las necesidades de reconstrucción de viviendas, hospitales y centros educativos. La visita contó con acompañamiento de la Cruz Roja, que pidió fortalecer la ayuda internacional, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elpais.com.co/cali/delegacion-de-la-union-europea-visito-las-zonas-afectadas-por-el-terremoto-en-cali-busca-fortalecer-las-ayudas-2048.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261219-eltiempo-miocable-reabre",
       "fecha": "2026-12-19",
