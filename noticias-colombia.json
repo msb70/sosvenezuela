@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261222-eltiempo-pereira-30-vip-5167-millones",
+      "fecha": "2026-12-22",
+      "titulo": "Aprueban 5.167 millones de pesos para construir 30 viviendas de interés prioritario para damnificados del terremoto en Pereira",
+      "resumen": "La reconstrucción de Pereira tras el terremoto del 10 de agosto suma la aprobación de 5.167 millones de pesos para levantar 30 viviendas de interés prioritario (VIP) destinadas a familias damnificadas. El Ministerio de Vivienda avanza además en la estructuración de un programa de subsidios de hasta 70 salarios mínimos para construir vivienda en sitio propio, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/economia/sectores/reconstruccion-de-pereira-avanza-con-inversion-de-5-167-millones-para-vivienda-prioritaria-y-nuevas-convocatorias-3611148",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261221-infobae-implosion-laureles-danos-redes",
       "fecha": "2026-12-21",
@@ -10,6 +21,17 @@
       "fuente": "Infobae",
       "categoria": "Infraestructura y servicios",
       "url": "https://www.infobae.com/colombia/2026/12/21/demolicion-de-edificios-por-el-terremoto-dejo-sin-agua-ni-luz-a-sector-exclusivo-de-cali-que-paso/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261221-elpais-convenio-cali-bogota-reconstruccion",
+      "fecha": "2026-12-21",
+      "titulo": "Cali y Bogotá firman un convenio para que la capital apoye técnicamente la reconstrucción tras el terremoto",
+      "resumen": "Las alcaldías de Cali y Bogotá firmaron el lunes 21 de diciembre un convenio de cooperación por un año para fortalecer los procesos de recuperación y reconstrucción de la capital del Valle tras el terremoto del 10 de agosto. Bogotá compartirá su experiencia técnica en vivienda, gestión del suelo, servicios públicos y desarrollo urbano sostenible, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/cali/tras-el-terremoto-cali-y-bogota-se-unen-para-impulsar-la-reconstruccion-y-recuperacion-de-la-ciudad-de-que-se-trata-2131.html",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
