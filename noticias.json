@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
     {
@@ -34,6 +34,17 @@
       "tipo": "noticia",
       "categoria": "Ayuda humanitaria",
       "url": "https://www.elnacional.com/2026/12/47-familias-buscan-a-ninos-desaparecidos-tras-el-doble-terremoto/"
+    },
+    {
+      "id": "ve-20261220-lapatilla-gremios-regalos-la-guaira",
+      "fecha": "2026-12-20",
+      "titulo": "Gremios empresariales entregan más de 500 regalos navideños a niños de comunidades de La Guaira",
+      "resumen": "Consecomercio, Fedecámaras, la Cámara de Comercio de La Guaira, Cavenju y la asociación ACIDE entregaron el 18 de diciembre más de 300 regalos a niños de Maiquetía, Catia La Mar y Caraballeda en una actividad en Maiquetía, enmarcada en el Plan Fortaleza La Guaira: vida y producción, según La Patilla, que publica la nota en su sección sobre el terremoto. Otros 220 regalos se donaron a comunidades organizadas de Macuto y Camurí Grande.",
+      "fuente": "La Patilla",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/20/gremios-empresariales-privados-llevaron-alegria-a-ninos-de-la-guaira/"
     },
     {
       "id": "ve-20261220-elnacional-miyamoto-millon-toneladas-escombros",
