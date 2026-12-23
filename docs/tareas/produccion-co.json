@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261223-elpais-aseguradoras-3-11-billones",
+      "fecha": "2026-12-23",
+      "titulo": "Las aseguradoras superan los $3 billones en pagos por el terremoto y Pereira ya concentra más de un billón",
+      "resumen": "Las aseguradoras han pagado en total 3,11 billones de pesos a los afectados por el terremoto del 10 de agosto, según datos de Fasecolda. Pereira es la primera ciudad del país en superar el billón de pesos en indemnizaciones, con 1,06 billones (el 34,3 % del total nacional), informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elpais.com.co/colombia/aseguradoras-han-pagado-mas-de-3-billones-a-los-afectados-por-el-terremoto-del-pasado-10-de-agosto-2303.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261222-eltiempo-pereira-30-vip-5167-millones",
       "fecha": "2026-12-22",
@@ -10,6 +21,39 @@
       "fuente": "El Tiempo",
       "categoria": "Reconstrucción",
       "url": "https://www.eltiempo.com/economia/sectores/reconstruccion-de-pereira-avanza-con-inversion-de-5-167-millones-para-vivienda-prioritaria-y-nuevas-convocatorias-3611148",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261222-elpais-rehabilitacion-10-ips-siloe",
+      "fecha": "2026-12-22",
+      "titulo": "Cali inicia la rehabilitación de diez IPS públicas dañadas por el terremoto, empezando por la de Siloé",
+      "resumen": "Arrancaron las obras de rehabilitación de la IPS Siloé, la primera de diez instituciones de la red pública de salud de Cali que se intervendrán con una inversión superior a 3.000 millones de pesos. Los recursos proceden de Reconstruir con Propósito, la iniciativa empresarial liderada por ProPacífico y articulada con la Alcaldía; en total 218 IPS de la ciudad sufrieron afectaciones por el sismo del 10 de agosto, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Salud",
+      "url": "https://www.elpais.com.co/cali/cali-inicia-la-rehabilitacion-de-diez-ips-publicas-tras-el-terremoto-con-una-inversion-superior-a-3000-millones-2220.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261222-elpais-filas-tarjetas-alimentarias",
+      "fecha": "2026-12-22",
+      "titulo": "Largas filas en el Coliseo El Pueblo de Cali durante la entrega de tarjetas alimentarias a damnificados del terremoto",
+      "resumen": "La jornada de entrega de tarjetas alimentarias a familias damnificadas por el terremoto del 10 de agosto e inscritas en el Registro Único de Damnificados (RUD) generó largas filas desde primera hora en el Coliseo El Pueblo, en el sur de Cali. Ante las quejas por supuesta falta de atención, la Secretaría de Gestión del Riesgo explicó el desarrollo de la actividad, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elpais.com.co/cali/alcaldia-respondio-a-denuncias-por-largas-filas-durante-entrega-de-ayudas-a-damnificados-del-terremoto-en-cali-2206.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261222-elpais-colegio-holguin-mallarino",
+      "fecha": "2026-12-22",
+      "titulo": "Comienza la reconstrucción de la sede El Retiro del colegio Carlos Holguín Mallarino, en el oriente de Cali",
+      "resumen": "La Alcaldía de Cali y más de 42 empresarios vallecaucanos, a través de la iniciativa Reconstruir con Propósito, que ya reúne más de 60.000 millones de pesos en donaciones, iniciaron la recuperación de la sede El Retiro de la Institución Educativa Carlos Holguín Mallarino. Según la Alcaldía, 290 de los 338 colegios públicos de la ciudad resultaron afectados por el terremoto del 10 de agosto, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Educación",
+      "url": "https://www.elpais.com.co/cali/inician-reconstruccion-de-la-institucion-educativa-carlos-holguin-mallarino-afectado-por-el-terremoto-en-cali-2241.html",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
