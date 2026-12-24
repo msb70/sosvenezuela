@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261224-cronicauno-elio-rivas-caraballeda",
+      "fecha": "2026-12-24",
+      "titulo": "Un damnificado de las torres OPPP26 de Caraballeda relata cómo intenta rehacer su vida desde el campamento del Campo de Golf",
+      "resumen": "Elio Rivas, transportista de 55 años, perdió a su hijo, su apartamento y el autobús con el que sostenía a su familia cuando colapsaron varias torres de la OPPP26 en Caraballeda el 24 de junio, según Crónica.Uno. Seis meses después vive en el campamento instalado en el Campo de Golf de Caraballeda y pide apoyo para recuperar estabilidad económica y emocional.",
+      "fuente": "Crónica.Uno",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://cronica.uno/elio-rivas-reconstruir-vida-terremoto-la-guaira/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261223-infobae-ninos-desaparecidos-la-guaira",
+      "fecha": "2026-12-23",
+      "titulo": "La agrupación «Hasta encontrarlos» reúne a 45 familias que buscan a 65 niños desaparecidos desde los terremotos en La Guaira",
+      "resumen": "A seis meses del doble terremoto, 45 familias de La Guaira agrupadas en la organización «Hasta encontrarlos» buscan a 65 niños desaparecidos, según Infobae. A comienzos de diciembre se realizaron las primeras exhumaciones para tomar muestras de ADN de los cuerpos de nueve niños, con la participación de 300 funcionarios del Ministerio Público y del Servicio Nacional de Medicina y Ciencias Forenses.",
+      "fuente": "Infobae",
+      "categoria": "Balance y cifras",
+      "url": "https://www.infobae.com/venezuela/2026/12/23/a-seis-meses-de-los-terremotos-en-venezuela-familias-siguen-buscando-a-65-ninos-desaparecidos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261223-elnacional-funvisis-sismos-la-victoria",
       "fecha": "2026-12-23",
@@ -10,6 +32,17 @@
       "fuente": "El Nacional",
       "categoria": "Réplicas y sismología",
       "url": "https://www.elnacional.com/2026/12/funvisis-reporta-dos-sismos-de-37-y-33-al-sur-de-la-victoria-este-martes-22-de-diciembre/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261223-elnacional-busqueda-cuerpos-residencias-caribe",
+      "fecha": "2026-12-23",
+      "titulo": "Voluntarios siguen excavando túneles en las Residencias Caribe de La Guaira para recuperar cuerpos a seis meses del sismo",
+      "resumen": "El grupo de voluntarios Máquina de Hierro continúa cavando túneles entre los escombros de las Residencias Caribe, un complejo de cuatro torres con 416 apartamentos que se derrumbó en La Guaira, para recuperar cuerpos, según El Nacional con información de EFE. Los voluntarios afirman haber recuperado unos 9 cuerpos en las últimas semanas en Caraballeda y Catia La Mar; el último balance oficial, del 24 de agosto, es de 6.509 fallecidos.",
+      "fuente": "El Nacional",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/siguen-buscando-cuerpos-a-seis-meses-de-los-terremotos/",
       "tipoFuente": "medio",
       "tipo": "noticia"
     },
