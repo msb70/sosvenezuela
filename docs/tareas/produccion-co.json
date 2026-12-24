@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261224-infobae-fondo-milagro-contrato-demoliciones",
+      "fecha": "2026-12-24",
+      "titulo": "Surgen nuevos detalles sobre el contrato directo del Fondo Milagro para supervisar demoliciones tras el terremoto",
+      "resumen": "En noviembre, el Fondo Milagro contrató sin concurso a la firma Cortés y Mora Ingenieros Asociados para acompañar las demoliciones e implosiones de inmuebles en riesgo tras el terremoto del 10 de agosto, por hasta 17.500 millones de pesos y un 10 % del valor de cada intervención asignada, pese a que la empresa no acreditaba los cinco años de experiencia exigidos. La contratación está bajo revisión y la revista Cambio halló inconsistencias en el cálculo de la trayectoria del contratista, que habría usado la experiencia de un socio fallecido en 2021, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/24/asi-se-habria-gestado-el-contrato-entre-el-fondo-milagro-y-la-firma-para-vigilar-demoliciones-tras-el-terremoto-habrian-usado-experiencia-de-un-socio-fallecido-en-2021/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-eltiempo-teatro-municipal-cali",
+      "fecha": "2026-12-24",
+      "titulo": "Cali pide al Gobierno Nacional recuperar el Teatro Municipal, en riesgo estructural por el terremoto",
+      "resumen": "La Alcaldía de Cali hizo una petición formal al Gobierno Nacional para recuperar integralmente el Teatro Municipal Enrique Buenaventura, Bien de Interés Cultural del Ámbito Nacional que está a punto de cumplir 100 años y enfrenta riesgos estructurales por los daños del terremoto del 10 de agosto, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/cali/cuando-se-prepara-para-cumplir-100-anos-el-emblematico-teatro-municipal-de-cali-pide-auxilio-al-gobierno-nacional-tras-danos-por-el-terremoto-3611695",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-eltiempo-madera-incautada-antioquia",
+      "fecha": "2026-12-24",
+      "titulo": "Antioquia entrega más de 141 m³ de madera incautada a cinco municipios afectados por el terremoto",
+      "resumen": "El Dagran y Cornare entregaron más de 141 metros cúbicos de madera incautada a redes de tala ilegal a Abejorral, Frontino, Vigía del Fuerte, Jardín y Támesis, municipios afectados por el terremoto del 10 de agosto, donde se destinará sobre todo a reparaciones menores de viviendas. El material se suma a 7.500 toneladas entregadas por el programa VIVA; en Jardín hubo además talleres y 25 kits para la comunidad Karmata Rúa, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/medellin/de-la-tala-ilegal-a-los-techos-de-antioquia-mas-de-141-m3-de-madera-llegan-a-cinco-municipios-golpeados-por-el-terremoto-3611598",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261223-eltiempo-empresas-unidas-222894-millones",
+      "fecha": "2026-12-23",
+      "titulo": "La campaña Empresas Unidas por Colombia moviliza 222.894 millones de pesos para la reconstrucción tras el terremoto",
+      "resumen": "Con corte al 17 de diciembre, la campaña empresarial liderada por la ANDI había movilizado 222.894 millones de pesos entre aportes en dinero y donaciones en especie para atender la emergencia del terremoto del 10 de agosto; el 95,6 % se destinará a reconstrucción, en proyectos de educación, salud y agua. Del total, 23.330 millones los recaudó la Fundación ANDI, 130.841 millones otras fundaciones y aliados, y 68.724 millones fueron donaciones en especie, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/economia/empresas/reconstruccion-tras-el-terremoto-empresas-han-movilizado-222-894-millones-y-aseguradoras-pagaron-3-11-billones-3611593",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261223-elpais-tq-19-sedes-educativas",
+      "fecha": "2026-12-23",
+      "titulo": "Tecnoquímicas invertirá 23.965 millones de pesos en rehabilitar 19 sedes educativas afectadas por el terremoto",
+      "resumen": "Tecnoquímicas (TQ) anunció una inversión de 23.965 millones de pesos para rehabilitar la infraestructura, dotar y mejorar los ambientes de aprendizaje de 19 sedes educativas de Cali, Jamundí y Santander de Quilichao dañadas por el terremoto del 10 de agosto, en beneficio de 15.145 estudiantes. La compañía ya había destinado 18.000 millones en apoyos a colaboradores afectados y sus familias, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Educación",
+      "url": "https://www.elpais.com.co/valle/tq-invertira-23965-millones-en-la-rehabilitacion-de-19-sedes-educativas-afectadas-por-el-terremoto-estas-seran-las-de-cali-2320.html",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261223-elpais-aseguradoras-3-11-billones",
       "fecha": "2026-12-23",
