@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261225-infobae-decreto-1947-prefabricadas",
+      "fecha": "2026-12-25",
+      "titulo": "El Gobierno exime de licencia de construcción durante dos años a las viviendas prefabricadas para damnificados del terremoto",
+      "resumen": "El Decreto 1947 del Ministerio de Vivienda, que desarrolla el Decreto Legislativo 1422 de la emergencia económica, exime durante dos años del trámite de licencia de construcción a las viviendas prefabricadas con sistema de resistencia sísmica certificado y habilita edificabilidad adicional en predios urbanos dañados, manteniendo exigencias de seguridad estructural, servicios públicos y riesgo del suelo. La evaluación oficial registra 255.079 viviendas afectadas en 403 municipios de 16 departamentos (203.301 averiadas y 51.778 destruidas), informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-de-la-espriella-establecio-estas-nuevas-reglas-para-reconstruir-viviendas-afectadas-por-el-terremoto-del-10-de-agosto/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-infobae-procuraduria-contrato-demoliciones",
+      "fecha": "2026-12-24",
+      "titulo": "La Procuraduría pide al Fondo Milagro explicaciones y frenar nuevas asignaciones a la firma asesora de demoliciones",
+      "resumen": "En un oficio del 24 de diciembre dirigido al gerente del Fondo Milagro, Luis Felipe Henao, y a Fiducoldex, la Procuraduría pidió revisar la contratación de Cortés y Mora Ingenieros Asociados, asesora de las demoliciones de edificios dañados por el terremoto, y evaluar suspender nuevas asignaciones mientras se aclara si acreditó la experiencia exigida. Los proyectos en los que participaría suman cerca de 17.000 millones de pesos y podrían reportarle unos 1.700 millones; el gerente anunció una revisión integral del contrato y una auditoría de la fiduciaria, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/24/contrato-de-1700-millones-para-demoliciones-tras-el-terremoto-quedo-bajo-revision-de-la-procuraduria-estas-son-las-dudas/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261224-infobae-fondo-milagro-contrato-demoliciones",
       "fecha": "2026-12-24",
@@ -10,6 +32,17 @@
       "fuente": "Infobae",
       "categoria": "Reconstrucción",
       "url": "https://www.infobae.com/colombia/2026/12/24/asi-se-habria-gestado-el-contrato-entre-el-fondo-milagro-y-la-firma-para-vigilar-demoliciones-tras-el-terremoto-habrian-usado-experiencia-de-un-socio-fallecido-en-2021/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-infobae-596-familias-vis-vip",
+      "fecha": "2026-12-24",
+      "titulo": "El Gobierno habilita a 596 familias damnificadas por el terremoto para acceder a vivienda de interés social o prioritario",
+      "resumen": "El Ministerio de Vivienda habilitó a 596 familias damnificadas por el terremoto del 10 de agosto —365 de Risaralda y 231 del Valle del Cauca— para la asignación de viviendas VIS y VIP, tras cumplir las condiciones de la Circular 07 de 2026. A la convocatoria se postularon 10.983 hogares y aún se revisan las solicitudes de Chocó, Caldas y Quindío, los otros departamentos priorizados; el resultado puede consultarse con el número de radicación en el listado del ministerio, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/24/terremoto-del-10-de-agosto-596-familias-damnificadas-podran-acceder-a-vivienda-de-interes-social-conozca-el-listado-de-beneficiarios/",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
@@ -32,6 +65,28 @@
       "fuente": "El Tiempo",
       "categoria": "Reconstrucción",
       "url": "https://www.eltiempo.com/colombia/medellin/de-la-tala-ilegal-a-los-techos-de-antioquia-mas-de-141-m3-de-madera-llegan-a-cinco-municipios-golpeados-por-el-terremoto-3611598",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-eltiempo-antioquia-hidroituango-viviendas-rurales",
+      "fecha": "2026-12-24",
+      "titulo": "La Gobernación de Antioquia e Hidroituango aportarán 20.000 millones para reconstruir unas 200 viviendas rurales tras el terremoto",
+      "resumen": "La Gobernación de Antioquia y la Sociedad Hidroituango aportarán 20.000 millones de pesos a un proyecto de 60.000 millones para reconstruir cerca de 200 casas rurales de familias que perdieron su hogar en el terremoto del 10 de agosto, prioritariamente en Risaralda y Valle del Cauca. El anuncio se hizo el 24 de diciembre en Pereira y las obras empezarían antes de que termine febrero, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/medellin/gobernacion-de-antioquia-e-hidroituango-anuncian-ayuda-para-reconstruccion-de-viviendas-rurales-afectadas-por-terremoto-en-risaralda-y-valle-del-cauca-3611845",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-elpais-multiplex-chipichape-reabre",
+      "fecha": "2026-12-24",
+      "titulo": "El Multiplex Chipichape de Cali reabre el 25 de diciembre tras cuatro meses cerrado por los daños del terremoto",
+      "resumen": "Cine Colombia anunció que el Multiplex Chipichape, cerrado desde el terremoto del 10 de agosto por los daños en sus instalaciones, vuelve a recibir público este viernes 25 de diciembre tras una etapa de reconstrucción. La reapertura habilita cinco salas, entre ellas las de tecnología IMAX y Dinamix, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elpais.com.co/cali/cine-colombia-reabrira-el-multiplex-chipichape-en-cali-tras-cuatro-meses-del-terremoto-asi-lo-anuncio-su-presidente-2426.html",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
