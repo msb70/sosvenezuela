@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261225-efectococuyo-homenaje-nochebuena-la-guaira",
+      "fecha": "2026-12-25",
+      "titulo": "Familias de La Guaira recuerdan en Nochebuena a las víctimas de los terremotos, seis meses después",
+      "resumen": "Cientos de personas participaron el 24 de diciembre en ceremonias particulares y colectivas en La Guaira para honrar a los fallecidos en los terremotos del 24 de junio, según EFE recogido por Efecto Cocuyo. A las 6:04 de la tarde, hora del primer sismo, familiares guardaron un minuto de silencio en el terreno de un edificio colapsado, y en Caraballeda otras familias levantaron altares con velas donde estaban las torres residenciales derrumbadas.",
+      "fuente": "Efecto Cocuyo",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://efectococuyo.com/la-humanidad/venezolanos-honran-nochebuena-victimas-doble-terromoto/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261224-lapatilla-caraballeda-carpas-rescatistas",
+      "fecha": "2026-12-24",
+      "titulo": "Damnificados en carpas y rescatistas que aún buscan cuerpos en Caraballeda a seis meses de los terremotos",
+      "resumen": "Familias de Caraballeda siguen durmiendo en carpas frente al mar y rescatistas continúan removiendo escombros donde colapsaron seis torres de Misión Vivienda, según un videorreportaje de VPItv recogido por La Patilla. Un rescatista calculó que entre 30 y 35 personas permanecen bajo los escombros y que el último cuerpo se recuperó hace aproximadamente una semana.",
+      "fuente": "La Patilla",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/24/la-guaira-damnificados-carpas-rescatistas-seis-meses-terremoto/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261224-infobae-anova-estimacion-fallecidos",
+      "fecha": "2026-12-24",
+      "titulo": "La consultora Anova estima en 34.800 los fallecidos por los terremotos en La Guaira",
+      "resumen": "Un estudio de la consultora Anova Policy Research estima que los terremotos del 24 de junio causaron unos 34.800 fallecidos y 20.400 heridos solo en el estado La Guaira, según Infobae. El cálculo se basa en un modelo que combina amenaza sísmica, exposición y daño observado en terreno; el último balance oficial, del 24 de agosto, es de 6.509 fallecidos en todo el país.",
+      "fuente": "Infobae",
+      "categoria": "Balance y cifras",
+      "url": "https://www.infobae.com/venezuela/2026/12/24/venezuela-un-estudio-estimo-que-casi-35-mil-personas-murieron-en-la-guaira-por-los-dos-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261224-elnacional-cruz-roja-balance-seis-meses",
+      "fecha": "2026-12-24",
+      "titulo": "La Cruz Roja Venezolana ha asistido a más de 11.000 familias y prevé abrir una filial en La Guaira",
+      "resumen": "En su balance a seis meses de los terremotos, la Cruz Roja Venezolana informó que ha asistido a más de 11.000 familias, sumado más de 35.000 atenciones en salud, dado apoyo psicosocial a más de 8.000 personas y agua segura a 20.000, según El Nacional. La organización proyecta crear una filial en La Guaira y extender su operación humanitaria 24 meses con programas de recuperación económica y resiliencia comunitaria.",
+      "fuente": "El Nacional",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/cruz-roja-proyecto-abrir-filial-en-la-guaira-para-fortalecer-su-respuesta-a-seis-meses-de-los-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261224-cronicauno-elio-rivas-caraballeda",
       "fecha": "2026-12-24",
