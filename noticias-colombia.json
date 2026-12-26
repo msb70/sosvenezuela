@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261225-infobae-eje-cafetero-turismo-dane",
+      "fecha": "2026-12-25",
+      "titulo": "El Gobierno invita a viajar al Eje Cafetero en fin de año: los ingresos hoteleros cayeron un 36,7 % tras el terremoto",
+      "resumen": "La invitación busca reactivar la economía de los municipios afectados por el sismo del 10 de agosto. Según el DANE, en septiembre los ingresos reales de los alojamientos de Caldas, Quindío y Risaralda cayeron un 36,7 % interanual, el personal ocupado un 22,2 % y la ocupación se situó en el 36,6 % (frente al 40,8 %); el Quindío tiene más del 95 % de su oferta turística habilitada, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/25/el-gobierno-llamo-a-viajar-al-eje-cafetero-para-impulsar-la-recuperacion-tras-el-terremoto-y-reactivar-el-turismo-regional/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261225-infobae-decreto-1947-prefabricadas",
       "fecha": "2026-12-25",
@@ -10,6 +21,28 @@
       "fuente": "Infobae",
       "categoria": "Reconstrucción",
       "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-de-la-espriella-establecio-estas-nuevas-reglas-para-reconstruir-viviendas-afectadas-por-el-terremoto-del-10-de-agosto/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261225-infobae-basilica-buga-reabre",
+      "fecha": "2026-12-25",
+      "titulo": "La Basílica del Señor de los Milagros de Buga reabre tras 137 días cerrada por los daños del terremoto",
+      "resumen": "El santuario reabrió el 25 de diciembre con un plan de contingencia que mantiene vedadas las zonas aún en restauración; la inspección inicial halló grietas en la cúpula central y desprendimiento de materiales. Según su rector, los estudios de patólogos estructurales descartaron daños estructurales en el templo, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.infobae.com/colombia/2026/12/25/confirman-la-reapertura-de-la-basilica-de-buga-luego-de-cuatro-meses-de-cierre-tras-el-terremoto-del-10-de-agosto/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261225-infobae-9302-mejoramientos-vivienda",
+      "fecha": "2026-12-25",
+      "titulo": "El Gobierno asigna 9.302 cupos de mejoramiento de vivienda por $295.202 millones en cinco departamentos afectados por el terremoto",
+      "resumen": "La Resolución 1075 del 24 de diciembre del Ministerio de Vivienda y Fonvivienda distribuye 9.302 subsidios de mejoramiento (4.775 urbanos y 4.527 rurales) en Risaralda, Cauca, Chocó, Caldas y Quindío, con recursos por $295.202 millones. Risaralda recibe la mayor parte, 3.463 cupos (2.323 urbanos y 1.140 rurales), seguida en lo rural por Cauca (1.040) y Chocó (933), informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-nacional-destino-recursos-para-viviendas-afectadas-por-el-sismo-asi-se-repartieron-los-9302-cupos/",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
@@ -65,6 +98,17 @@
       "fuente": "El Tiempo",
       "categoria": "Reconstrucción",
       "url": "https://www.eltiempo.com/colombia/medellin/de-la-tala-ilegal-a-los-techos-de-antioquia-mas-de-141-m3-de-madera-llegan-a-cinco-municipios-golpeados-por-el-terremoto-3611598",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-eltiempo-fondo-milagro-revision-contrato",
+      "fecha": "2026-12-24",
+      "titulo": "El Fondo Milagro ordena una revisión integral del contrato de asesoría para demoliciones y activa la auditoría de la fiduciaria",
+      "resumen": "Tras la alerta preventiva de la Procuraduría, el gerente del Fondo Milagro, Luis Felipe Henao, anunció la revisión del contrato con la firma asesora de demoliciones y pidió activar los mecanismos de auditoría de la fiduciaria. Henao aclaró que el contrato no registra pagos y que atenderá los requerimientos del ente de control, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/politica/gobierno/tras-alerta-preventiva-de-la-procuraduria-gerente-del-fondo-milagro-ordena-revision-de-contrato-de-asesoria-para-demoliciones-y-activa-auditoria-3611816",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
