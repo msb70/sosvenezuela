@@ -1,7 +1,41 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261225-lapatilla-personas-duermen-escombros-10-de-marzo",
+      "fecha": "2026-12-25",
+      "titulo": "Adolescentes y adultos duermen entre basura y escombros en el Bloque 2 de 10 de Marzo, en La Guaira",
+      "resumen": "Al menos dos adolescentes de unos 16 años y varios adultos llevan varios días durmiendo entre la basura y los escombros acumulados en el Bloque 2 de 10 de Marzo, en La Guaira, según reportó el medio La Verdad Vargas, recogido por La Patilla. El medio pidió a los servicios de atención social que se ocupen de las personas en situación de calle en el estado, seis meses después de los terremotos.",
+      "fuente": "La Patilla",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/25/adolescentes-adultos-duermen-basura-escombros-la-guaira-seis-meses-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261225-elnacional-ocha-dos-millones-asistidos",
+      "fecha": "2026-12-25",
+      "titulo": "OCHA informa que más de dos millones de personas recibieron ayuda humanitaria en Venezuela en 2026, seis meses después de los terremotos",
+      "resumen": "Jennifer Moreno, representante de OCHA en Venezuela, presentó en un video un balance de la respuesta a los terremotos del 24 de junio: más de 100 organizaciones humanitarias asistieron a más de dos millones de personas durante 2026 con alimentación, agua segura, atención médica, alojamiento temporal y protección, según recoge El Nacional. Moreno pidió a la comunidad internacional mantener el apoyo para la etapa de recuperación y reconstrucción.",
+      "fuente": "El Nacional",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/mas-de-dos-millones-de-venezolanos-recibieron-ayuda-humanitaria-tras-seis-meses-del-doble-terremoto-segun-la-onu/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261225-efectococuyo-madres-duelo-servicio",
+      "fecha": "2026-12-25",
+      "titulo": "Tres madres que perdieron a sus hijos en los terremotos de La Guaira sostienen un comedor y fundaciones para otros niños",
+      "resumen": "Niuska Sojo, Gabriela Pérez y Ghislane Miranda perdieron a sus hijos en el colapso de edificios el 24 de junio y seis meses después dedican su duelo al servicio: un comedor comunitario con el nombre de su hijo, una fundación para niños y una jornada navideña de entrega de juguetes, según un reportaje de El Pitazo publicado por Efecto Cocuyo. La psicóloga Paola Díaz explica que el servicio a otros puede ayudar a procesar la pérdida si es una decisión consciente.",
+      "fuente": "Efecto Cocuyo",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://efectococuyo.com/la-humanidad/transformar-el-dolor-en-servicio-la-historia-de-tres-madres-que-perdieron-a-sus-hijos-en-los-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia",
+      "autor": "Nadeska Noriega"
+    },
     {
       "id": "ve-20261225-efectococuyo-homenaje-nochebuena-la-guaira",
       "fecha": "2026-12-25",
