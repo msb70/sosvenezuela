@@ -1,7 +1,51 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261227-lapatilla-madres-vuelo-repatriacion-164",
+      "fecha": "2026-12-27",
+      "titulo": "Familias de los fallecidos que llegaron en el vuelo de repatriación 164 el día de los terremotos pasan su primera Navidad sin ellos",
+      "resumen": "Un reportaje de Univisión, recogido por La Patilla, vuelve a hablar con madres de venezolanos que regresaron al país en el vuelo de repatriación número 164 y murieron en los terremotos del 24 de junio en La Guaira. Seis meses después, las familias señalan que no hay un recuento oficial de víctimas y piden al Gobierno que asuma responsabilidades, mientras en la zona siguen en pie edificios en ruinas.",
+      "fuente": "La Patilla",
+      "categoria": "Balance y cifras",
+      "url": "https://lapatilla.com/2026/12/27/madres-de-fallecidos-repatriados-a-venezuela-el-dia-del-doble-sismo-encaran-sus-navidades-mas-tristes/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261226-lapatilla-teleferico-avila-reabre",
+      "fecha": "2026-12-26",
+      "titulo": "El teleférico de El Ávila reabre el 27 de diciembre tras meses cerrado por los daños de los terremotos",
+      "resumen": "El Ministerio de Turismo anunció que el Sistema Teleférico del Parque Nacional El Ávila, entre Caracas y La Guaira, reabre el 27 de diciembre con horario de 10:00 a 20:00 todos los días, recoge La Patilla. Los sismos del 24 de junio dañaron su infraestructura comercial, incluidos kioscos y puestos de comida.",
+      "fuente": "La Patilla",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://lapatilla.com/2026/12/26/teleferico-caracas-reabre-27-diciembre-daniella-cabello/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261226-elnacional-convenio-escombros-la-guaira",
+      "fecha": "2026-12-26",
+      "titulo": "El Ministerio de Ecosocialismo y la Gobernación de La Guaira firman un convenio de tres años para gestionar los escombros de los terremotos",
+      "resumen": "El Ministerio para el Ecosocialismo y la Gobernación de La Guaira suscribieron un convenio de tres años prorrogables para la recolección, disposición y reutilización de desechos sólidos y residuos de construcción y demolición generados por los terremotos del 24 de junio, informa El Nacional. Según datos oficiales, se han retirado 46.264 toneladas de desechos y en los Centros de Disposición Temporal se han procesado y clasificado 463.000 toneladas de material para su reutilización.",
+      "fuente": "El Nacional",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/ministerio-de-ecosocialismo-y-gobernacion-de-la-guaira-firmaron-convenio-de-tres-anos-para-gestionar-escombros-de-los-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261226-efectococuyo-entrega-3355-viviendas",
+      "fecha": "2026-12-26",
+      "titulo": "El Ejecutivo anuncia la entrega de 3.355 viviendas nuevas a afectados por los terremotos hasta la primera semana de enero",
+      "resumen": "Las autoridades comenzaron el 26 de diciembre a entregar en seis regiones las primeras de 3.355 viviendas nuevas para afectados por el doble terremoto, entre ellas 500 en un urbanismo de Catia La Mar (La Guaira), con otras 500 previstas allí en enero, según el anuncio oficial recogido por Efecto Cocuyo. El Gobierno afirma haber construido 4.871 casas y entregado 1.629 viviendas transitorias, 1.105 alquiladas y 16.000 reparadas, cifras sin registro auditable publicado. La evaluación oficial estima en 17.000 millones de dólares las necesidades de vivienda, el 77 % del total de la reconstrucción.",
+      "fuente": "Efecto Cocuyo",
+      "categoria": "Reconstrucción",
+      "url": "https://efectococuyo.com/la-humanidad/delcy-rodriguez-anuncio-entrega-de-3-355-viviendas-nuevas-para-afectados-por-el-doble-terremoto/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261225-lapatilla-personas-duermen-escombros-10-de-marzo",
       "fecha": "2026-12-25",
