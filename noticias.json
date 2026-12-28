@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
     {
@@ -10,6 +10,28 @@
       "fuente": "La Patilla",
       "categoria": "Balance y cifras",
       "url": "https://lapatilla.com/2026/12/27/madres-de-fallecidos-repatriados-a-venezuela-el-dia-del-doble-sismo-encaran-sus-navidades-mas-tristes/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261227-elnacional-violinista-homenaje-ninos",
+      "fecha": "2026-12-27",
+      "titulo": "Un violinista rinde homenaje a los niños fallecidos en los terremotos frente al altar de juguetes de La Guaira",
+      "resumen": "El violinista Axel Herrera Reyes interpretó una pieza ante el altar de juguetes levantado en memoria de los niños fallecidos en los sismos del 24 de junio en La Guaira, en el terreno donde se erigía un edificio colapsado, informa El Nacional. Seis meses después, continúan las tareas de búsqueda de cuerpos y parte de los afectados sigue en carpas y refugios; la última cifra oficial, del 24 de agosto, sitúa los fallecidos en al menos 6.500.",
+      "fuente": "El Nacional",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://www.elnacional.com/2026/12/violinista-axel-herrera-rindio-homenaje-a-los-ninos-fallecidos-en-los-terremotos-de-la-guaira/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261227-elnacional-cierre-refugios-31-diciembre",
+      "fecha": "2026-12-27",
+      "titulo": "El Gobierno anuncia que desalojará todos los refugios temporales de damnificados por los terremotos antes del 31 de diciembre",
+      "resumen": "El jefe del Estado Mayor de los Campamentos Transitorios, Jorge Rodríguez, anunció el 26 de diciembre en Catia La Mar que las familias albergadas serán reubicadas en cinco días mediante viviendas definitivas, unidades transitorias, alquileres e inmuebles comprados en el mercado secundario, recoge El Nacional. La Plataforma de Organizaciones de Personas con Discapacidad (POPD) contabilizaba, al 12 de diciembre, al menos 20 campamentos transitorios en La Guaira con 1.216 personas con discapacidad alojadas.",
+      "fuente": "El Nacional",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/jorge-rodriguez-prometio-que-no-quedaran-damnificados-por-terremotos-en-refugios-temporales-para-el-31-de-diciembre/",
       "tipoFuente": "medio",
       "tipo": "noticia"
     },
