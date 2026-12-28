@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261228-eltiempo-patrullero-peculado-terremoto",
+      "fecha": "2026-12-28",
+      "titulo": "Llevan a juicio a un patrullero acusado de apropiarse de 11,6 millones de pesos durante la atención del terremoto en Cali",
+      "resumen": "La Fiscalía Penal Militar y Policial presentó acusación formal contra un uniformado activo por la presunta apropiación de 11.650.000 pesos hallados durante la atención de la emergencia del 10 de agosto en Cali, y le atribuye los delitos de peculado por apropiación y prevaricato por omisión. La Justicia Penal Militar reconoció a la Policía Nacional como víctima en el proceso, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/quien-es-el-patrullero-procesado-por-presuntamente-apropiarse-de-11-650-000-pesos-tras-el-terremoto-en-cali-y-quien-era-la-victima-duena-del-dinero-3612209"
+    },
+    {
+      "id": "co-20261228-elpais-valle-balance-2026-terremoto",
+      "fecha": "2026-12-28",
+      "titulo": "La Gobernación del Valle hace balance de un 2026 marcado por la atención al terremoto del 10 de agosto",
+      "resumen": "El sismo dejó miles de familias damnificadas en gran parte de los municipios del Valle del Cauca y obligó al Gobierno departamental a hacer esfuerzos extraordinarios para atender sus consecuencias. Según el balance de fin de año, la Gobernación alineó la atención a las víctimas con el cumplimiento del Plan de Desarrollo, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/valle/el-valle-del-cauca-registro-en-2026-logros-importantes-pese-al-terremoto-del-10-de-agosto-2804.html"
+    },
+    {
+      "id": "co-20261227-eltiempo-feria-solidaridad-emprendedores",
+      "fecha": "2026-12-27",
+      "titulo": "La Feria de la Solidaridad abre espacio en la Feria de Cali a emprendedores afectados por el terremoto",
+      "resumen": "En el marco de la 69.ª Feria de Cali, la Feria de la Solidaridad reunió el 26 de diciembre alrededor del Monumento a la Solidaridad muestras culturales, gastronomía y comercio local, con las puertas abiertas especialmente a emprendedores afectados por el sismo del 10 de agosto. Para estos comerciantes es una oportunidad para reactivar sus ventas y su economía, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/el-latido-de-una-ciudad-que-no-se-rinde-emprendedores-golpeados-por-el-sismo-en-cali-tuvieron-una-nueva-oportunidad-en-la-feria-de-la-solidaridad-3612129"
+    },
     {
       "id": "co-20261226-eltiempo-quimbaya-cuatro-meses",
       "fecha": "2026-12-26",
