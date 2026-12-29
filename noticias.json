@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261229-lapatilla-madre-lucas-gamez",
+      "fecha": "2026-12-29",
+      "titulo": "La madre de Lucas Gámez, niño de ocho años fallecido en los terremotos de La Guaira, relata sus seis meses de duelo",
+      "resumen": "Blancalida Martínez, psicóloga y madre de Lucas Gámez, el niño de ocho años que murió en los terremotos del 24 de junio en La Guaira, habló con la periodista Anna Vaccarella en el programa ¿Dónde estaba Dios? de HispanoTV sobre los seis meses transcurridos sin su único hijo, recoge La Patilla.",
+      "fuente": "La Patilla",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/29/estoy-muerta-en-vida-confeso-la-madre-del-pequeno-lucas-gamez-victima-de-los-terremotos-en-la-guaira/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261229-elnacional-320-inmuebles-demolidos-la-guaira",
+      "fecha": "2026-12-29",
+      "titulo": "Obras Públicas cifra en 320 las edificaciones demolidas en La Guaira tras los terremotos, 20 de ellas con explosivos",
+      "resumen": "El ministro de Obras Públicas, Juan Ramírez, informó el 28 de diciembre de que se han demolido 320 edificaciones en La Guaira: 20 con explosivos y 300 con maquinaria, la última de ellas el edificio Costa Bella, de una docena de pisos, en Caraballeda, recoge El Nacional. Según el Gobierno, se ha recolectado el 90 % de los escombros del estado y espera completar esa fase antes de fin de año.",
+      "fuente": "El Nacional",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/el-gobierno-ha-demolido-320-inmuebles-en-la-guaira/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261227-lapatilla-madres-vuelo-repatriacion-164",
       "fecha": "2026-12-27",
