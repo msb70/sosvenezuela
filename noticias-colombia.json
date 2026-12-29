@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261229-infobae-sae-21-viviendas-temporales",
+      "fecha": "2026-12-29",
+      "titulo": "Cali empieza a entregar 21 viviendas temporales de la SAE a familias que perdieron su casa en el terremoto",
+      "resumen": "La Alcaldía de Cali inició el 28 de diciembre la entrega de 21 apartamentos que la Sociedad de Activos Especiales (SAE) destinó provisionalmente a hogares cuyas viviendas quedaron destruidas o no habitables por el sismo del 10 de agosto; los inmuebles están en el norte, sur y oeste de la ciudad y los administrará el Distrito. Los beneficiarios debían estar inscritos en el Registro Único de Damnificados (RUD), ser propietarios de la vivienda afectada y no tener otro inmueble en el país, con prioridad según su vulnerabilidad, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/29/alcaldia-de-cali-inicio-la-entrega-de-21-viviendas-temporales-a-familias-damnificadas-por-el-terremoto-de-agosto/"
+    },
     {
       "id": "co-20261228-eltiempo-patrullero-peculado-terremoto",
       "fecha": "2026-12-28",
