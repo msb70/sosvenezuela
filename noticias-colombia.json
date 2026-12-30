@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261230-infobae-registraduria-164-puestos-votacion",
+      "fecha": "2026-12-30",
+      "titulo": "La Registraduría reubicará 164 puestos de votación en seis departamentos por los daños del terremoto",
+      "resumen": "La Registraduría Nacional trasladará 164 puestos y más de 1.400 mesas de votación en Tolima, Valle del Cauca, Quindío, Risaralda, Caldas y Chocó porque el sismo del 10 de agosto dañó la infraestructura usada en los comicios. Cerca de 500.000 ciudadanos tendrán que votar en un lugar distinto en las elecciones regionales de 2027 y deberán consultar la información oficial antes de acudir a las urnas, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/30/la-registraduria-reubicara-164-puestos-de-votacion-en-seis-departamentos-tras-el-terremoto-de-2026-estos-serian-los-sitios-afectados/"
+    },
     {
       "id": "co-20261229-infobae-sae-21-viviendas-temporales",
       "fecha": "2026-12-29",
@@ -12,6 +23,17 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.infobae.com/colombia/2026/12/29/alcaldia-de-cali-inicio-la-entrega-de-21-viviendas-temporales-a-familias-damnificadas-por-el-terremoto-de-agosto/"
+    },
+    {
+      "id": "co-20261229-eltiempo-fondo-milagro-3000-viviendas-escrituracion",
+      "fecha": "2026-12-29",
+      "titulo": "Cerca de 3.000 viviendas para damnificados del terremoto, terminadas y en escrituración; el Gobierno busca ahorrarles los gastos notariales",
+      "resumen": "El gerente del Fondo Milagro, Luis Felipe Henao, afirmó que unas 3.000 viviendas para familias que perdieron su casa en el sismo del 10 de agosto ya están terminadas y en proceso de escrituración, aunque no todas podrán entregarse físicamente antes de fin de año. El Gobierno prepara una medida para que los damnificados se ahorren entre 3 y 4 millones de pesos en trámites notariales; solo en Risaralda hay dos proyectos listos, 120 viviendas en Pereira y unas 380 en Dosquebradas, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-alista-entrega-de-cerca-de-3-000-viviendas-a-damnificados-por-el-terremoto-y-busca-aliviar-gastos-de-escrituracion-3612628"
     },
     {
       "id": "co-20261228-eltiempo-patrullero-peculado-terremoto",
