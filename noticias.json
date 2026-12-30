@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
     {
@@ -10,6 +10,17 @@
       "fuente": "La Patilla",
       "categoria": "Ayuda humanitaria",
       "url": "https://lapatilla.com/2026/12/29/estoy-muerta-en-vida-confeso-la-madre-del-pequeno-lucas-gamez-victima-de-los-terremotos-en-la-guaira/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261229-lapatilla-farmamundi-medicamentos",
+      "fecha": "2026-12-29",
+      "titulo": "La ONG española Farmamundi envía 7,1 toneladas de medicamentos para las víctimas de los terremotos",
+      "resumen": "La organización española Farmamundi embarcó el 29 de diciembre unas 7,1 toneladas de medicamentos e insumos médicos con destino a Venezuela para atender a las víctimas de los terremotos del 24 de junio, según un comunicado de la Embajada de Venezuela en España recogido por La Patilla. El envío se coordinó con el Ministerio de Salud y la embajada, que dice mantener gestiones para sumar asistencia internacional a la reconstrucción de La Guaira.",
+      "fuente": "La Patilla",
+      "categoria": "Ayuda humanitaria",
+      "url": "https://lapatilla.com/2026/12/29/enviaron-medicamentos-desde-espana-para-atender-a-las-victimas-del-doble-terremoto-en-venezuela/",
       "tipoFuente": "medio",
       "tipo": "noticia"
     },
