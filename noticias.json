@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261230-elnacional-templos-afectados-la-pastora",
+      "fecha": "2026-12-30",
+      "titulo": "La Arquidiócesis de Caracas entrega restaurada la iglesia de La Pastora y mantiene obras en otros 21 templos dañados por los terremotos",
+      "resumen": "La Arquidiócesis de Caracas contabiliza 56 templos con daños tras los terremotos del 24 de junio: 33 en Caracas, 20 en el Litoral Central y 3 en Petare, informó su jefe de infraestructura, Antonio Montecalvo, a El Nacional. De 22 proyectos iniciados, la iglesia de La Pastora ya fue entregada y los otros 21, sobre todo de mejoramiento sismorresistente, siguen en ejecución; según Montecalvo, los templos de La Guaira son menos pero presentan daños más graves.",
+      "fuente": "El Nacional",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2026/12/recuperan-la-iglesia-de-la-pastora-y-mantienen-obras-en-21-templos-afectados-por-los-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261229-lapatilla-madre-lucas-gamez",
       "fecha": "2026-12-29",
