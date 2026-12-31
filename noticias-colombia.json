@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
     {
@@ -12,6 +12,28 @@
       "tipo": "noticia",
       "tipoFuente": "medio",
       "url": "https://www.infobae.com/colombia/2026/12/30/la-registraduria-reubicara-164-puestos-de-votacion-en-seis-departamentos-tras-el-terremoto-de-2026-estos-serian-los-sitios-afectados/"
+    },
+    {
+      "id": "co-20261230-infobae-cruz-roja-bogota-3716-toneladas",
+      "fecha": "2026-12-30",
+      "titulo": "La Cruz Roja de Cundinamarca y Bogotá movilizó 3.716 toneladas de ayuda humanitaria tras el terremoto",
+      "resumen": "En su balance de 2026, la Cruz Roja Colombiana Seccional Cundinamarca y Bogotá informó que, en coordinación con la Alcaldía de Bogotá, movilizó y entregó 3.716 toneladas de ayuda humanitaria tras el sismo de magnitud 7,4 del 10 de agosto, de las cuales 3.478 se destinaron a los damnificados. Sus operaciones de emergencia atendieron a cerca de 142.000 personas en el año, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/30/cruz-roja-seccional-cundinamarca-y-bogota-entrego-balance-de-las-acciones-que-adelanto-durante-2026-atendio-a-450352-personas/"
+    },
+    {
+      "id": "co-20261230-elpais-cali-90-capacidad-hospitalaria",
+      "fecha": "2026-12-30",
+      "titulo": "Cali ha recuperado cerca del 90 % de su capacidad hospitalaria tras el terremoto, según la Secretaría de Salud",
+      "resumen": "El secretario de Salud de Cali, Germán Escobar, afirmó que la red hospitalaria de la ciudad ha recuperado cerca del 90 % de la capacidad que perdió por el sismo del 10 de agosto, que en Cali dejó 155 fallecidos y más de 1.500 heridos según su balance. La emergencia se sumó a la crisis financiera del sistema de salud, con una cartera superior a los tres billones de pesos, y al aumento de casos de dengue, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Salud",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/german-escobar-secretario-de-salud-cali-ha-recuperado-cerca-del-90-de-su-capacidad-hospitalaria-tras-el-terremoto-3031.html"
     },
     {
       "id": "co-20261229-infobae-sae-21-viviendas-temporales",
