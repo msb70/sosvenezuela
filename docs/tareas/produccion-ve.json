@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20261231-lapatilla-polvo-demoliciones-la-guaira",
+      "fecha": "2026-12-31",
+      "titulo": "La Cámara de Comercio de La Guaira denuncia problemas respiratorios por el polvo de las demoliciones tras los terremotos",
+      "resumen": "La vicepresidenta de la Cámara de Comercio de La Guaira, Cipriana Ramos, denunció el 30 de diciembre en Unión Radio que el polvo generado por la demolición de edificios afectados por los terremotos del 24 de junio causa problemas respiratorios a residentes y visitantes del litoral central, recoge La Patilla. Ramos señaló que no se han tomado medidas para controlar la dispersión del polvo y recordó que tras el deslave de Vargas de 1999 se usaban camiones cisterna para humedecer las zonas afectadas.",
+      "fuente": "La Patilla",
+      "categoria": "Salud",
+      "url": "https://lapatilla.com/2026/12/31/la-guaira-entre-polvo-y-escombros-el-problema-de-salud-que-comienza-a-preocupar-a-sus-habitantes/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20261231-elnacional-segunda-pista-maiquetia",
+      "fecha": "2026-12-31",
+      "titulo": "El Ministerio de Transporte prevé reactivar la segunda pista de Maiquetía en el primer trimestre de 2027",
+      "resumen": "El ministro de Transporte, Francisco Garcés, informó en VTV el 30 de diciembre que la segunda pista del Aeropuerto Internacional Simón Bolívar de Maiquetía volverá a operar a finales del primer trimestre de 2027, según recoge El Nacional. Garcés explicó que, de acuerdo con los estudios técnicos, se presume que por esa pista pasa la traza de la falla que rompió en el sismo del 24 de junio, y que se trabaja con especialistas para ponerla en servicio.",
+      "fuente": "El Nacional",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elnacional.com/2026/12/gobierno-preve-reactivar-la-segunda-pista-del-aeropuerto-de-maiquetia-a-principios-de-2027/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261230-elnacional-templos-afectados-la-pastora",
       "fecha": "2026-12-30",
