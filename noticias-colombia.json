@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261231-eltiempo-sgc-35000-sismos-2026",
+      "fecha": "2026-12-31",
+      "titulo": "El Servicio Geológico registró más de 35.000 sismos en Colombia en 2026 y destaca el enjambre del Chocó",
+      "resumen": "En su balance de cierre de año, el Servicio Geológico Colombiano (SGC) informó que en 2026 identificó más de 35.000 temblores en el país, un promedio de 97 al día, y calificó el periodo como un año histórico por la magnitud y la cantidad de movimientos. Entre los hechos más relevantes, la entidad destacó dos enjambres sísmicos, en Chocó y en Chaparral (Tolima), informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Réplicas y sismología",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/servicio-geologico-registro-mas-de-35-000-temblores-en-2026-en-colombia-y-reporto-en-promedio-97-sismos-al-dia-estas-fueron-las-zonas-mas-activas-3613050"
+    },
     {
       "id": "co-20261230-infobae-registraduria-164-puestos-votacion",
       "fecha": "2026-12-30",
