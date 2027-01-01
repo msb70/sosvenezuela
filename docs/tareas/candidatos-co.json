@@ -1,267 +1,105 @@
 {
-  "generado": "2026-12-25T12:01:11+00:00",
+  "generado": "2027-01-01T13:29:41+00:00",
   "pais": "co",
   "dias": 3,
   "fuentes_leidas": 9,
   "fuentes_totales": 9,
   "candidatos": [
     {
-      "fuente": "Semana",
-      "titulo": "La Tierra tembló en 2026: más allá de los sismos, así golpeará El Niño el panorama climático de 2027",
-      "url": "https://www.semana.com/mundo/articulo/la-tierra-temblo-en-2026-mas-alla-de-los-sismos-asi-golpeara-el-nino-el-panorama-climatico-de-2027/202642/",
-      "fecha": "2026-12-25",
-      "resumen_feed": "",
-      "cuerpo": "Mundo Ikea confirma una filtración de datos tras el hackeo a su plataforma externa de reseñas",
-      "http_ok": true
-    },
-    {
       "fuente": "Infobae",
-      "titulo": "El volcán Puracé aumentó su actividad sísmica: autoridades mantienen la alerta por emisiones de ceniza",
-      "url": "https://www.infobae.com/colombia/2026/12/25/el-volcan-purace-aumento-su-actividad-sismica-autoridades-mantienen-la-alerta-por-emisiones-de-ceniza/",
-      "fecha": "2026-12-25",
-      "resumen_feed": "El Servicio Geológico Colombiano detectó desde el 23 de diciembre mayor amplitud y energía en el tremor continuo originado en el cráter, con focos localizados entre uno y tres kilómetros de profundidad",
-      "cuerpo": "Escuchar Puntos clave Resumen La directora técnica Carolina García recomendó consultar información verificada y acatar las indicaciones, mientras las columnas de ceniza alcanzan hasta 1,3 kilómetros sobre la cima y los consejos de riesgo deben revisar planes de contingencia (SGC) 24 Dic, 2026 07:58 p. m. EST Guardar El volcán Puracé-cadena volcánica Los Coconucos registró un aumento reciente de la actividad sísmica asociada al movimiento de fluidos en su interior, informó el Servicio Geológico Colombiano (SGC). El cambio comenzó a las 3:53 p. m. del 23 de diciembre, pero por ahora no modifica la alerta Amarilla que rige para el sistema volcánico ubicado a 27 kilómetros de Popayán, en el departamento del Cauca. El SGC indicó el 24 de diciembre que sus equipos de vigilancia detectaron un incremento en la amplitud y energía del tremor continuo. Esta es una señal sísmica sostenida que puede extenderse durante minutos, horas o días y que, en este caso, se originó en el cráter del Puracé. PUBLICIDAD La fuente de esos movimientos fue localizada entre 1 y 3 kilómetros de profundidad. Según el organismo, la actividad ha tenido un comportamiento variable, con períodos en los que la energía sube y otros en los que disminuye. Emisión de ceniza del volcán Puracé observada durante la noche del 23 de diciembre de 2026 (SGC) “Es importante aclarar que el incremento de actividad que estamos registrando no significa, por ahora, un cambio en su estado de alerta”, precisó la directora técnica de Geoamenazas, Carolina García. Las emisiones de ceniza mantienen niveles similares a los de los últimos dos meses El monitoreo también confirmó que continúan las emisiones de ceniza, con características similares a las observadas durante los dos meses anteriores. Las columnas han llegado hasta 1,3 k",
-      "http_ok": true
-    },
-    {
-      "fuente": "Infobae",
-      "titulo": "Luis Fernando Velasco advirtió sobre otros hechos de corrupción en la Ungrd y desligó a Petro de ellos: “No tengo ningún elemento para involucrarlo”",
-      "url": "https://www.infobae.com/colombia/2026/12/25/luis-fernando-velasco-advirtio-sobre-otros-hechos-de-corrupcion-en-la-ungrd-y-desligo-a-petro-de-ellos-no-tengo-ningun-elemento-para-involucrarlo/",
-      "fecha": "2026-12-25",
-      "resumen_feed": "El exministro del Interior es investigado por los delitos de concierto para delinquir, cohecho por dar u ofrecer e interés indebido en la celebración de contratos. En noviembre de 2026, el Tribunal Superior de Bogotá ord",
-      "cuerpo": "Escuchar Puntos clave Resumen Luis Fernando Velasco aseguró que la Fiscalía debería investigar millonarios contratos de la Ungrd y afirmó que Gustavo Petro no estuvo involucrado en hechos de corrupción (Presidencia - Colprensa) 24 Dic, 2026 07:04 p. m. EST Guardar El exministro del Interior Luis Fernando Velasco, actualmente investigado por hechos de corrupción relacionados con la Unidad Nacional para la Gestión del Riesgo de Desastres (Ungrd), se refirió en sus redes sociales a la indagación que adelanta la Sala Especial de Primera Instancia de la Corte Suprema de Justicia en su contra. De acuerdo con el ex jefe de cartera, la Fiscalía advirtió en una audiencia que, tras dos años de investigación, no se encontraron evidencias que indiquen que el exministro se apropió de los recursos públicos de la Ungrd que fueron desviados . PUBLICIDAD En su publicación en X, Velasco cuestionó el proceso penal adelantado en su contra. Esto, teniendo en cuenta que habría más irregularidades que merecen ser investigadas. Según precisó, el direccionamiento de los contratos para la compra de los carrotanques para el suministro de agua potable para La Guajira y la desviación de los recursos destinados a esos contratros son apenas una parte de los hechos anómalos que ocurrieron al interior de la Ungrd. El exministro aseguró que hay 26 contratos irregulares en la Ungrd (Ungrd) De igual manera, aseguró que el expresidente Gustavo Petro no estuvo involucrado en los hechos irregulares que se registraron en la entidad. “ No tengo ningún elemento para involucrar en ello al expresidente Petro, mi reclamo es que la fiscalía no quiera investigar el inmenso y asqueroso robo y solo se quede repitiendo lo que la prensa descubrió con lo de los carrotanques, robo que no es ni el 5% de lo contratado a ded",
-      "http_ok": true
-    },
-    {
-      "fuente": "Infobae",
-      "titulo": "Gobierno De la Espriella estableció estas nuevas reglas para reconstruir viviendas afectadas por el terremoto del 10 de agosto",
-      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-de-la-espriella-establecio-estas-nuevas-reglas-para-reconstruir-viviendas-afectadas-por-el-terremoto-del-10-de-agosto/",
-      "fecha": "2026-12-25",
-      "resumen_feed": "El Decreto 1947 reglamentó incentivos urbanísticos y exigencias técnicas para acelerar la recuperación habitacional en las zonas impactadas",
-      "cuerpo": "Escuchar Puntos clave Resumen La familia Asprilla fue la primera beneficiaria del plan de reconstrucción habitacional anunciado para Chocó - (Joel González/ Presidencia) 24 Dic, 2026 07:01 p. m. EST Guardar El Gobierno de Abelardo de la Espriella estableció nuevas reglas para reconstruir las viviendas afectadas por el terremoto del 10 de agosto de 2026. El Decreto 1947, expedido el 14 de diciembre por el Ministerio de Vivienda, Ciudad y Territorio, reglamentó la construcción de soluciones prefabricadas sin licencia de construcción y habilitó un mecanismo para aumentar los metros cuadrados edificables en predios urbanos dañados. La norma desarrolló las medidas extraordinarias previstas en el Decreto Legislativo 1422 del 17 de septiembre de 2026, que fue expedido tras la declaratoria de emergencia económica, social y ecológica del 19 de agosto. El objetivo fue acelerar la recuperación habitacional, aunque mantuvo exigencias sobre seguridad estructural, servicios públicos, riesgos del suelo y permisos urbanísticos . PUBLICIDAD El terremoto del 10 de agosto de 2026 y sus réplicas afectaron a cientos de municipios. La evaluación oficial de daños registró 255.079 viviendas afectadas en 403 municipios de 16 departamentos: 203.301 quedaron averiadas y 51.778 fueron destruidas, el balance también reportó afectaciones sobre vías, colegios, centros de salud y servicios básicos. El sismo del 10 de agosto de 2026 y sus réplicas dañaron 255.079 viviendas en 403 municipios de 16 departamentos, además de afectar vías, colegios, centros de salud y servicios básicos - (Suministrada a Infobae) Viviendas prefabricadas sin licencia de construcción El Decreto 1947 eximió del trámite de licencia de construcción, durante dos años, a las viviendas cuyo sistema de resistencia sísmica estuviera c",
-      "http_ok": true
-    },
-    {
-      "fuente": "Semana",
-      "titulo": "Incendio en Sopó: Abelardo De La Espriella ordenó a la UNGRD desplegar todas las capacidades para sofocarlo",
-      "url": "https://www.semana.com/nacion/regionales/articulo/incendio-en-sopo-abelardo-de-la-espriella-ordeno-a-la-ungrd-desplegar-todas-las-capacidades-para-sofocarlo/202606/",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "Regionales Vuelos de Alegría llegó a Mitú con regalos, actividades y oportunidades para los niños de la Amazonía",
-      "http_ok": true
-    },
-    {
-      "fuente": "Semana",
-      "titulo": "Estudio revela cuál sería la cifra real de muertos tras el doble terremoto de Venezuela",
-      "url": "https://www.semana.com/mundo/articulo/estudio-revela-cual-seria-la-cifra-real-de-muertos-tras-el-doble-terremoto-de-venezuela/202656/",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "Mundo Ikea confirma una filtración de datos tras el hackeo a su plataforma externa de reseñas",
-      "http_ok": true
-    },
-    {
-      "fuente": "Infobae",
-      "titulo": "Terremoto del 10 de agosto: 596 familias damnificadas podrán acceder a vivienda de interés social, conozca el listado de beneficiarios",
-      "url": "https://www.infobae.com/colombia/2026/12/24/terremoto-del-10-de-agosto-596-familias-damnificadas-podran-acceder-a-vivienda-de-interes-social-conozca-el-listado-de-beneficiarios/",
-      "fecha": "2026-12-24",
-      "resumen_feed": "La primera fase del programa incluye hogares de Risaralda y Valle del Cauca, mientras la cartera revisa postulaciones pendientes y amplía la oferta de proyectos VIS y VIP",
-      "cuerpo": "Escuchar Puntos clave Resumen El plan de reconstrucción contempla viviendas de interés social y de interés prioritario para hogares damnificados (Ministerio de Vivienda) 24 Dic, 2026 05:46 p. m. EST Guardar El Gobierno colombiano habilitó a 596 familias damnificadas por el terremoto del 10 de agosto de 2026 para participar en la asignación de viviendas de interés social (VIS) y de interés prioritario (VIP). La medida cobija, por ahora, a hogares de Risaralda y Valle del Cauca, dos de los cinco departamentos priorizados dentro del plan de reconstrucción tras el sismo y sus réplicas. Del grupo habilitado, 365 familias residen en Risaralda y 231 en Valle del Cauca. Los hogares cumplieron las condiciones definidas en la Circular 07 de 2026, requisito para acceder a la oferta de proyectos presentada por constructores ante el Ministerio de Vivienda, Ciudad y Territorio. PUBLICIDAD El ministro de Vivienda, Ciudad y Territorio, Jaime Andrés Beltrán, informó que la habilitación permite avanzar en la atención de los hogares que perdieron sus viviendas. “Tenemos buenas noticias para 596 familias, que horas antes de la Navidad fueron habilitadas en este proceso de asignación de viviendas de interés social o de interés prioritario”, señaló. Risaralda y Valle del Cauca concentran las primeras 596 familias habilitadas en el proceso de asignación (Colprensa) La cartera precisó que 10.983 hogares se postularon a la convocatoria. Los equipos técnicos aún revisan la documentación y el cumplimiento de requisitos de las familias inscritas en los otros tres departamentos priorizados: Chocó, Caldas y Quindío. Los interesados pueden verificar el resultado de su postulación en el listado anexo divulgado por el ministerio, mediante el número de radicación, o en la plataforma digital en la que ca",
-      "http_ok": true
-    },
-    {
-      "fuente": "Infobae",
-      "titulo": "Contrato de $1.700 millones para demoliciones tras el terremoto quedó bajo revisión de la Procuraduría: estas son las dudas",
-      "url": "https://www.infobae.com/colombia/2026/12/24/contrato-de-1700-millones-para-demoliciones-tras-el-terremoto-quedo-bajo-revision-de-la-procuraduria-estas-son-las-dudas/",
-      "fecha": "2026-12-24",
-      "resumen_feed": "La contratación de la firma encargada de asesorar las intervenciones en edificios afectados por el sismo del 10 de agosto de 2026 enfrenta cuestionamientos por los documentos presentados para demostrar su trayectoria y e",
-      "cuerpo": "Escuchar Puntos clave Resumen La Procuraduría solicitó revisar las condiciones de contratación de la firma asesora que participa en las demoliciones de estructuras afectadas por el terremoto del pasado 10 de agosto (Procuraduría General/Europa Press) 24 Dic, 2026 04:11 p. m. EST Guardar Las condiciones bajo las cuales se eligió a la firma encargada de asesorar las demoliciones de edificios afectados por el terremoto del 10 de agosto de 2026 quedaron bajo revisión de los organismos de control. Los cuestionamientos sobre la experiencia acreditada por la compañía y el valor que podría recibir por sus servicios llevaron a la Procuraduría a solicitar explicaciones al Fondo Milagro. La intervención busca establecer si la contratación de Cortés y Mora Ingenieros Asociados S.A.S. cumplió con las condiciones exigidas para prestar la consultoría. Entre los aspectos que generan dudas está la diferencia entre la trayectoria que habría demostrado la empresa y el tiempo mínimo de experiencia establecido en los requisitos del proceso. PUBLICIDAD Los proyectos de demolición en los que habría participado la consultora suman cerca de $17.000 millones y podrían representar ingresos por $1.700 millones (REUTERS) Por esa razón, el organismo de control pidió evaluar la posibilidad de frenar nuevas asignaciones contractuales a la compañía mientras se revisan las circunstancias de su vinculación. La solicitud quedó consignada en un oficio fechado el jueves 24 de diciembre y dirigido a Luis Felipe Henao, gerente del Fondo Milagro, y a Fiducoldex, entidad que administra los recursos de este patrimonio. Las dudas sobre los requisitos que cumplió la consultora El requerimiento de la Procuraduría se produjo después de una investigación periodística de Caracol Radio , que examinó los documentos pres",
+      "titulo": "Sandra Ortiz, señalada en el escándalo de la Ungrd, deberá acudir a los estrados tras revés judicial: se conoció fecha para la audiencia preparatoria",
+      "url": "https://www.infobae.com/colombia/2026/12/31/sandra-ortiz-senalada-en-el-escandalo-de-la-ungrd-debera-acudir-a-los-estrados-tras-reves-judicial-se-conocio-fecha-para-la-audiencia-preparatoria/",
+      "fecha": "2026-12-31",
+      "resumen_feed": "La diligencia penal por presunta corrupción en la Unidad Nacional para la Gestión del Riesgo de Desastres se reanudará tras resolverse en su contra recursos presentados por la defensa, que tenían trabado el proceso judic",
+      "cuerpo": "Escuchar Puntos clave Resumen Sandra Ortiz se habría encargado, según la Fiscalía, de facilitar la entrega del millonario soborno que al parecer recibió el expresidente del Congreso Iván Name. (Colprensa) 31 Dic, 2026 05:28 p. m. EST Guardar El Juzgado Octavo Penal del Circuito Especializado de Bogotá fijó para el 25 de enero de 2027 la reanudación de la audiencia preparatoria de juicio contra Sandra Ortiz, ex alta consejera presidencial para las Regiones en el gobierno de Gustavo Petro y que fue señalada de ser la mensajera en la presunta entrega de sobornos al expresidente del Congreso Iván Name. La decisión del estrado quedó formalizada en un auto que se conoció en la jornada del 31 de diciembre y que notificó a la Fiscalía General de la Nación , a la bancada defensora y a los representantes de víctimas. Con esta determinación, el trámite retomará su cauce tras superar varios meses de parálisis procesal, provocados por recursos presentados por Ortiz. PUBLICIDAD La notificación, confirmada por Caracol Radio mediante los registros de la Rama Judicial en Bogotá, marcaría el final de la suspensión que afectaba el expediente. La exfuncionaria promovió una recusación bajo el argumento de que la jueza de conocimiento carecía de independencia para presidir el juicio oral, debido a actuaciones anteriores. La exfuncionaria Sandra Ortiz afronta cargos por presunto lavado de activos y tráfico de influencias. (Colprensa) En efecto, según la defensa de Ortiz, la togada intervino con anterioridad en diligencias de control de garantías vinculadas a su presunta corrupción en la Unidad Nacional para la Gestión del Riesgo de Desastres (Ungrd). No obstante, se desestimó el reclamo tras ratificar que aquellas actuaciones preliminares no comprometieron el criterio de la servidora. PUBLICI",
       "http_ok": true
     },
     {
       "fuente": "El Tiempo",
-      "titulo": "Gobernación de Antioquia e Hidroituango anuncian ayuda para reconstrucción de viviendas rurales afectadas por terremoto en Risaralda y Valle del Cauca",
-      "url": "https://www.eltiempo.com/colombia/medellin/gobernacion-de-antioquia-e-hidroituango-anuncian-ayuda-para-reconstruccion-de-viviendas-rurales-afectadas-por-terremoto-en-risaralda-y-valle-del-cauca-3611845",
-      "fecha": "2026-12-24",
-      "resumen_feed": "La Gobernación antioqueña confirmó su apoyo a varias familias damnificadas mediante obras cuya construcción iniciaría antes que cierre febrero.",
-      "cuerpo": "Noticia Noticia Gobernación de Antioquia e Hidroituango anuncian ayuda para reconstrucción de viviendas rurales afectadas por terremoto en Risaralda y Valle del Cauca La Gobernación antioqueña confirmó su apoyo a varias familias damnificadas mediante obras cuya construcción iniciaría antes que cierre febrero. Son cerca de 200 viviendas que se reconstruirán con el aporte de la gobernación de Antioquia e Hidroituango. Foto: Tomado de la cuenta de X @AndresJRendonC Link María Alejandra Mesa Munévar PERIODISTA DE BREAKING NEWS 24.12.2026 18:17 Actualizado: 24.12.2026 18:17 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información La Gobernación de Antioquia y la Sociedad Hidroituango , donde la administración departamental tiene participación mayoritaria, aportará 20.000 millones de pesos para reconstruir viviendas de familias que perdieron sus hogares por el terremoto del pasado 10 de agosto. Gobernadores de Antioquia y Risaralda se unieron para dar el anuncio este jueves. Foto: Tomado de la cuenta de X @AndresJRendonC El anuncio lo hizo este jueves 24 de diciembre en Pereira el gobernador Andrés Julián Rendón. El proyecto contempla cerca de 200 casas rurales, prioritariamente en Risaralda y Valle del Cauca, y tiene un costo total de 60.000 millones de pesos. JUEGOS MENTALES ¿Ya probó los Juegos Mentales de EL TIEMPO? Ponga a prueba su memoria, lógica y vocabulario.",
+      "titulo": "Servicio Geológico identificó más de 35.000 temblores en 2026 en Colombia y registró en promedio 97 sismos al día; estas fueron las zonas más activas",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/servicio-geologico-registro-mas-de-35-000-temblores-en-2026-en-colombia-y-reporto-en-promedio-97-sismos-al-dia-estas-fueron-las-zonas-mas-activas-3613050",
+      "fecha": "2026-12-31",
+      "resumen_feed": "",
+      "cuerpo": "Noticia Servicio Geológico identificó más de 35.000 temblores en 2026 en Colombia y registró en promedio 97 sismos al día; estas fueron las zonas más activas La institución destacó dos enjambres sísmicos en Chocó y Chaparral. Conozca los hechos más importantes de sismicidad en el país. El Servicio Geológico Colombiano (SGC) publicó este jueves 31 de diciembre un hilo en su cuenta de X en el que recapituló los hechos más relevantes de la actividad sísmica de la tierra en el país. Foto: Imagen generada con Inteligencia Artificial. Link Laura Maria Villarraga Ariza 31.12.2026 15:19 Actualizado: 01.01.2027 07:13 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información En el cierre del año, el Servicio Geológico Colombiano ( SGC ) publicó este jueves 31 de diciembre un hilo en su cuenta de X en el que recapituló los hechos más relevantes de la actividad sísmica en el país durante 2026. La entidad calificó este periodo como un año histórico debido a la magnitud y cantidad de movimientos registrados a lo largo del territorio nacional. Según el balance oficial, la actividad comenzó apenas inició enero . JUEGOS MENTALES Entrene su mente todos los días con Sudoku, Crucigrama, Palabras Cruzadas y más juegos.",
       "http_ok": true
     },
     {
       "fuente": "El Tiempo",
-      "titulo": "Tras alerta preventiva de la Procuraduría, gerente del Fondo Milagro ordena revisión de contrato de asesoría para demoliciones",
-      "url": "https://www.eltiempo.com/politica/gobierno/tras-alerta-preventiva-de-la-procuraduria-gerente-del-fondo-milagro-ordena-revision-de-contrato-de-asesoria-para-demoliciones-y-activa-auditoria-3611816",
-      "fecha": "2026-12-24",
+      "titulo": "Terremoto de magnitud 6,1 se registra frente a la isla de Java, en Indonesia, en vísperas de Año Nuevo: esto se sabe sobre el sismo",
+      "url": "https://www.eltiempo.com/mundo/asia/terremoto-de-magnitud-6-1-se-registra-frente-a-la-isla-de-java-en-indonesia-en-visperas-de-ano-nuevo-esto-se-sabe-sobre-el-sismo-3612939",
+      "fecha": "2026-12-31",
       "resumen_feed": "",
-      "cuerpo": "Noticia Tras alerta preventiva de la Procuraduría, gerente del Fondo Milagro ordena revisión de contrato de asesoría para demoliciones Luis Felipe Henao aclara que el acuerdo no registra pagos y atenderá los requerimientos dispuesto por la Procuraduría. Luis Felipe Henao, gerente del Fondo Milagro. Foto: Alcaldía de Manizales Link Laura Juliana Castellanos Guevara 24.12.2026 14:44 Actualizado: 24.12.2026 15:09 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información El Fondo Milagro anunció este jueves una revisión integral del contrato de asesoría para las demoliciones , así como la solicitud para activar los mecanismos de auditoría de la fiduciaria con el objetivo de adelantar todas las verificaciones pertinentes. LEA TAMBIÉN Cancillería denuncia el hallazgo de 230 contratos adjudicados en un solo día antes de Ley de Garantías y remite 19 casos a los entes de control Laura Castellanos Guevara",
+      "cuerpo": "Noticia Terremoto de magnitud 6,1 se registra frente a la isla de Java, en Indonesia, en vísperas de Año Nuevo: esto se sabe sobre el sismo El Servicio Geológico estadounidense situó el hipocentro a 72 kilómetros de profundidad y activó el nivel verde de alerta por bajo riesgo. Temblor en Indonesia. Foto: Servicio Geológico Colombiano Link Daniela Gutiérrez Munar PERIODISTA DE BREAKING NEWS 31.12.2026 07:41 Actualizado: 31.12.2026 08:52 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Un terremoto de magnitud 6,1 se registró este jueves frente a la costa meridional de la isla de Java , en Indonesia , según el Servicio Geológico de Estados Unidos ( USGS ). LEA TAMBIÉN Temblor hoy en Colombia | Sismo de magnitud 4,4 en Los Santos, Santander, la madrugada del martes 29 de diciembre: epicentro, profundidad y detalles Andrés Bejarano Bejarano",
       "http_ok": true
     },
     {
       "fuente": "El Tiempo",
-      "titulo": "Gobierno reglamenta medidas extraordinarias para acelerar la reconstrucción de viviendas afectadas por el terremoto",
-      "url": "https://www.eltiempo.com/economia/sectores/gobierno-reglamenta-medidas-extraordinarias-para-acelerar-la-reconstruccion-de-viviendas-afectadas-por-el-terremoto-3611818",
-      "fecha": "2026-12-24",
+      "titulo": "Distrito de Cartagena le da la bienvenida al 2027 con la reconstrucción integral de la Tercera Avenida de Manga: construyeron 878,66 m2 de andenes",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/distrito-de-cartagena-le-da-la-bienvenida-al-2027-con-la-reconstruccion-integral-de-la-tercera-avenida-de-manga-construyeron-878-66-m2-de-andenes-3612952",
+      "fecha": "2026-12-31",
       "resumen_feed": "",
-      "cuerpo": "Noticia Gobierno reglamenta medidas extraordinarias para acelerar la reconstrucción de viviendas afectadas por el terremoto El decreto reglamenta la edificabilidad adicional para reconstrucción y agiliza la instalación de viviendas prefabricadas. Foto: Unicef. Link Lina Quiroga Rubio PERIODISTA ECONÓMICA 24.12.2026 14:34 Actualizado: 24.12.2026 14:34 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información El Ministerio de Vivienda, Ciudad y Territorio reglamentó dos medidas extraordinarias orientadas a facilitar la recuperación habitacional en los territorios afectados por el terremoto del pasado 10 de agosto . LEA TAMBIÉN 'Si no llueve en abril, será difícil evitar un racionamiento': presidente de Andeg advierte que Colombia sigue al filo de la navaja Lina Quiroga Rubio",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "De la tala ilegal a los techos de Antioquia: más de 141 m³ de madera llegan a cinco municipios golpeados por el terremoto",
-      "url": "https://www.eltiempo.com/colombia/medellin/de-la-tala-ilegal-a-los-techos-de-antioquia-mas-de-141-m3-de-madera-llegan-a-cinco-municipios-golpeados-por-el-terremoto-3611598",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "Noticia De la tala ilegal a los techos de Antioquia: más de 141 m³ de madera llegan a cinco municipios golpeados por el terremoto La madera incautada a redes ilegales se suma a 7.500 toneladas de VIVA; en Jardín hubo talleres, 25 kits y apoyo para la comunidad Karmata Rúa. Madera incautada en Antioquia Foto: Dagran Link David Alejandro Mercado PERIODISTA 24.12.2026 09:30 Actualizado: 24.12.2026 09:30 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información El Departamento Administrativo de Gestión del Riesgo de Desastres de Antioquia (Dagran) y la Corporación Autónoma Regional de las Cuencas de los Ríos Negro y Nare (Cornare) e ntregaron más de 141 metros cúbicos de madera incautada —cifra que en la intervención oral de la entidad se mencionó por encima de los 142 metros cúbicos— a cinco municipios afectados por el terremoto del pasado 10 de agosto. Los territorios beneficiados son Abejorral, Frontino, Vigía del Fuerte, Jardín y Támesis, donde el material se destinará principalmente a reparaciones menores en viviendas. JUEGOS MENTALES ¿Ya probó los Juegos Mentales de EL TIEMPO? Ponga a prueba su memoria, lógica y vocabulario.",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Cuando se prepara para cumplir 100 años, el emblemático Teatro Municipal de Cali pide auxilio al Gobierno Nacional tras daños por el terremoto",
-      "url": "https://www.eltiempo.com/colombia/cali/cuando-se-prepara-para-cumplir-100-anos-el-emblematico-teatro-municipal-de-cali-pide-auxilio-al-gobierno-nacional-tras-danos-por-el-terremoto-3611695",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Cuando se prepara para cumplir 100 años, el emblemático Teatro Municipal de Cali pide auxilio al Gobierno Nacional tras daños por el terremoto Se acerca su centenario como el máximo templo de las artes escénicas en la capital vallecaucana. Elija a EL TIEMPO como su fuente diaria de noticias para que siga bien informado. Con su poderoso color amarillo, el teatro está listo para una gran renovación. FOTO: Teatro Municipal Enrique Buenaventura. Foto: Teatro Municipal Enrique Buenaventura de Cali Link Carolina Bohórquez Ramírez PERIODISTA 24.12.2026 07:47 Actualizado: 24.12.2026 08:48 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información La Alcaldía de Cali realizó un pedido formal al Gobierno Nacional para recuperar integralmente el Teatro Municipal, uno de los escenarios más representativos de la ciudad y declarado Bien de Interés Cultural del Ámbito Nacional, el cual enfrenta riesgos estructurales tras las afectaciones ocasionadas por el terremoto del pasado 10 de agosto. LEA TAMBIÉN 'Óscar Barreto' o 'Mauricio', jefe del frente 57 abatido en Valle: su rastro de sangre por las Farc, el Eln, una traición y el impacto por su muerte Carolina Bohórquez Ramírez",
+      "cuerpo": "Noticia Distrito de Cartagena le da la bienvenida al 2027 con la reconstrucción integral de la Tercera Avenida de Manga: construyeron 878,66 m2 de andenes La obra fue ejecutada en el marco del programa distrital Vías para el Desarrollo y la Felicidad. El alcalde de Cartagena, Dumek Turbay Paz entregó la Quinta Avenida de Manga Foto: Distrito de Cartagena Link John Montaño PERIODISTA 31.12.2026 08:31 Actualizado: 31.12.2026 08:31 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Tras años de convivir con el desgaste del asfalto, los huecos y los tropiezos diarios para la movilidad, el tradicional barrio de Manga recibe el año 2027 con una de sus demandas históricas resuelta. El alcalde de Cartagena, Dumek Turbay Paz , entregó oficialmente la reconstrucción integral de la Tercera Avenida (calle 28, entre carreras 21 y 24), una arteria clave que conecta la dinámica residencial, comercial y de tránsito de este sector. JUEGOS MENTALES Entrene su mente todos los días con Sudoku, Crucigrama, Palabras Cruzadas y más juegos.",
       "http_ok": true
     },
     {
       "fuente": "El País (Cali)",
-      "titulo": "Cine Colombia reabrirá el Multiplex Chipichape en Cali tras cuatro meses del terremoto; así lo anunció su presidente",
-      "url": "https://www.elpais.com.co/cali/cine-colombia-reabrira-el-multiplex-chipichape-en-cali-tras-cuatro-meses-del-terremoto-asi-lo-anuncio-su-presidente-2426.html",
-      "fecha": "2026-12-24",
+      "titulo": "Germán Escobar, secretario de Salud: “Cali ha recuperado cerca del 90 % de su capacidad hospitalaria tras el terremoto”",
+      "url": "https://www.elpais.com.co/cali/german-escobar-secretario-de-salud-cali-ha-recuperado-cerca-del-90-de-su-capacidad-hospitalaria-tras-el-terremoto-3031.html",
+      "fecha": "2026-12-31",
       "resumen_feed": "",
-      "cuerpo": "Cali Cine Colombia reabrirá el Multiplex Chipichape en Cali tras cuatro meses del terremoto; así lo anunció su presidente El anuncio fue hecho por el presidente de la compañía, tras una etapa de reconstrucción al interior de las salas. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias Los ciudadanos podrás disfrutar de diversas funciones tras la reapertura. Imagen de referencia. | Foto: Alexandra Ruiz Johana Fiallo 24 de dic de 2026, 03:50 p. m. Actualizado el 24 de dic de 2026, 03:50 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Comerciantes del centro de Cali reportan fuerte caída en sus ventas 2 . Pico y placa en Cali durante la Feria 2026: horarios, placas y días de restricción 3 . Feria de Cali 2026: Conozca los cierres viales y desvíos del 25 al 30 de diciembre 4 . Celia Cruz tiene nueva escultura en el barrio Obrero: un homenaje a la leyenda de la salsa en Cali 5 . Cierran calle 7 en Cali por riesgo de colapso en el Teatro Municipal Los amantes del cine en Cali tendrán un motivo para celebrar esta Navidad. Y es que, después de permanecer cerrado por los daños y las afectaciones ocasionadas por el terremoto del pasado 10 de agosto, el Multiplex Chipichape volverá a recibir espectadores este viernes 25 de diciembre, según anunció Munir Falah, presidente y CEO de Cine Colombia. El anuncio marca el regreso de uno de los espacios de entretenimiento de la ciudad, que suspendió sus actividades tras el movimiento telúrico que afectó diferentes estructuras de Cali. De acuerdo con Falah, la reapertura contempla la habilitación de cinco salas de cine, entre las que se encuentran las de tecnología IMAX y Dinamix, con las que la compañía retomará su oferta de experiencias cinematográficas en este complejo. Así",
+      "cuerpo": "Cali Germán Escobar, secretario de Salud: “Cali ha recuperado cerca del 90 % de su capacidad hospitalaria tras el terremoto” El funcionario hizo un balance de los principales desafíos que enfrentó la ciudad durante 2026, entre ellos la atención de los afectados por el sismo del 10 de agosto, la crisis financiera del sistema de salud y el aumento de los casos de dengue. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias Germán Escobar secretario de salud de Cali | Foto: Bernardo Peña Anderson Zapata 30 de dic de 2026, 06:02 p. m. Actualizado el 31 de dic de 2026, 06:00 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Estos son los años viejos que se roban las miradas en Cali durante el 31 de diciembre 2 . Cali tiene nuevo secretario de Seguridad y Justicia: Álvaro José Pretel fue designado por el alcalde Eder 3 . Desde el 1 de enero de 2027 la CVC cesará la gestión ambiental en zonas urbanas de Cali y Jamundí, ¿qué pasó? 4 . Más de 700 policías estarán en la verbena de Ulpiano Lloreda: así será el operativo 5 . ¿Tiene carro en Cali? Esta es la nueva rotación del pico y placa que comienza en enero de 2027 El 2026 fue un año de grandes desafíos para el sistema de salud de Cali. La atención de la emergencia provocada por el sismo del 16 de agosto, que dejó 155 personas fallecidas y más de 1.500 heridas, puso a prueba la capacidad de respuesta de la red hospitalaria pública y privada de la ciudad. A esto se sumaron las dificultades financieras del sistema de salud, que mantiene una cartera superior a los tres billones de pesos, y el aumento de enfermedades como el dengue. En diálogo con El País, Germán Escobar, secretario de Salud de Cali, entregó un balance de la gestión de su cartera durante este año, explicó c",
+      "http_ok": true
+    },
+    {
+      "fuente": "El Colombiano",
+      "titulo": "“Pensé que moriríamos”: historias de sobrevivientes al terremoto y lo que piden",
+      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/terremoto-colombia-2026-damnificados-reconstruccion-viviendas-fondo-milagro-LF45375529",
+      "fecha": "2026-12-31",
+      "resumen_feed": "",
+      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
+      "http_ok": true
+    },
+    {
+      "fuente": "El Colombiano",
+      "titulo": "“Sexocontratos”: el escándalo que quemó el teflón de Gustavo Petro",
+      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/gustavo-petro-escandalos-gobierno-sexocontratos-ungrd-alcocer-EF45375771",
+      "fecha": "2026-12-31",
+      "resumen_feed": "",
+      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
+      "http_ok": true
+    },
+    {
+      "fuente": "El Tiempo",
+      "titulo": "Las llaves después del terremoto: el nuevo comienzo de doña Libia y las primeras familias que reciben vivienda temporal en Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/las-llaves-despues-del-terremoto-el-nuevo-comienzo-de-dona-libia-y-las-primeras-familias-que-reciben-vivienda-temporal-en-cali-3612738",
+      "fecha": "2026-12-30",
+      "resumen_feed": "",
+      "cuerpo": "Noticia Las llaves después del terremoto: el nuevo comienzo de doña Libia y las primeras familias que reciben vivienda temporal en Cali Tras más de cuatro meses de incertidumbre luego del sismo, Libia Constanza Hincapié se convirtió en la primera beneficiaria de los 21 apartamentos. Elija a EL TIEMPO como su fuente diaria de noticias para que siga bien informado. La entrega del primer apartamento temporal a una damnificada en Cali. Foto: Alcaldía de Cali Link Carolina Bohórquez Ramírez PERIODISTA 30.12.2026 10:05 Actualizado: 30.12.2026 10:05 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Durante más de cuatro meses, la palabra \"hogar\" tuvo el peso de la incertidumbre para Libia Constanza Hincapié. LEA TAMBIÉN 'Disidentes obligaban a las comunidades a trabajar haciendo la carretera del Naya y deforestaron Farallones': gobernadora del Valle sobre bombardeo Carolina Bohórquez Ramírez",
       "http_ok": true
     },
     {
       "fuente": "El País (Cali)",
-      "titulo": "Gerente del Fondo Milagro aseguró que revisarán el contrato de asesorías en demoliciones con firma sin experiencia",
-      "url": "https://www.elpais.com.co/politica/gerente-del-fondo-milagro-aseguro-que-revisaran-el-contrato-de-asesorias-en-demoliciones-con-firma-sin-experiencia-2458.html",
-      "fecha": "2026-12-24",
+      "titulo": "Melómanos llegó a su último día de Feria celebrando la perseverancia del encuentro: “Hemos sobrevivido a pandemias y terremotos”",
+      "url": "https://www.elpais.com.co/cali/melomanos-llego-a-su-ultimo-dia-de-feria-celebrando-la-perseverancia-del-encuentro-hemos-sobrevivido-a-pandemias-y-terremotos-3012.html",
+      "fecha": "2026-12-30",
       "resumen_feed": "",
-      "cuerpo": "Política Gerente del Fondo Milagro aseguró que revisarán el contrato de asesorías en demoliciones con firma sin experiencia El contrato a la firma asesora fue asignado por Jaime Uribe, el primer gerente del Fondo Milagro, antes de ser removido del cargo. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias El Fondo Milagro tendría un contrato con una firma asesora en demoliciones que no cumple con la experiencia mínima requerida y tampoco ha adelantado trabajos relacionados con... demoliciones. | Foto: Jorge Orozco / El País Redacción El País 24 de dic de 2026, 11:43 p. m. Actualizado el 24 de dic de 2026, 11:43 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Choque entre Petro y Abelardo de la Espriella por video que sería manipulado con inteligencia artificial 2 . Revisarán contrato del Fondo Milagro con firma asesora en demoliciones sin experiencia 3 . Abelardo De la Espriella hizo públicos los resultados de su chequeo médico y examen toxicológico 4 . Abelardo de la Espriella felicitó a Cayetana Álvarez de Toledo tras ser elegida presidenta del Congreso de Diputados de España 5 . \"Calumniadora\": Petro responde a las nuevas acusaciones de Angie Rodríguez Luis Felipe Henao, gerente del Fondo Milagro, se pronunció sobre el escándalo por la contratación en esta entidad de una firma asesora en demoliciones que, según información de medios de comunicación, no cuenta con la experiencia mínima requerida para desempeñar esta labor y fue escogida de forma unilateral, es decir, sin una convocatoria pública o licitación. En medio de esta denuncia por la transparencia del Fondo Milagro, que está a cargo de la reconstrucción de las ciudades afectadas por el terremoto del pasado 10 de agosto, el gerente anunció las medid",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Colombiano",
-      "titulo": "Donó sus ahorros a los damnificados del terremoto: así le va hoy al vendedor de avena de Itagüí",
-      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/vendedor-de-avena-de-itagui-terremoto-donocion-ED45205771",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Colombiano",
-      "titulo": "“Cada aporte fue con el corazón”: así llegó la ayuda de la Fundación Bancolombia y la RedPro tras el terremoto",
-      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/unidos-por-colombia-bancolombia-aportes-reconstruccion-sismo-FA45232744",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Colombiano",
-      "titulo": "Esta es la gente que metió el hombro para alegrarle la Navidad a los afectados por el terremoto",
-      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/esta-es-la-gente-que-metio-el-hombro-para-alegrarle-la-navidad-a-los-afectados-por-el-terremoto-HA45236427",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Colombiano",
-      "titulo": "“Si me moría ese día, lo hacía ayudando”: el Topito de Pereira que ayudó a atender la emergencia por el terremoto",
-      "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/historia-topito-pereira-ayudo-atender-emergencia-terremoto-NH45240049",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Colombiano",
-      "titulo": "Procuraduría le pide al Fondo Milagro frenar contratos a firma de demoliciones; gerente ya tomó las primeras decisiones",
-      "url": "https://www.elcolombiano.com/colombia/procuraduria-fondo-milagro-frenar-contrato-demoliciones-gerente-responde-JG45255268",
-      "fecha": "2026-12-24",
-      "resumen_feed": "",
-      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Presidente de Paraguay declara catástrofe climática en todo el país por inundaciones: calculan más de 42.000 familias damnificadas por el fenómeno",
-      "url": "https://www.eltiempo.com/mundo/latinoamerica/presidente-de-paraguay-declara-catastrofe-climatica-en-todo-el-pais-por-inundaciones-calculan-mas-de-42-000-familias-damnificadas-por-el-fenomeno-3611573",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Presidente de Paraguay declara catástrofe climática en todo el país por inundaciones: calculan más de 42.000 familias damnificadas por el fenómeno Las inundaciones mantienen bajo atención a miles de hogares, mientras autoridades intensifican las evacuaciones y el despliegue de recursos militares. Presidente de Paraguay declara catástrofe climática en todo el país por inundaciones. Foto: Presidencia de la República del Paraguay Link Diana Vanessa Arevalo Correa 23.12.2026 23:13 Actualizado: 23.12.2026 23:13 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Las lluvias intensas, las tormentas y las inundaciones mantienen en alerta a Paraguay , donde miles de familias han tenido que abandonar sus viviendas por el avance del agua . La emergencia también amenaza con comprometer la prestación de servicios esenciales y ha obligado a las autoridades a reforzar las labores de asistencia en diferentes regiones. Las lluvias intensas, las tormentas y las inundaciones mantienen en alerta a Paraguay. Foto: AFP En medio de este panorama, el Gobierno paraguayo anunció una medida extraordinaria para responder a los daños ocasionados por las condiciones meteorológicas y la creciente de los principales ríos del país. La situación está relacionada con los efectos del fenómeno de El Niño , que ha intensificado las precipitaciones y las tormentas en distintos puntos de Sudamérica. LEA TAMBIÉN El ‘súper-Niño’ golpea de distintas formas a América Latina: esto se espera para",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Reconstrucción tras el terremoto: empresas han movilizado $222.894 millones y aseguradoras pagaron $3,11 billones",
-      "url": "https://www.eltiempo.com/economia/empresas/reconstruccion-tras-el-terremoto-empresas-han-movilizado-222-894-millones-y-aseguradoras-pagaron-3-11-billones-3611593",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Reconstrucción tras el terremoto: empresas han movilizado $222.894 millones y aseguradoras pagaron $3,11 billones Los recursos empresariales financian proyectos de educación, salud y agua, mientras avanzan las indemnizaciones. Miles de voluntarios remueven escombros con sus manos para encontrar vida. Las autoridades piden ayuda nacional para atender esta gran tragedia. Foto: JUAN PABLO RUEDA BUSTAMANTE /CEET Link Laura Lesmes Díaz PERIODISTA 23.12.2026 17:25 Actualizado: 23.12.2026 17:25 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información La reconstrucción de las zonas afectadas por el terremoto del 10 de agosto avanza con recursos de empresas, fundaciones y compañías aseguradoras. Con corte al 17 de diciembre, la campaña Empresas Unidas por Colombia había movilizado 222.894 millones de pesos, entre aportes en dinero y donaciones en especie, mientras que las aseguradoras reportaban 3,11 billones de pesos pagados en indemnizaciones a personas y empresas que tenían pólizas y presentaron reclamaciones. LEA TAMBIÉN 'Si no llueve en abril, será difícil evitar un racionamiento': presidente de Andeg advierte que Colombia sigue al filo de la navaja Lina Quiroga Rubio",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Bienes incautados dejan $59.000 millones este año y 24 inmuebles de la SAE van a Cali tras el terremoto",
-      "url": "https://www.eltiempo.com/justicia/investigacion/bienes-incautados-dejan-59-000-millones-este-ano-y-24-inmuebles-de-la-sae-van-a-cali-tras-el-terremoto-3611417",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Bienes incautados dejan $59.000 millones este año y 24 inmuebles de la SAE van a Cali tras el terremoto Su balance de 2026 también reporta ventas, desalojos y metas para el próximo año. Uno de los bienes entregados por la SAE. Foto: SAE Link Juan Diego Torres Lasso PERIODISTA JUDICIAL 23.12.2026 15:20 Actualizado: 23.12.2026 15:20 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información El reporte de la Sociedad de Activos Especiales (SAE) señala que $59.043 millones en remanentes inmobiliarios llegaron al Fondo para la Rehabilitación, Inversión Social y Lucha contra el Crimen Organizado (Frisco), un 96,8 % más de lo previsto para el año en ese rubro. Al mismo fondo se consignaron $17.507 millones por ganancias de empresas bajo administración. Los remanentes líquidos sumaron $15.519 millones. Uno de los bienes que la SAE pondrá en venta. Foto: SAE La enajenación de 30 inmuebles representó un recaudo cercano a $45.419 millones. También se firmaron promesas de compraventa por unos $90.547 millones sobre 44 folios de matrícula de nueve sociedades. Otros 138 folios, avaluados en cerca de $128.892 millones, están preparados para anunciarse al mercado. Cuatro compañías dejaron los números rojos y obtuvieron utilidades, con una mejoría conjunta de aproximadamente $10.801 millones. Una de ellas, Fletes y Transportes S.A.S., pasó de perder $9.500 millones a ganar $404 millones. Se concretó además la transformación de 20 empresas del Grupo Empresarial Grajales, el 83",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Cuatro meses después del terremoto: 80 toneladas de alimentos y casi 2000 niñas y niños atendidos",
-      "url": "https://www.eltiempo.com/mas-contenido/cuatro-meses-despues-del-terremoto-80-toneladas-de-alimentos-y-casi-2000-ninas-y-ninos-atendidos-3611532",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "CONTENIDO publicitario Cuatro meses después del terremoto: 80 toneladas de alimentos y casi 2000 niñas y niños atendidos A 130 días del terremoto en Risaralda, Valle y Chocó, Fundación PLAN ha instalado 28 aulas temporales y entregado 1056 kits escolares, entre otros. Fundación PLAN Foto: Cortesía Link Contenido Publicitario 23.12.2026 13:32 Actualizado: 23.12.2026 13:32 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Cuatro meses después del terremoto del pasado 10 de agosto, en el que al menos 5.738 sedes educativas se vieron afectadas, cientos de familias en Colombia siguen enfrentando los desafíos de reconstruir sus hogares, recuperar sus medios de vida y garantizar la continuidad educativa de niñas, niños y adolescentes. Samanta es una de las estudiantes que vio interrumpida su educación tras la emergencia. El terremoto afectó su hogar y su escuela, y perdió los útiles con los que asistía diariamente a clases. Sin embargo, ya está lista para el regreso a clases en enero de 2027. “Estuvimos un mes sin clases, pero a pesar de eso seguimos adelante y muchos ganamos el año”, cuenta Samanta, quien pasó de sexto a séptimo grado y hoy, al igual que otros 772 estudiantes, cuenta con nuevos materiales escolares entregados por Fundación PLAN , gracias a las donaciones de miles de personas . Su historia refleja la capacidad de las comunidades para sobreponerse a la emergencia, pero también evidencia la importancia de garantizar el derecho a la educación en conte",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Seis meses tras terremoto en Venezuela, familiares y voluntarios siguen buscando cuerpos",
-      "url": "https://www.eltiempo.com/mundo/venezuela/seis-meses-tras-terremoto-en-venezuela-familiares-y-voluntarios-siguen-buscando-cuerpos-3611480",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Seis meses tras terremoto en Venezuela, familiares y voluntarios siguen buscando cuerpos En las últimas semanas dicen que han recuperado unos 9 cuerpos; la última fue Esperanza, una señora mayor a quien buscaba su hermana. Personas siguen buscando cuerpos bajo los escombros Foto: EFE Link Agencia EFE AGENCIA DE NOTICIAS 23.12.2026 11:06 Actualizado: 23.12.2026 11:06 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Angie Sojo tardó cuatro meses en recuperar el cuerpo de su esposo, que quedó atrapado en un edificio derrumbado tras el doble terremoto del 24 de junio en Venezuela, pero después no se quiso ir de ahí. Seis meses después del temblor, cada noche entra con un grupo de “topos” a los túneles que han cavado para buscar cuerpos entre los escombros. En las Residencias Caribe, un complejo de cuatro torres con 416 apartamentos que se derrumbaron, Angie busca su casco y se ajusta el mono para entrar a uno de los túneles, mientras Javier Navarro, el líder de ‘Máquina de Hierro’, la mira con orgullo: “No hay muchas mujeres que se hayan quedado”. “Me entregaron los restos de mi esposo cremados y, al día siguiente, me vine con ellos a seguir trabajando”, dice a EFE esta madre de 40 años. No concebía quedarse de brazos cruzados cuando sus vecinos aún no habían podido enterrar a los suyos y sentir la “paz” que ella tuvo cuando encontraron, tras escarbar un túnel de 60 metros de profundidad, el cuerpo de su esposo. “Hasta recuperar el último” El doble terr",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Tiempo",
-      "titulo": "Nueva réplica de Puerto Colombia a Barranquilla por disputa limítrofe del corredor: niega traslado catastral y advierte posibles sanciones",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/nueva-replica-de-puerto-colombia-a-barranquilla-por-disputa-limitrofe-del-corredor-niega-traslado-catastral-y-advierte-posibles-sanciones-3611451",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "Noticia Nueva réplica de Puerto Colombia a Barranquilla por disputa limítrofe del corredor: niega traslado catastral y advierte posibles sanciones La Alcaldía porteña asegura que, así como Barranquilla, también recibió una copia de la información catastral y pidió intervención de la Procuraduría. Elija a EL TIEMPO como su fuente diaria de noticias para que siga bien informado El alcalde de Puerto Colombia, Plinio Saldaña, sigue a la defensa del corredor universitario que reclama Barranquilla. Foto: Redes sociales- Archivo ET Link Camilo Andrés Álvarez Peñaloza 23.12.2026 10:01 Actualizado: 23.12.2026 10:01 Compartir Guardar Ingrese o regístrese acá para guardar los artículos en su zona de usuario y leerlos cuando quiera Reportar Resumen Cerrar Este resumen fue construido con ayuda de IA. Escuchar 00:00 00:00 1X Comentar La url ha sido copiada en el portapapeles Añadir EL TIEMPO como fuente preferida de información Añadir EL TIEMPO como fuente preferida de información Luego de que el alcalde Alejandro Char anunciara que el Distrito asumió la gestión catastral de más de 18.000 predios de Villa Campestre, Ciudad Mallorquín y el Corredor Universitario, la Alcaldía de Puerto Colombia respondió con un pronunciamiento en el que rechazó que exista un traslado de competencias tributarias y advirtió sobre posibles consecuencias legales si Barranquilla comienza a cobrar impuestos en esos sectores. LEA TAMBIÉN Lo asesinaron, lo sepultaron y profanaron tres veces su tumba hasta incendiar sus restos: la desconcertante historia de 'Joche' en El Banco, Magdalena Camilo Álvarez Peñaloza",
+      "cuerpo": "Cali Melómanos llegó a su último día de Feria celebrando la perseverancia del encuentro: “Hemos sobrevivido a pandemias y terremotos” El creador del Encuentro de Melómanos y Coleccionistas, Gary Domínguez, recordó cómo inció este evento que mantiene viva la historia musical de la salsa en Cali y que llegó a sus 35 años. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias Encuentro de Melómanos Feria de Cali. | Foto: Alcaldía de Cali Redacción El País 31 de dic de 2026, 12:44 a. m. Actualizado el 31 de dic de 2026, 12:44 a. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Estos son los años viejos que se roban las miradas en Cali durante el 31 de diciembre 2 . Cali tiene nuevo secretario de Seguridad y Justicia: Álvaro José Pretel fue designado por el alcalde Eder 3 . Desde el 1 de enero de 2027 la CVC cesará la gestión ambiental en zonas urbanas de Cali y Jamundí, ¿qué pasó? 4 . Más de 700 policías estarán en la verbena de Ulpiano Lloreda: así será el operativo 5 . ¿Tiene carro en Cali? Esta es la nueva rotación del pico y placa que comienza en enero de 2027 El Encuentro de Melómanos y Coleccionistas llegó a su último día este miércoles 30 de diciembre en el marco de la 69 Feria de Cali, luego de cinco días con la casa llena en los que se celebró sus 35 años. Gary Domínguez, su creador, contó en los micrófonos de El País un poco de la historia del evento y su labor año tras año por mantener viva la historia musical de la salsa en Cali. “Esta es la mejor Feria de Cali desde 1958″: alcalde Alejandro Eder entregó primer balance de la principal fiesta de la ciudad “Contento de ver cómo fue creciendo este evento. Arrancamos en el 91 con dos tornamesas y las ganas de que la gente de los barrios y las salsotecas, que f",
       "http_ok": true
     },
     {
       "fuente": "El País (Cali)",
-      "titulo": "TQ invertirá $23.965 millones en la rehabilitación de 19 sedes educativas afectadas por el terremoto; estas serán las de Cali",
-      "url": "https://www.elpais.com.co/valle/tq-invertira-23965-millones-en-la-rehabilitacion-de-19-sedes-educativas-afectadas-por-el-terremoto-estas-seran-las-de-cali-2320.html",
-      "fecha": "2026-12-23",
+      "titulo": "Fuerte movimiento sísmico de magnitud 6,0 sacudió Argentina este 30 de diciembre: esto se sabe",
+      "url": "https://www.elpais.com.co/mundo/fuerte-movimiento-sismico-de-magnitud-60-sacudio-argentina-este-30-de-diciembre-esto-se-sabe-3040.html",
+      "fecha": "2026-12-30",
       "resumen_feed": "",
-      "cuerpo": "Valle TQ invertirá $23.965 millones en la rehabilitación de 19 sedes educativas afectadas por el terremoto; estas serán las de Cali La iniciativa beneficiará a 15.145 estudiantes de Cali, Jamundí y Santander de Quilichao. Los recursos también contemplan dotación, mejoramiento de ambientes de aprendizaje y programas para fortalecer la calidad educativa. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias Reconstrucción Cali. Imagen de referencia. En otros programas, TQ ha asignado $18.000 millones en apoyos financieros para colaboradores de la compañía y sus familias, afectados por el terremoto. | Foto: Aymer Álvarez Johana Fiallo 23 de dic de 2026, 06:03 p. m. Actualizado el 23 de dic de 2026, 06:03 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Emergencia en la vía Cali-Yumbo: explosión en restaurante dejó cuatro lesionados 2 . Puente ‘Omar Torrijos’ reabre desde este 24 de diciembre 3 . Así es Polilandia, el show de títeres y muñecos de la Policía Valle que enseña a los niños a celebrar sin pólvora 4 . Yumbo tendrá un parque de más de 10 mil metros cuadrados para el disfrute de sus ciudadanos 5 . TQ invertirá $23.965 millones en la rehabilitación de 19 sedes educativas afectadas por el terremoto; estas serán las de Cali Un total de 19 sedes educativas de Cali, Jamundí y Santander de Quilichao serán beneficiadas con proyectos de rehabilitación de infraestructura, dotación y mejoramiento de sus ambientes de aprendizaje, tras las afectaciones ocasionadas por el terremoto del pasado 10 de agosto. La iniciativa, anunciada por Tecnoquímicas (TQ), cuenta con una inversión de $23.965 millones y permitirá beneficiar a 15.145 niños, niñas y jóvenes. El listado fue compartido este miércoles por la compañía, que dio ",
+      "cuerpo": "Mundo Fuerte movimiento sísmico de magnitud 6,0 sacudió Argentina este 30 de diciembre: esto se sabe Por ahora no se reportan heridos, ni fallecidos, ante el fuerte movimiento telúrico. Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias Sismo en Argentina de magnitud 6.0 . | Foto: Foto: Tomada de X Johana Fiallo 30 de dic de 2026, 02:24 p. m. Actualizado el 30 de dic de 2026, 03:40 p. m. Sigue el canal de El País Cali en WhatsApp Noticias Destacadas Noticias Destacadas 1 . Esposa de Diógenes Vinicius contó qué ocurrió tras el vuelco de la lancha en el que murió su familia 2 . El mundo comenzó a recibir el 2027: así se vivieron las primeras celebraciones de Año Nuevo 3 . The New York Times aborda las denuncias de Deicy Jiménez contra Gustavo Petro por ‘sexocontratos’ 4 . ¿Habrá diálogo entre Cuba y Estados Unidos? Esto dijo Miguel Díaz-Canel sobre las relaciones con Trump 5 . Salen a la luz las últimas fotografías del arquero Diógenes Vinicius antes del naufragio en Brasil Un fuerte movimiento telúrico sorprendió este miércoles 30 de diciembre de 2026 a habitantes de Argentina, luego de que se registrara un terremoto de magnitud 6,0 en San Antonio de los Cobres, localidad ubicada en la provincia de Salta, al norte del país. De acuerdo con la información divulgada por el Servicio Geológico Colombiano (SGC), el evento sísmico tuvo una profundidad de 187 kilómetros. Sismo de magnitud 5,4 sacudió la costa de Chiapas, México, durante la madrugada de este miércoles 16 de diciembre El movimiento ocurrió a las 8:08 de la mañana, hora local, y las coordenadas reportadas para su ubicación fueron -23,98 grados de latitud y -66,74 grados de longitud. 🔎 Sismo M6.0 al oeste-noroeste de San Antonio de los Cobres, Salta, Argentina. Ocurrió a 186.9 km de profundidad, u",
       "http_ok": true
     },
     {
       "fuente": "El Colombiano",
-      "titulo": "Aseguradoras han pagado $3,11 billones por terremoto: pymes reciben $318.400 millones",
-      "url": "https://www.elcolombiano.com/negocios/aseguradoras-pagan-311-billones-indemnizaciones-terremoto-colombia-EB45228387",
-      "fecha": "2026-12-23",
-      "resumen_feed": "",
-      "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
-      "http_ok": true
-    },
-    {
-      "fuente": "El Colombiano",
-      "titulo": "Denuncian que empresa que contrató el Fondo Milagro para vigilar demoliciones no tiene esa experiencia, ¿qué responde el gerente?",
-      "url": "https://www.elcolombiano.com/colombia/terremoto-empresa-demoliciones-fondo-milagro-luis-felipe-henao-gobierno-abelardo-NB45224449",
-      "fecha": "2026-12-23",
+      "titulo": "Modelo de urbanismo de Medellín es caso de estudio en Zúrich (Suiza) y buscan replicarlo en otras ciudades",
+      "url": "https://www.elcolombiano.com/medellin/eth-zurich-estudia-modelo-urbano-medellin-upb-HE45361226",
+      "fecha": "2026-12-30",
       "resumen_feed": "",
       "cuerpo": "pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9",
       "http_ok": true

@@ -1,7 +1,183 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-31",
   "nota": "Selección editorial de la Fundación Eugenio Mendoza sobre el terremoto de Colombia del 10 de agosto de 2026. Se actualiza a diario. Los enlaces llevan al medio original.",
   "items": [
+    {
+      "id": "co-20261230-infobae-registraduria-164-puestos-votacion",
+      "fecha": "2026-12-30",
+      "titulo": "La Registraduría reubicará 164 puestos de votación en seis departamentos por los daños del terremoto",
+      "resumen": "La Registraduría Nacional trasladará 164 puestos y más de 1.400 mesas de votación en Tolima, Valle del Cauca, Quindío, Risaralda, Caldas y Chocó porque el sismo del 10 de agosto dañó la infraestructura usada en los comicios. Cerca de 500.000 ciudadanos tendrán que votar en un lugar distinto en las elecciones regionales de 2027 y deberán consultar la información oficial antes de acudir a las urnas, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Infraestructura y servicios",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/30/la-registraduria-reubicara-164-puestos-de-votacion-en-seis-departamentos-tras-el-terremoto-de-2026-estos-serian-los-sitios-afectados/"
+    },
+    {
+      "id": "co-20261230-infobae-cruz-roja-bogota-3716-toneladas",
+      "fecha": "2026-12-30",
+      "titulo": "La Cruz Roja de Cundinamarca y Bogotá movilizó 3.716 toneladas de ayuda humanitaria tras el terremoto",
+      "resumen": "En su balance de 2026, la Cruz Roja Colombiana Seccional Cundinamarca y Bogotá informó que, en coordinación con la Alcaldía de Bogotá, movilizó y entregó 3.716 toneladas de ayuda humanitaria tras el sismo de magnitud 7,4 del 10 de agosto, de las cuales 3.478 se destinaron a los damnificados. Sus operaciones de emergencia atendieron a cerca de 142.000 personas en el año, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/30/cruz-roja-seccional-cundinamarca-y-bogota-entrego-balance-de-las-acciones-que-adelanto-durante-2026-atendio-a-450352-personas/"
+    },
+    {
+      "id": "co-20261230-elpais-cali-90-capacidad-hospitalaria",
+      "fecha": "2026-12-30",
+      "titulo": "Cali ha recuperado cerca del 90 % de su capacidad hospitalaria tras el terremoto, según la Secretaría de Salud",
+      "resumen": "El secretario de Salud de Cali, Germán Escobar, afirmó que la red hospitalaria de la ciudad ha recuperado cerca del 90 % de la capacidad que perdió por el sismo del 10 de agosto, que en Cali dejó 155 fallecidos y más de 1.500 heridos según su balance. La emergencia se sumó a la crisis financiera del sistema de salud, con una cartera superior a los tres billones de pesos, y al aumento de casos de dengue, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Salud",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/cali/german-escobar-secretario-de-salud-cali-ha-recuperado-cerca-del-90-de-su-capacidad-hospitalaria-tras-el-terremoto-3031.html"
+    },
+    {
+      "id": "co-20261229-infobae-sae-21-viviendas-temporales",
+      "fecha": "2026-12-29",
+      "titulo": "Cali empieza a entregar 21 viviendas temporales de la SAE a familias que perdieron su casa en el terremoto",
+      "resumen": "La Alcaldía de Cali inició el 28 de diciembre la entrega de 21 apartamentos que la Sociedad de Activos Especiales (SAE) destinó provisionalmente a hogares cuyas viviendas quedaron destruidas o no habitables por el sismo del 10 de agosto; los inmuebles están en el norte, sur y oeste de la ciudad y los administrará el Distrito. Los beneficiarios debían estar inscritos en el Registro Único de Damnificados (RUD), ser propietarios de la vivienda afectada y no tener otro inmueble en el país, con prioridad según su vulnerabilidad, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.infobae.com/colombia/2026/12/29/alcaldia-de-cali-inicio-la-entrega-de-21-viviendas-temporales-a-familias-damnificadas-por-el-terremoto-de-agosto/"
+    },
+    {
+      "id": "co-20261229-eltiempo-fondo-milagro-3000-viviendas-escrituracion",
+      "fecha": "2026-12-29",
+      "titulo": "Cerca de 3.000 viviendas para damnificados del terremoto, terminadas y en escrituración; el Gobierno busca ahorrarles los gastos notariales",
+      "resumen": "El gerente del Fondo Milagro, Luis Felipe Henao, afirmó que unas 3.000 viviendas para familias que perdieron su casa en el sismo del 10 de agosto ya están terminadas y en proceso de escrituración, aunque no todas podrán entregarse físicamente antes de fin de año. El Gobierno prepara una medida para que los damnificados se ahorren entre 3 y 4 millones de pesos en trámites notariales; solo en Risaralda hay dos proyectos listos, 120 viviendas en Pereira y unas 380 en Dosquebradas, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-alista-entrega-de-cerca-de-3-000-viviendas-a-damnificados-por-el-terremoto-y-busca-aliviar-gastos-de-escrituracion-3612628"
+    },
+    {
+      "id": "co-20261228-eltiempo-patrullero-peculado-terremoto",
+      "fecha": "2026-12-28",
+      "titulo": "Llevan a juicio a un patrullero acusado de apropiarse de 11,6 millones de pesos durante la atención del terremoto en Cali",
+      "resumen": "La Fiscalía Penal Militar y Policial presentó acusación formal contra un uniformado activo por la presunta apropiación de 11.650.000 pesos hallados durante la atención de la emergencia del 10 de agosto en Cali, y le atribuye los delitos de peculado por apropiación y prevaricato por omisión. La Justicia Penal Militar reconoció a la Policía Nacional como víctima en el proceso, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Ayuda humanitaria",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/quien-es-el-patrullero-procesado-por-presuntamente-apropiarse-de-11-650-000-pesos-tras-el-terremoto-en-cali-y-quien-era-la-victima-duena-del-dinero-3612209"
+    },
+    {
+      "id": "co-20261228-elpais-valle-balance-2026-terremoto",
+      "fecha": "2026-12-28",
+      "titulo": "La Gobernación del Valle hace balance de un 2026 marcado por la atención al terremoto del 10 de agosto",
+      "resumen": "El sismo dejó miles de familias damnificadas en gran parte de los municipios del Valle del Cauca y obligó al Gobierno departamental a hacer esfuerzos extraordinarios para atender sus consecuencias. Según el balance de fin de año, la Gobernación alineó la atención a las víctimas con el cumplimiento del Plan de Desarrollo, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.elpais.com.co/valle/el-valle-del-cauca-registro-en-2026-logros-importantes-pese-al-terremoto-del-10-de-agosto-2804.html"
+    },
+    {
+      "id": "co-20261227-eltiempo-feria-solidaridad-emprendedores",
+      "fecha": "2026-12-27",
+      "titulo": "La Feria de la Solidaridad abre espacio en la Feria de Cali a emprendedores afectados por el terremoto",
+      "resumen": "En el marco de la 69.ª Feria de Cali, la Feria de la Solidaridad reunió el 26 de diciembre alrededor del Monumento a la Solidaridad muestras culturales, gastronomía y comercio local, con las puertas abiertas especialmente a emprendedores afectados por el sismo del 10 de agosto. Para estos comerciantes es una oportunidad para reactivar sus ventas y su economía, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/el-latido-de-una-ciudad-que-no-se-rinde-emprendedores-golpeados-por-el-sismo-en-cali-tuvieron-una-nueva-oportunidad-en-la-feria-de-la-solidaridad-3612129"
+    },
+    {
+      "id": "co-20261226-eltiempo-quimbaya-cuatro-meses",
+      "fecha": "2026-12-26",
+      "titulo": "Quimbaya, el municipio del Quindío más golpeado por el terremoto, sigue con viviendas destruidas y familias a la espera de ayudas",
+      "resumen": "Cuatro meses después del sismo, los alrededores de la plaza principal de Quimbaya muestran los espacios vacíos de los edificios que ocupaban, y la torre de la basílica menor Jesús, María y José sigue afectada. Los habitantes reclaman ayuda urgente para iniciar la reconstrucción de una de las localidades más turísticas del Eje Cafetero, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/asi-es-el-panorama-de-quimbaya-el-municipio-mas-golpeado-por-el-terremoto-en-quindio-viviendas-destruidas-y-familias-que-aun-esperan-ayudas-3611980"
+    },
+    {
+      "id": "co-20261226-eltiempo-feria-cali-canto-a-la-vida",
+      "fecha": "2026-12-26",
+      "titulo": "La Feria de Cali abre su edición 69 con un Salsódromo gratuito pensado para responder a las secuelas del terremoto",
+      "resumen": "Más de 2.800 bailarines recorrieron el 25 de diciembre la calle 5.ª hasta el estadio Pascual Guerrero en la apertura de la Feria de Cali, bautizada ‘Un canto a la vida’ y diseñada para responder a las secuelas anímicas y económicas del sismo del 10 de agosto. La Alcaldía y Corfecali eliminaron las graderías e hicieron gratuito el desfile para convertirlo en punto de reencuentro ciudadano, y las escuelas de baile rindieron homenaje a las víctimas, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/cali/con-su-feria-cali-les-planta-cara-a-las-secuelas-del-terremoto-3611985"
+    },
+    {
+      "id": "co-20261226-eltiempo-bomberos-preparacion-capitales",
+      "fecha": "2026-12-26",
+      "titulo": "El terremoto evidenció grandes diferencias en la preparación de los bomberos de siete capitales del país",
+      "resumen": "Un recorrido por siete ciudades capitales muestra que, tras el sismo de magnitud 7,4 del 10 de agosto, algunas movilizaron centenares de bomberos y equipos especializados mientras otras respondieron al principio con apenas unas decenas de uniformados, con dificultades operativas, de comunicación y de personal. El número de bomberos vinculados no siempre corresponde a las unidades disponibles en una tragedia, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Rescates y búsqueda",
+      "tipo": "noticia",
+      "tipoFuente": "medio",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/que-tan-preparados-estan-los-bomberos-de-colombia-para-enfrentar-un-terremoto-esta-es-la-radiografia-de-siete-ciudades-capitales-ante-una-emergencia-3611975"
+    },
+    {
+      "id": "co-20261225-infobae-eje-cafetero-turismo-dane",
+      "fecha": "2026-12-25",
+      "titulo": "El Gobierno invita a viajar al Eje Cafetero en fin de año: los ingresos hoteleros cayeron un 36,7 % tras el terremoto",
+      "resumen": "La invitación busca reactivar la economía de los municipios afectados por el sismo del 10 de agosto. Según el DANE, en septiembre los ingresos reales de los alojamientos de Caldas, Quindío y Risaralda cayeron un 36,7 % interanual, el personal ocupado un 22,2 % y la ocupación se situó en el 36,6 % (frente al 40,8 %); el Quindío tiene más del 95 % de su oferta turística habilitada, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/25/el-gobierno-llamo-a-viajar-al-eje-cafetero-para-impulsar-la-recuperacion-tras-el-terremoto-y-reactivar-el-turismo-regional/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261225-infobae-decreto-1947-prefabricadas",
+      "fecha": "2026-12-25",
+      "titulo": "El Gobierno exime de licencia de construcción durante dos años a las viviendas prefabricadas para damnificados del terremoto",
+      "resumen": "El Decreto 1947 del Ministerio de Vivienda, que desarrolla el Decreto Legislativo 1422 de la emergencia económica, exime durante dos años del trámite de licencia de construcción a las viviendas prefabricadas con sistema de resistencia sísmica certificado y habilita edificabilidad adicional en predios urbanos dañados, manteniendo exigencias de seguridad estructural, servicios públicos y riesgo del suelo. La evaluación oficial registra 255.079 viviendas afectadas en 403 municipios de 16 departamentos (203.301 averiadas y 51.778 destruidas), informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-de-la-espriella-establecio-estas-nuevas-reglas-para-reconstruir-viviendas-afectadas-por-el-terremoto-del-10-de-agosto/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261225-infobae-basilica-buga-reabre",
+      "fecha": "2026-12-25",
+      "titulo": "La Basílica del Señor de los Milagros de Buga reabre tras 137 días cerrada por los daños del terremoto",
+      "resumen": "El santuario reabrió el 25 de diciembre con un plan de contingencia que mantiene vedadas las zonas aún en restauración; la inspección inicial halló grietas en la cúpula central y desprendimiento de materiales. Según su rector, los estudios de patólogos estructurales descartaron daños estructurales en el templo, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.infobae.com/colombia/2026/12/25/confirman-la-reapertura-de-la-basilica-de-buga-luego-de-cuatro-meses-de-cierre-tras-el-terremoto-del-10-de-agosto/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261225-infobae-9302-mejoramientos-vivienda",
+      "fecha": "2026-12-25",
+      "titulo": "El Gobierno asigna 9.302 cupos de mejoramiento de vivienda por $295.202 millones en cinco departamentos afectados por el terremoto",
+      "resumen": "La Resolución 1075 del 24 de diciembre del Ministerio de Vivienda y Fonvivienda distribuye 9.302 subsidios de mejoramiento (4.775 urbanos y 4.527 rurales) en Risaralda, Cauca, Chocó, Caldas y Quindío, con recursos por $295.202 millones. Risaralda recibe la mayor parte, 3.463 cupos (2.323 urbanos y 1.140 rurales), seguida en lo rural por Cauca (1.040) y Chocó (933), informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-nacional-destino-recursos-para-viviendas-afectadas-por-el-sismo-asi-se-repartieron-los-9302-cupos/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-infobae-procuraduria-contrato-demoliciones",
+      "fecha": "2026-12-24",
+      "titulo": "La Procuraduría pide al Fondo Milagro explicaciones y frenar nuevas asignaciones a la firma asesora de demoliciones",
+      "resumen": "En un oficio del 24 de diciembre dirigido al gerente del Fondo Milagro, Luis Felipe Henao, y a Fiducoldex, la Procuraduría pidió revisar la contratación de Cortés y Mora Ingenieros Asociados, asesora de las demoliciones de edificios dañados por el terremoto, y evaluar suspender nuevas asignaciones mientras se aclara si acreditó la experiencia exigida. Los proyectos en los que participaría suman cerca de 17.000 millones de pesos y podrían reportarle unos 1.700 millones; el gerente anunció una revisión integral del contrato y una auditoría de la fiduciaria, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/24/contrato-de-1700-millones-para-demoliciones-tras-el-terremoto-quedo-bajo-revision-de-la-procuraduria-estas-son-las-dudas/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
     {
       "id": "co-20261224-infobae-fondo-milagro-contrato-demoliciones",
       "fecha": "2026-12-24",
@@ -10,6 +186,17 @@
       "fuente": "Infobae",
       "categoria": "Reconstrucción",
       "url": "https://www.infobae.com/colombia/2026/12/24/asi-se-habria-gestado-el-contrato-entre-el-fondo-milagro-y-la-firma-para-vigilar-demoliciones-tras-el-terremoto-habrian-usado-experiencia-de-un-socio-fallecido-en-2021/",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-infobae-596-familias-vis-vip",
+      "fecha": "2026-12-24",
+      "titulo": "El Gobierno habilita a 596 familias damnificadas por el terremoto para acceder a vivienda de interés social o prioritario",
+      "resumen": "El Ministerio de Vivienda habilitó a 596 familias damnificadas por el terremoto del 10 de agosto —365 de Risaralda y 231 del Valle del Cauca— para la asignación de viviendas VIS y VIP, tras cumplir las condiciones de la Circular 07 de 2026. A la convocatoria se postularon 10.983 hogares y aún se revisan las solicitudes de Chocó, Caldas y Quindío, los otros departamentos priorizados; el resultado puede consultarse con el número de radicación en el listado del ministerio, informa Infobae.",
+      "fuente": "Infobae",
+      "categoria": "Reconstrucción",
+      "url": "https://www.infobae.com/colombia/2026/12/24/terremoto-del-10-de-agosto-596-familias-damnificadas-podran-acceder-a-vivienda-de-interes-social-conozca-el-listado-de-beneficiarios/",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
@@ -32,6 +219,39 @@
       "fuente": "El Tiempo",
       "categoria": "Reconstrucción",
       "url": "https://www.eltiempo.com/colombia/medellin/de-la-tala-ilegal-a-los-techos-de-antioquia-mas-de-141-m3-de-madera-llegan-a-cinco-municipios-golpeados-por-el-terremoto-3611598",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-eltiempo-fondo-milagro-revision-contrato",
+      "fecha": "2026-12-24",
+      "titulo": "El Fondo Milagro ordena una revisión integral del contrato de asesoría para demoliciones y activa la auditoría de la fiduciaria",
+      "resumen": "Tras la alerta preventiva de la Procuraduría, el gerente del Fondo Milagro, Luis Felipe Henao, anunció la revisión del contrato con la firma asesora de demoliciones y pidió activar los mecanismos de auditoría de la fiduciaria. Henao aclaró que el contrato no registra pagos y que atenderá los requerimientos del ente de control, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/politica/gobierno/tras-alerta-preventiva-de-la-procuraduria-gerente-del-fondo-milagro-ordena-revision-de-contrato-de-asesoria-para-demoliciones-y-activa-auditoria-3611816",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-eltiempo-antioquia-hidroituango-viviendas-rurales",
+      "fecha": "2026-12-24",
+      "titulo": "La Gobernación de Antioquia e Hidroituango aportarán 20.000 millones para reconstruir unas 200 viviendas rurales tras el terremoto",
+      "resumen": "La Gobernación de Antioquia y la Sociedad Hidroituango aportarán 20.000 millones de pesos a un proyecto de 60.000 millones para reconstruir cerca de 200 casas rurales de familias que perdieron su hogar en el terremoto del 10 de agosto, prioritariamente en Risaralda y Valle del Cauca. El anuncio se hizo el 24 de diciembre en Pereira y las obras empezarían antes de que termine febrero, informa El Tiempo.",
+      "fuente": "El Tiempo",
+      "categoria": "Reconstrucción",
+      "url": "https://www.eltiempo.com/colombia/medellin/gobernacion-de-antioquia-e-hidroituango-anuncian-ayuda-para-reconstruccion-de-viviendas-rurales-afectadas-por-terremoto-en-risaralda-y-valle-del-cauca-3611845",
+      "tipo": "noticia",
+      "tipoFuente": "medio"
+    },
+    {
+      "id": "co-20261224-elpais-multiplex-chipichape-reabre",
+      "fecha": "2026-12-24",
+      "titulo": "El Multiplex Chipichape de Cali reabre el 25 de diciembre tras cuatro meses cerrado por los daños del terremoto",
+      "resumen": "Cine Colombia anunció que el Multiplex Chipichape, cerrado desde el terremoto del 10 de agosto por los daños en sus instalaciones, vuelve a recibir público este viernes 25 de diciembre tras una etapa de reconstrucción. La reapertura habilita cinco salas, entre ellas las de tecnología IMAX y Dinamix, informa El País (Cali).",
+      "fuente": "El País (Cali)",
+      "categoria": "Infraestructura y servicios",
+      "url": "https://www.elpais.com.co/cali/cine-colombia-reabrira-el-multiplex-chipichape-en-cali-tras-cuatro-meses-del-terremoto-asi-lo-anuncio-su-presidente-2426.html",
       "tipo": "noticia",
       "tipoFuente": "medio"
     },
