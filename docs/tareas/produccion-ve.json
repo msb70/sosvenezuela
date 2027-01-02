@@ -1,7 +1,40 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "nota": "Selección editorial de la FEM a partir de varias fuentes: prensa venezolana e internacional y reportes de organismos oficiales. Solo se incluyen contenidos relacionados con el terremoto del 24 de junio de 2026, la reconstrucción y la respuesta humanitaria. El enlace principal apunta al medio original; el enlace 'espejo', cuando existe, sirve si el sitio está bloqueado dentro de Venezuela.",
   "items": [
+    {
+      "id": "ve-20270102-elnacional-funvisis-66-sismos",
+      "fecha": "2027-01-02",
+      "titulo": "Funvisis contabiliza 66 sismos entre el 25 y el 31 de diciembre, con magnitudes de hasta 4,5",
+      "resumen": "La Fundación Venezolana de Investigaciones Sismológicas (Funvisis) informó el 1 de enero que registró 66 sismos entre el 25 y el 31 de diciembre de 2026, con magnitudes de entre 1,5 y 4,5; dos de ellos superaron la magnitud 4,0 y 41 (el 62 %) quedaron por debajo de 3,0, recoge El Nacional. La actividad se concentró en las regiones occidental, centro-norte y nororiental, y la cifra supone un descenso del 24 % frente a los 87 eventos de la semana del 18 al 24 de diciembre.",
+      "fuente": "El Nacional",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2027/01/funvisis-registro-66-sismos-en-venezuela-durante-la-ultima-semana-de-2026/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20270102-elnacional-balnearios-eje-este-90-ocupacion",
+      "fecha": "2027-01-02",
+      "titulo": "Los balnearios del eje este de La Guaira alcanzan hasta un 90 % de ocupación el 1 de enero tras su reapertura",
+      "resumen": "Las playas de Caraballeda, San Luis, Alibabá y Bahía de los Niños, en el eje este de La Guaira, registraron el 1 de enero una ocupación de hasta el 90 %, según trabajadores playeros citados por El Nacional a partir de lo reseñado por 2001. El litoral permaneció cerrado desde el terremoto del 24 de junio hasta el 1 de noviembre, cuando reabrió solo los fines de semana, y desde el 1 de diciembre opera a diario hasta las 5:00 p. m. Los prestadores de servicios señalaron que la afluencia aún no se traduce en un aumento equivalente de las ventas.",
+      "fuente": "El Nacional",
+      "categoria": "Reconstrucción",
+      "url": "https://www.elnacional.com/2027/01/balnearios-del-eje-este-de-la-guaira-registraron-ocupacion-del-90-desde-su-reapertura-tras-los-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
+    {
+      "id": "ve-20270101-elnacional-funvisis-acelerografos-kinemetrics",
+      "fecha": "2027-01-01",
+      "titulo": "Funvisis recibe 10 acelerógrafos donados para ampliar el estudio de los terremotos del 24 de junio",
+      "resumen": "Funvisis recibió 10 acelerógrafos ETNA2 donados por el fabricante Kinemetrics para ampliar la red acelerográfica con nuevas estaciones permanentes, según informó el organismo en su web y recoge El Nacional. Los especialistas de Funvisis ya instalan equipos de este tipo en inmuebles con daños severos de La Guaira para medir el impacto vibratorio de las demoliciones controladas, y los datos complementarán los estudios de microzonificación sísmica y la actualización de la normativa sismorresistente.",
+      "fuente": "El Nacional",
+      "categoria": "Réplicas y sismología",
+      "url": "https://www.elnacional.com/2027/01/venezuela-recibio-10-acelerografos-para-reforzar-los-estudios-tras-los-terremotos/",
+      "tipoFuente": "medio",
+      "tipo": "noticia"
+    },
     {
       "id": "ve-20261231-lapatilla-polvo-demoliciones-la-guaira",
       "fecha": "2026-12-31",
